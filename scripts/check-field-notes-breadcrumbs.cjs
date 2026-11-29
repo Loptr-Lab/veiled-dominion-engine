@@ -27,4 +27,16 @@ for(const file of files){
  assert.equal(inserted,0,file);
  assert.equal(settings,1,file);
 }
+for (const file of ['training/index.html','training/research/index.html','mayhem/index.html']) {
+ const html=read(file);
+ const match=html.match(/<script\b[^>]*id="site-breadcrumbs"[^>]*>([\s\S]*?)<\/script>/);
+ assert.ok(match,file);
+ assert.equal(JSON.parse(match[1])['@type'],'BreadcrumbList',file);
+ assert.doesNotMatch(html,/<nav\b[^>]*aria-label="Breadcrumb"/i,file);
+ let ready,inserted=0,settings=0;
+ const control={value:'',addEventListener(){}};
+ const document={documentElement:{dataset:{}},addEventListener(n,fn){if(n==='DOMContentLoaded')ready=fn;},querySelector(sel){if(sel==='#site-breadcrumbs')return {textContent:match[1]};if(sel==='.masthead')return {prepend(){settings++;}};if(sel==='main')return {before(){inserted++;}};return null;},createElement(){return {append(){},setAttribute(){},querySelector(){return control;},addEventListener(){}};}};
+ vm.runInNewContext(script,{document,localStorage:{getItem(){return null;}},window:{matchMedia(){return {matches:true,addEventListener(){}};}}});
+ ready();assert.equal(inserted,0,file);assert.equal(settings,1,file);
+}
 console.log('PACS0001: Field Notes metadata and reading controls preserved; duplicate navigation absent in DOM simulation.');

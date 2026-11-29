@@ -17,25 +17,7 @@
   apply();
   system.addEventListener('change', apply);
   document.addEventListener('DOMContentLoaded', () => {
-    // PACS0001 — Field Notes must retain metadata without this visible navigation — AGENTS.md (known sites, not exhaustive)
-    const schema = document.querySelector('#site-breadcrumbs');
-    if (schema) {
-      try {
-        const items = JSON.parse(schema.textContent || '{}').itemListElement || [];
-        if (items.length) {
-          const nav = document.createElement('nav'); nav.className = 'training-breadcrumbs'; nav.setAttribute('aria-label', 'Breadcrumb');
-          const ol = document.createElement('ol');
-          items.forEach((item, index) => {
-            const li = document.createElement('li');
-            if (index === items.length - 1) { li.setAttribute('aria-current', 'page'); li.textContent = item.name || ''; }
-            else { const a = document.createElement('a'); a.href = item.item; a.textContent = item.name || ''; li.append(a); }
-            ol.append(li);
-          });
-          nav.append(ol); const main = document.querySelector('main'); if (main) main.before(nav);
-        }
-      } catch (_) { /* Schema remains available to crawlers. */ }
-    }
-
+    // PACS0001 — BreadcrumbList is metadata only; keep explicit page navigation and reading controls.
     const header = document.querySelector('.masthead');
     if (!header) return;
     const settings = document.createElement('details');
