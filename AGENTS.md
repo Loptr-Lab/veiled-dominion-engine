@@ -8,15 +8,15 @@ Convention adapted from Pietro Impagliazzo's [PACS specification](https://github
 
 ```yaml
 PACS0001:
-  anchor: "training/training-display.js:site-breadcrumbs"
+  anchor: "training/training-display.js:PACS0001"
   sync_with:
     - "field-notes/index.html"
     - "field-notes/putting-ourselves-to-work.html"
     - "field-notes/one-universe-many-entrances.html"
     - "scripts/check-field-notes-breadcrumbs.cjs"
-  fails_silently: "Field Notes renders a duplicate visible breadcrumb navigation although the HTML and build remain valid."
-  justification: "The shared display script selects a particular JSON-LD ID to generate visible navigation; Field Notes requires metadata only while retaining the same reading controls."
+  fails_silently: "A page renders visible breadcrumb navigation although the HTML and build remain valid."
+  justification: "BreadcrumbList is search metadata only throughout the site. Explicit navigation and reading controls remain available."
   verify: "scripts/check-field-notes-breadcrumbs.cjs"
 ```
 
-Use field-notes-breadcrumbs for Field Notes JSON-LD; preserve the Training selector and reading controls. CI must fail when this registry or its required invariant disappears. Deployment and device acceptance are separate from source checks.
+Use field-notes-breadcrumbs for Field Notes JSON-LD and retain existing site-breadcrumbs metadata elsewhere. Never generate visible breadcrumb trails. Preserve explicit navigation and reading controls. CI must fail when this registry or its required invariant disappears. Deployment and device acceptance are separate from source checks.

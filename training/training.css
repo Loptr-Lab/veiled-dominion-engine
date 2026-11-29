@@ -206,3 +206,34 @@ select{max-width:100%}
 .mayhem-pixie-panel li+li{margin-top:.4rem}
 @media(max-width:36rem){.mayhem-pixie{right:.75rem;bottom:.75rem;width:min(20rem,calc(100vw - 1.5rem))}}
 @media(forced-colors:active){.mayhem-pixie-details{border:2px solid CanvasText}}
+
+/* Studio homepage: shared reading preferences and existing sigil identity. */
+.studio-home .container{width:min(100%,48rem);margin-inline:auto;padding-inline:var(--gutter)}
+.studio-home>section{padding-block:clamp(2.5rem,7vw,5rem);border-bottom:1px solid var(--line)}
+.studio-home .masthead{width:min(calc(100% - 2 * var(--gutter)),48rem);display:block;padding-block:1rem;border-bottom:0}
+.studio-home .hero-sigil-row{margin-bottom:1.25rem}
+.studio-home .hero-sigil{width:6rem;height:6rem;display:block}
+.studio-home .hero-eyebrow{font-weight:600;color:var(--the-light);letter-spacing:.08em;text-transform:uppercase}
+.studio-home .hero-quote{font-style:italic;color:var(--text-muted);margin-block:.75rem 1.5rem}
+.studio-home .hero-headline{max-width:24ch;color:var(--text-primary);font-size:clamp(2.1em,5vw,3.5em)}
+.studio-home .hero-sub{font-size:1.15em;color:var(--text-primary)}
+.studio-home .hero-ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-block-start:1.5rem}
+.studio-home .section-title{color:var(--the-light);margin-block-end:1.25rem}
+.studio-home p,.studio-home li{color:var(--text-primary)}
+.studio-home .roles-list,.studio-home .funding-list{list-style:none;padding:0}
+.studio-home .roles-list li,.studio-home .funding-list li{border-inline-start:2px solid var(--line);padding-inline-start:1rem;margin-block-end:1.5rem}
+.studio-home .role-title,.studio-home .funding-title{display:block;font-size:1.3em;font-weight:600;margin-block-end:.5rem}
+.studio-home .role-desc,.studio-home .funding-desc{display:block;font-size:1em;color:var(--text-muted)}
+.studio-home .button-link{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;max-width:100%;padding:.65rem 1rem;border:1px solid var(--the-light);border-radius:.5rem;font:600 1em/1.45 var(--font-main);text-decoration:none;text-align:center;overflow-wrap:anywhere}
+.studio-home .button-link.ghost{border-color:var(--line);color:var(--text-primary)}
+.studio-home .button-link:hover{text-decoration:underline;border-color:var(--the-light)}
+.studio-home .cta-final{font-size:1.2em}
+.studio-home .footer-note{width:min(calc(100% - 2 * var(--gutter)),48rem);margin:auto;padding-block:2rem;color:var(--text-muted);text-align:center;font-size:1em}
+.studio-home .footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem 1.25rem;margin-top:1rem}
+.studio-home .footer-mark-row{display:flex;justify-content:center;margin-bottom:.5rem}
+.studio-home .mark-icon{width:1.5rem;height:1.5rem}
+.studio-home .sigil-loptr-lab .ring{fill:none;stroke:var(--line);stroke-width:1.5}
+.studio-home .sigil-loptr-lab :is(.spoke,.node,.frame){fill:none;stroke:var(--text-muted);stroke-width:1.5;stroke-linejoin:round}
+.studio-home .sigil-loptr-lab .core{fill:var(--the-light);animation:studio-sigil-breathe 7s ease-in-out infinite}
+@keyframes studio-sigil-breathe{0%,100%{opacity:1}50%{opacity:.5}}
+@media(max-width:44rem){.studio-home .hero-ctas .button-link{flex:1 1 100%}}
