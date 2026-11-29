@@ -29,7 +29,7 @@ for(const file of files){
 }
 for (const file of ['training/index.html','training/research/index.html','mayhem/index.html']) {
  const html=read(file);
- const match=html.match(/<script\b[^>]*id="site-breadcrumbs"[^>]*>([\s\S]*?)<\/script>/);
+ const match=html.match(/<script\b[^>]*id="(?:site|mayhem)-breadcrumbs"[^>]*>([\s\S]*?)<\/script>/);
  assert.ok(match,file);
  assert.equal(JSON.parse(match[1])['@type'],'BreadcrumbList',file);
  assert.doesNotMatch(html,/<nav\b[^>]*aria-label="Breadcrumb"/i,file);
@@ -39,4 +39,9 @@ for (const file of ['training/index.html','training/research/index.html','mayhem
  vm.runInNewContext(script,{document,localStorage:{getItem(){return null;}},window:{matchMedia(){return {matches:true,addEventListener(){}};}}});
  ready();assert.equal(inserted,0,file);assert.equal(settings,1,file);
 }
+const mayhem=read('mayhem/index.html');
+assert.doesNotMatch(mayhem,/id="site-breadcrumbs"/,'Mayhem must resist cached legacy script');
+assert.match(mayhem,/training-display\.js\?v=20261129-breadcrumb-free/);
+assert.match(mayhem,/training\.css\?v=20261129-breadcrumb-free/);
+assert.match(read('training/training.css'),/\.training-breadcrumbs\{display:none!important\}/);
 console.log('PACS0001: Field Notes metadata and reading controls preserved; duplicate navigation absent in DOM simulation.');
