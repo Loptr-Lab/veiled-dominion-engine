@@ -13,10 +13,12 @@ PACS0001:
     - "field-notes/index.html"
     - "field-notes/putting-ourselves-to-work.html"
     - "field-notes/one-universe-many-entrances.html"
+    - "mayhem/index.html"
+    - "training/training.css"
     - "scripts/check-field-notes-breadcrumbs.cjs"
   fails_silently: "A page renders visible breadcrumb navigation although the HTML and build remain valid."
   justification: "BreadcrumbList is search metadata only throughout the site. Explicit navigation and reading controls remain available."
   verify: "scripts/check-field-notes-breadcrumbs.cjs"
 ```
 
-Use field-notes-breadcrumbs for Field Notes JSON-LD and retain existing site-breadcrumbs metadata elsewhere. Never generate visible breadcrumb trails. Preserve explicit navigation and reading controls. CI must fail when this registry or its required invariant disappears. Deployment and device acceptance are separate from source checks.
+Use field-notes-breadcrumbs for Field Notes JSON-LD and mayhem-breadcrumbs for Mayhem; retain existing site-breadcrumbs metadata elsewhere. Never generate visible breadcrumb trails. Preserve explicit navigation and reading controls. CI must fail when this registry or its required invariant disappears. Deployment and device acceptance are separate from source checks.
