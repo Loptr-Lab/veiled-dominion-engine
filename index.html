@@ -45,257 +45,8 @@
   ]
 }
     </script>
-    <style>
-        /* --- VEILED DOMINION DESIGN SYSTEM --- */
-        :root {
-            --void: #050505;
-            --text-primary: #e0e0e0;
-            --text-muted: #666666;
-            --the-light: #d4a853;
-            --font-main: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            background-color: var(--void);
-            color: var(--text-primary);
-            font-family: var(--font-main);
-            line-height: 1.6;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        a {
-            color: var(--the-light);
-            text-decoration: none;
-            border-bottom: 1px solid transparent;
-            transition: border-bottom 0.3s ease;
-        }
-
-        a:hover {
-            border-bottom: 1px solid var(--the-light);
-        }
-
-        .container {
-            max-width: 720px;
-            margin: 0 auto;
-            padding: 0 24px;
-        }
-
-        section {
-            padding: 120px 0;
-            border-bottom: 1px solid #1a1a1a;
-        }
-
-        h1, h2, h3 {
-            font-weight: 300;
-            letter-spacing: -0.02em;
-        }
-
-        /* Hero mark — the sigil, tagline, and opening line above the headline.
-           Reuses the exact sigil-loptr-lab paint classes and breathing
-           animation defined below (see .footer-mark-row), just scaled up.
-           See DESIGN_BIBLE.md. */
-        .hero-sigil-row {
-            margin-bottom: 28px;
-        }
-        .hero-sigil {
-            width: 96px;
-            height: 96px;
-            display: block;
-        }
-        .hero-eyebrow {
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 0.15em;
-            color: var(--the-light);
-            display: block;
-            margin-bottom: 22px;
-        }
-        .hero-quote {
-            font-size: 1.1rem;
-            font-style: italic;
-            color: var(--text-muted);
-            max-width: 480px;
-            margin-bottom: 44px;
-        }
-
-        .hero-headline {
-            font-size: clamp(2.5rem, 6vw, 4.5rem);
-            margin-bottom: 40px;
-            color: #fff;
-        }
-
-        .hero-sub {
-            font-size: 1.25rem;
-            color: var(--text-muted);
-            max-width: 560px;
-            margin-bottom: 32px;
-        }
-
-        .hero-ctas {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px;
-            margin-top: 8px;
-        }
-
-        .section-title {
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 0.15em;
-            color: var(--the-light);
-            margin-bottom: 40px;
-            display: block;
-        }
-
-        p {
-            margin-bottom: 24px;
-            color: var(--text-muted);
-        }
-
-        .glow-text {
-            color: var(--the-light);
-            text-shadow: 0 0 20px rgba(212, 168, 83, 0.3);
-        }
-
-        .roles-list,
-        .funding-list {
-            list-style: none;
-        }
-
-        .roles-list li,
-        .funding-list li {
-            margin-bottom: 32px;
-            padding-left: 20px;
-            border-left: 2px solid #1a1a1a;
-            transition: border-color 0.3s ease;
-        }
-
-        .roles-list li:hover,
-        .funding-list li:hover {
-            border-left: 2px solid var(--the-light);
-        }
-
-        .role-title,
-        .funding-title {
-            font-size: 1.25rem;
-            color: #fff;
-            margin-bottom: 8px;
-            display: block;
-        }
-
-        .role-desc,
-        .funding-desc {
-            font-size: 0.95rem;
-            display: block;
-            color: var(--text-muted);
-        }
-
-        .cta-final {
-            font-size: 1.5rem;
-            color: #fff;
-            margin-top: 40px;
-        }
-
-        .button-link {
-            display: inline-block;
-            padding: 15px 40px;
-            border: 1px solid var(--the-light);
-            color: var(--the-light);
-            text-decoration: none;
-            font-size: 0.95rem;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-        }
-
-        .button-link:hover {
-            background: rgba(212, 168, 83, 0.08);
-        }
-
-        .button-link.ghost {
-            border-color: #1a1a1a;
-            color: var(--text-primary);
-        }
-
-        .button-link.ghost:hover {
-            border-color: var(--the-light);
-            color: var(--the-light);
-            background: transparent;
-        }
-
-        .secondary-link {
-            display: inline-block;
-            margin-top: 18px;
-            font-size: 0.95rem;
-        }
-
-        .footer-note {
-            font-size: 0.75rem;
-            color: #333;
-            text-align: center;
-            padding: 40px 0;
-        }
-
-        .footer-link {
-            display: inline-block;
-            margin-top: 10px;
-        }
-
-        .footer-links {
-            display: flex;
-            justify-content: center;
-            gap: 24px;
-            flex-wrap: wrap;
-        }
-
-        /* Property sigils — see DESIGN_BIBLE.md. Same nested-line grammar
-           and breathing rhythm as the Obsidian Realm sigil on Duet. */
-        .footer-mark-row {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            margin-bottom: 6px;
-        }
-        .mark-icon {
-            width: 18px;
-            height: 18px;
-            flex-shrink: 0;
-        }
-        .sigil-loptr-lab .ring {
-            fill: none;
-            stroke: #1a1a1a;
-            stroke-width: 1.5;
-        }
-        .sigil-loptr-lab .spoke,
-        .sigil-loptr-lab .node,
-        .sigil-loptr-lab .frame {
-            fill: none;
-            stroke: var(--text-muted);
-            stroke-width: 1.5;
-            stroke-linejoin: round;
-        }
-        .sigil-loptr-lab .core {
-            fill: var(--the-light);
-            animation: sigil-breathe 7s ease-in-out infinite;
-        }
-        @keyframes sigil-breathe {
-            0%, 100% { opacity: 1; }
-            50% { opacity: 0.5; }
-        }
-        @media (prefers-reduced-motion: reduce) {
-            .sigil-loptr-lab .core { animation: none; }
-        }
-    </style>
+    <link rel="stylesheet" href="training/training.css?v=20261129-studio-reading">
+    <script src="training/training-display.js"></script>
 
 <link rel="canonical" href="https://loptrlab.com/">
 <meta name="description" content="Explore accessible technology, creative learning and consumer experience through open research on human well-being, leadership and trust.">
@@ -310,7 +61,9 @@
 <meta property="og:image" content="https://raw.githubusercontent.com/Loptr-Lab/veiled-dominion-engine/main/.github/social-preview.png">
 <meta name="twitter:image" content="https://raw.githubusercontent.com/Loptr-Lab/veiled-dominion-engine/main/.github/social-preview.png">
 </head>
-<body>
+<body class="studio-home">
+    <a class="skip-link" href="#experience">Skip to experiences</a>
+    <header class="masthead" aria-label="Reading preferences"></header>
 
     <section>
         <div class="container">
@@ -330,9 +83,9 @@
             <span class="hero-eyebrow">the keeper</span>
             <p class="hero-quote">An archive of games, stories, and the people carrying them — built in the open, one world at a time.</p>
             <h1 class="hero-headline">Designing Humanity into Technology</h1>
-            <p class="hero-sub"><strong>Experience the decisions you make for others.</strong></p>
+            <p class="hero-sub"><strong>Consider the experience of the people affected by your decisions.</strong></p>
             <p>Loptr Lab is an open-source multimedia studio exploring how technology, entertainment and everyday experiences influence human well-being and performance.</p>
-            <p>Through games, storytelling, music and interactive learning, we invite business leaders to experience the consumer journey firsthand. What encourages participation? What creates unnecessary stress? What makes someone want to return?</p>
+            <p>Through games, storytelling, music and interactive learning, we invite business leaders to explore familiar experiences from a different perspective. What encourages participation? What creates unnecessary stress? What makes someone want to return?</p>
             <div class="hero-ctas">
                 <a class="button-link" href="#experience">Begin your journey</a>
                 <a class="button-link ghost" href="training/research/">Explore our research</a>
@@ -344,7 +97,7 @@
     <section id="experience" aria-labelledby="experience-title">
         <div class="container">
             <h2 id="experience-title" class="section-title">Experience the consumer journey</h2>
-            <p>Choose an experience that interests you. Play, listen, explore or create at your own pace.</p>
+            <p>Choose an experience that interests you. Play, listen, explore or create at your own pace. You do not need to complete every activity. A short experience can prompt a useful question, but it cannot recreate another person's lived experience.</p>
             <ul class="roles-list">
                 <li><h3 class="role-title"><a href="https://duet.loptrlab.com/">DUET — Rethinking success</a></h3><p class="role-desc">What happens when winning requires restraint rather than domination?</p></li>
                 <li><h3 class="role-title"><a href="https://loptr-lab.github.io/pay-it-forward/">Play It Forward — Beyond the transaction</a></h3><p class="role-desc">A concert ends. The relationships, memories and opportunities do not have to.</p></li>
@@ -355,7 +108,7 @@
             </ul>
             <h2 class="section-title">Before you return to work, consider</h2>
             <ul class="roles-list"><li>What made this experience easier or harder to navigate?</li><li>When did you feel in control?</li><li>What encouraged you to continue?</li><li>How might the decisions you make at work affect someone else's experience?</li></ul>
-            <p>The systems we design influence the lives people lead. Explore the <a href="training/research/">research behind these questions</a> and consider what applies in your organization. No personal disclosure is required. These are reflection opportunities, not clinical assessments or proven mental-health interventions.</p>
+            <p>The systems we design influence the lives people lead. Explore the <a href="training/research/">research behind these questions</a> and consider what applies in your organization. No personal disclosure is required. Take a break or leave whenever you wish. These experiences invite reflection; they do not measure empathy, simulate disability or establish mental-health or performance outcomes.</p>
         </div>
     </section>
     <section id="accountability" aria-labelledby="accountability-title">
@@ -365,6 +118,9 @@
             <p>We build in public so people can follow what we intended, what we tried, what worked, what failed and what changed. That means communicating uncertainty, acknowledging mistakes, explaining corrections and distinguishing promises from demonstrated results.</p>
             <p>Transparency does not mean exposing someone's private information. People choose whether to participate, what they disclose and how they are credited.</p>
             <p>Follow the <a href="field-notes/">Field Notes</a>, examine our <a href="https://github.com/Loptr-Lab/veiled-dominion-engine">public development record</a>, or raise a question through the <a href="https://github.com/Loptr-Lab/veiled-dominion-engine/issues">existing issue tracker</a>. Accountability is part of the experience, not a marketing campaign.</p>
+            <h3>Put leadership into practice.</h3>
+            <p>Gods of Mayhem is where we put these principles to work. Play, collaborate and test your decisions alongside others. Explain your choices, welcome criticism and change course when the evidence calls for it. Leadership is earned through responsibility, not title or spending power.</p>
+            <p><a class="button-link" href="https://mayhem.loptrlab.com/">Enter Gods of Mayhem</a></p>
         </div>
     </section>
 
@@ -431,12 +187,7 @@
             <p>Our research is open because knowledge should travel. Our experiences are designed to encourage participation, not dependency.</p>
             <p>Money keeps the work going. People give it purpose.</p>
             <p>Financial support is optional. The <a href="https://github.com/ibloud/ibloud.github.io/blob/main/MISSION.md">mission and participation terms</a> apply regardless of funding.</p>
-            <p style="margin-bottom: 0;">
-                <a class="button-link" href="https://github.com/sponsors/Loptr-Lab">Support on GitHub Sponsors</a>
-            </p>
-            <p style="margin-bottom: 0;">
-                <a class="secondary-link" href="https://www.patreon.com/c/LoptrLab/">Prefer Patreon? Support Loptr Lab there instead.</a>
-            </p>
+            <p><a href="https://mayhem.loptrlab.com/#community-funding">See how we sustain the work through Gods of Mayhem</a>. Participation remains open whether or not you contribute financially.</p>
         </div>
     </section>
 
