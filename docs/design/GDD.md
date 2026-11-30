@@ -8,7 +8,7 @@ Veiled Dominion is a four-player chess variant that reimagines the board not as 
 
 **Design question:** Every game teaches you to become more powerful. What if the lesson was the opposite?
 
-The canonical target is the four-player game on a 14×14 cross-shaped board. See `docs/CANON_AND_CONTINUITY.md` for source authority and continuity boundaries.
+The current design target is a four-player game on a 14×14 cross-shaped board. The rules guide is provisional; a stable, ratified game canon has not yet been established. See `docs/CANON_AND_CONTINUITY.md` for source authority and continuity boundaries.
 
 ## 2. Core Pillars
 
@@ -33,11 +33,11 @@ Rebirth's stated immunity to Veiling conflicts with the broader loss-of-control 
 
 Duet's experimental Fog Mode uses elevation on chessboard squares to test how terrain height shapes sight and fog of war. This is an intentional spatial prototype: lessons from the grid can inform a future actual-map, MOBA-style direction for the four-player game. This design intent does not promote Duet's 8×8 layout, elevation values, sight radii, HP combat, attack modifiers, or hidden-information rules into four-player canon; those mechanics remain experimental until separately reviewed and adopted.
 
-### Canonical game documentation
+### Current game-design documentation
 
 - `docs/CANON_AND_CONTINUITY.md` — source hierarchy, continuity boundaries, cross-repository contract, and unresolved decisions.
-- `docs/design/GDD.md` — canonical four-player design intent and system overview.
-- `docs/RULEBOOK_v0.1` — playable four-player rules baseline, including turn structure and victory conditions.
+- `docs/design/GDD.md` — working four-player design direction and system overview.
+- `docs/RULEBOOK_v0.1` — provisional rules guide for the four-player design, including the currently written turn structure and victory conditions; not ratified canon.
 - `docs/gameplay/rules.md` — gameplay rules and edge-case documentation; reconcile it through explicit review if it diverges from the rulebook.
 
 ### Intended C#/Unity implementation
@@ -75,6 +75,20 @@ That harness is not the canonical four-player Veiled Dominion engine. Do not imp
 
 ## 5. World of Games: Learning Arc and Mode Boundaries
 
+### Choose a starting path
+
+The experience is intended to offer different doors rather than force every player through one ladder. These are design paths, not a claim that all modes or quick-start materials are finished.
+
+| Player choice | What it offers | Development status |
+| --- | --- | --- |
+| Simple start | A short dice game of chance for players who want an easy first round. | The entry point is a design goal; its concise playable rules still need to be written. |
+| Cards and resources | The standalone card game, side quests, politics, and deck expression. | Separate mode concept; card rules and resources are not yet a complete ruleset. |
+| Strategy play | Explore the current four-player rules guide and test the written board mechanics. | Version 0.1 working guide; decisions remain open and may change. |
+| Philosophy and design | Discuss why a rule rewards a behavior, how restraint and asymmetric power should feel, and who benefits from a system. Reading references give this conversation shared language. | Open to players who prefer analysis and discussion; no advanced play credentials required. |
+
+Players should be able to start where they are comfortable, move deeper, or stay with the format they enjoy. The learning arc is an invitation to explore, not a gate or a promise that the underlying canon is settled.
+
+
 The product direction is a connected world of games that can grow with a player: begin with a simple game of chance using dice, move into cards and resource management, then strategy, and eventually leadership. This is an educational progression across related experiences, not a mandatory release order or a claim that every mode is implemented.
 
 | Experience | Design intent | Status and boundary |
@@ -92,7 +106,7 @@ When opposing players encounter one another under Fog of War, the intended resol
 
 ### MOBA direction and promotion boundary
 
-The intended MOBA scenario is a team facing Daughter and Death as the Nexus-like opposing objective. PIXIE and Mortis may be playable defenders, extending the four-against-one premise of *Violet's Revenge*. More than one Queen can make sense in this team mode because heroes and roles are distributed across a team; that is not a change to four-player chess. The canonical chess variant retains the single Rebirth piece in the Rebirth army and its existing promotion boundary. MOBA hero count, repeated Queens, team composition, and objective rules remain open balance decisions.
+The intended MOBA scenario is a team facing Daughter and Death as the Nexus-like opposing objective. PIXIE and Mortis may be playable defenders, extending the four-against-one premise of *Violet's Revenge*. More than one Queen can make sense in this team mode because heroes and roles are distributed across a team; that is not a change to four-player chess. The current four-player guide describes one Rebirth piece in the Rebirth army and a promotion boundary; these remain working rules that can be reviewed and revised. MOBA hero count, repeated Queens, team composition, and objective rules remain open balance decisions.
 
 ### How intentional gaps support the team
 
