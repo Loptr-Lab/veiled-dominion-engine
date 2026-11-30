@@ -106,6 +106,14 @@ Rebirth emits a 1-square aura (the 8 adjacent squares + her current square).
 
 ---
 
+## 8.0 Edge Cases & Engine Clarifications
+
+*   **Can Rebirth capture a Veiled piece?** Yes. A Veiled piece cannot capture, but it can still be captured by standard rules.
+*   **Enemy enters the Aura:** If an enemy piece moves *into* the Radius of Ruin, it becomes Veiled at the end of that enemy player's turn.
+*   **Aura Reapplication:** A piece is either Veiled or it is not. Reapplication does not replace the owner-turn expiration contract; implementation behavior must be deterministic and regression-tested in the canonical engine once that engine is confirmed.
+*   **Rebirth Dash Interaction:** Pieces Rebirth passes through during a Dash are *not* affected by the Radius of Ruin. The Aura applies only to pieces within the 1-square radius of the square she ends on.
+*   **Death Movement:** Death can freely move into squares attacked by enemies. He cannot be put in "Check."
+
 ## 9. Cross-Mode Design Status (Not Additional Playable Rules)
 
 The preceding sections define the current four-player chess baseline. The following notes record connected experience concepts; they do not add actions, movement, promotion, victory conditions, or components to that baseline.
@@ -117,12 +125,3 @@ The preceding sections define the current four-player chess baseline. The follow
 * **Future MOBA concept:** teams face Daughter and Death as a Nexus-like objective; PIXIE and Mortis may be playable defenders, extending the four-against-one premise of *Violet's Revenge*. Multiple Queens may suit that team mode, subject to balance work. This does not alter the single Rebirth piece in the current four-player chess baseline or its promotion rules.
 
 These are design directions, not approved implementation or a complete rules specification. The Fog-to-map transition is tracked in [issue #78](https://github.com/Loptr-Lab/veiled-dominion-engine/issues/78). Any future mode must receive its own complete and accessible rules before it is presented as playable.
-
-## 8.0 Edge Cases & Engine Clarifications
-
-*   **Can Rebirth capture a Veiled piece?** Yes. A Veiled piece cannot capture, but it can still be captured by standard rules.
-*   **Enemy enters the Aura:** If an enemy piece moves *into* the Radius of Ruin, it becomes Veiled at the end of that enemy player's turn.
-*   **Aura Reapplication:** A piece is either Veiled or it is not. Reapplication does not replace the owner-turn expiration contract; implementation behavior must be deterministic and regression-tested in the canonical engine once that engine is confirmed.
-*   **Rebirth Dash Interaction:** Pieces Rebirth passes through during a Dash are *not* affected by the Radius of Ruin. The Aura applies only to pieces within the 1-square radius of the square she ends on.
-*   **Death Movement:** Death can freely move into squares attacked by enemies. He cannot be put in "Check."
-
