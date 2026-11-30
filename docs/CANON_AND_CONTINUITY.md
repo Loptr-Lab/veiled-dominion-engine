@@ -4,7 +4,7 @@
 
 This document defines which Veiled Dominion sources have authority, how related tellings connect, and how experimental mechanics may enter the canonical game. It is a continuity policy, not a replacement for the rulebook.
 
-The canonical game is the four-player, 14×14 cross-board design maintained in `Loptr-Lab/veiled-dominion-engine`. `Loptr-Lab/duet-solo-hackathon` is a separate experimental mechanics lab and does not set four-player rules.
+The current game-design target is a four-player, 14×14 cross-board experience maintained in `Loptr-Lab/veiled-dominion-engine`. This is a development target, not a ratified or locked game canon. `Loptr-Lab/duet-solo-hackathon` is a separate experimental mechanics lab and does not set four-player rules.
 
 ## Project invariant
 
@@ -19,10 +19,10 @@ When sources conflict, use the following order and preserve the lower-ranked sou
 1. **Primary narrative canon**
    - Death's Daughter origin myth / manga
    - The Daughter's Curriculum
-2. **Current game canon**
+2. **Current game-design references (provisional)**
    - `docs/design/GDD.md`
    - `docs/RULEBOOK_v0.1`
-   - The four-player, 14×14 cross-board game is the canonical rules target.
+   - These documents record the current four-player, 14×14 cross-board design target and working rules guide. They are references for development, not a ratified canon or a claim that the rules are final.
 3. **Adaptation**
    - Urban Alien Adventures
 4. **Separate reinterpretation**
@@ -52,9 +52,9 @@ The Death's Daughter origin material establishes Rebirth's mythic origin, sovere
 - **Scale.** She can describe an enormous cosmic problem in language from everyday life. In the ecological satire concept, Gaia cries out after humanity’s exploitation and the Galactic Council hears her. Earth becomes the subject of a bidding war, like a neighborhood being gentrified, while people are too absorbed in petty feuds to recognize that they are not alone or care for the home that sustains them. Use the neighborhood analogy to ground her delivery. The Council and bidding war are story-treatment material and this note sets no game rules.
 - **Continuity check.** Read the scene aloud. Check whose line carries the joke, whether the humor makes room for something painful, and whether the cosmic stakes remain concrete. Keep Rebirth’s perspective distinct from PIXIE’s interface voice and the Grad Student’s narration.
 
-### Game canon
+### Working game design
 
-The current game canon is the four-player design documented in this repository. Its core mechanics include Rebirth's asymmetric power, Death as uncapturable mentor and anchor, Radius of Ruin, Veiling, Sanctuary, Martyr's Boon, Soul Reservoir, Leadership/Mercy victory, standard checkmate, and the Mortal factions' collective victory condition.
+The current four-player design guide explores Rebirth's asymmetric power, Death as uncapturable mentor and anchor, Radius of Ruin, Veiling, Sanctuary, Martyr's Boon, Soul Reservoir, Leadership/Mercy victory, standard checkmate, and a collective Mortal victory condition. The rules are still in development; this list describes the working design, not a set of ratified, balanced, or locked canon decisions.
 
 ### Adaptation
 
