@@ -98,6 +98,18 @@ The product direction is a connected world of games that can grow with a player:
 | Strategy chess | The four-player asymmetric chess variant documented in `docs/RULEBOOK_v0.1`. | Current canonical baseline. |
 | MOBA / leadership | A team-based map experience about coordinating roles, defending objectives, and exercising leadership. | Future mode concept; map, combat, duration, and balance are not specified. |
 
+### Lore, ink, character learning, and spectators
+
+Narrative and gameplay are connected parts of the experience. Lore should make a mechanic matter in the world; mechanics should give the story choices, costs, and consequences. The design is for both active players and people watching a match.
+
+* **For players:** character briefings and optional post-match notes can connect a character's motives to their actual abilities, choices, costs, synergies, and counterplay. Story can help a player understand how to play a character without replacing the rules or claiming that a character's lore changes legal moves.
+* **For spectators:** Ink-authored scene or commentary beats can respond to approved match events and explain why a turning point mattered. Replays can pair the mechanical event with the character's point of view, helping viewers follow the match as a story. Spectator presentation must not reveal hidden information to players.
+* **For the team:** lore writers, Ink authors, game designers, illustrators, and playtesters should iterate together. Each narrative beat should map to an observable, named game event or an explicitly authored story choice. The game engine remains the authority for rules and state; Ink presents and varies narrative, but does not decide legality, results, or canon by itself.
+
+Inkle's *Heaven's Vault* is a relevant process reference: Inkle describes Ink tracking knowledge and previous choices so that dialogue and story can respond to what a player has learned or missed. Its designers also describe keeping narrative presentation flexible while game code handles systemic behavior. That is an inspiration for a state-linked narrative layer, not a claim that this project has implemented Ink or copied *Heaven's Vault*.
+
+References: [Inkle's *Heaven's Vault* press kit](https://www.inklestudios.com/press/heavensvault/), [Game Developer interview with Inkle's co-founders](https://www.gamedeveloper.com/design/knockin-on-i-heaven-s-vault-i-how-inkle-designed-its-first-3d-game), and the existing [Ink continuity exercise](../../training/NARRATIVE_CONTINUITY_INK.md).
+
 ### Reading lenses for design decisions
 
 The project's [Threshold reading path](../training/threshold.html) already connects selected books to design questions. Use them to help a table discuss choices; they do not set mechanics or ratify canon.
