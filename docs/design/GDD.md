@@ -98,6 +98,14 @@ The product direction is a connected world of games that can grow with a player:
 | Strategy chess | The four-player asymmetric chess variant documented in `docs/RULEBOOK_v0.1`. | Current canonical baseline. |
 | MOBA / leadership | A team-based map experience about coordinating roles, defending objectives, and exercising leadership. | Future mode concept; map, combat, duration, and balance are not specified. |
 
+### Reading lenses for design decisions
+
+The project's [Threshold reading path](../training/threshold.html) already connects selected books to design questions. Use them to help a table discuss choices; they do not set mechanics or ratify canon.
+
+- [*Rules of Play* by Katie Salen and Eric Zimmerman](../training/threshold.html#rules-of-play) offers vocabulary for win conditions, feedback loops, and asymmetric balance.
+- [*The Art of Game Design* by Jesse Schell](../training/threshold.html#art-of-game-design) is a systems-design lens for testing whether the cost, reward, and alternatives in Martyr's Boon are clear.
+- [*Ancillary Justice* by Ann Leckie](../training/threshold.html#ancillary-justice) offers a narrative lens on identity, power, and restraint. It does not supply game abilities or story canon.
+
 ### Fog, elevation, encounters, and movement references
 
 Duet's elevated squares and Fog of War are a spatial prototype. Three-dimensional chess is a reference for thinking about layered positions and how elevation changes sight; it does not select a particular 3D chess ruleset or make Duet's numeric vision rules canonical. For future map movement, Federation Commander and Federation & Empire are reference points for Star Trek-inspired tactical and operational movement. The exact source rules, scale, and adaptation have not been selected. These references are design research, not licenses or copied rules.
