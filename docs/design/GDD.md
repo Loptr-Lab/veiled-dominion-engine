@@ -73,7 +73,48 @@ That harness is not the canonical four-player Veiled Dominion engine. Do not imp
 - Historical blueprints and older rulebooks remain design provenance, not current mechanics.
 - Narrative adaptations and the standalone film reinterpretation remain distinct from rules authority.
 
-## 5. Documentation Rules
+## 5. World of Games: Learning Arc and Mode Boundaries
+
+The product direction is a connected world of games that can grow with a player: begin with a simple game of chance using dice, move into cards and resource management, then strategy, and eventually leadership. This is an educational progression across related experiences, not a mandatory release order or a claim that every mode is implemented.
+
+| Experience | Design intent | Status and boundary |
+| --- | --- | --- |
+| Dice | A low-barrier game of chance that introduces uncertainty and shared resolution. | Direction; exact game and rules remain open. |
+| Standalone card game | A Hearthstone-like, expandable game for side quests, political play, and distinct play styles. The many deck types let a player's own deck express point of view, identity, and the privilege or access that shapes it. | Direction; a separate card game, not a rule that all board modes require cards. Collection size or purchase must not become a proxy for authority or a guaranteed competitive advantage. |
+| Strategy chess | The four-player asymmetric chess variant documented in `docs/RULEBOOK_v0.1`. | Current canonical baseline. |
+| MOBA / leadership | A team-based map experience about coordinating roles, defending objectives, and exercising leadership. | Future mode concept; map, combat, duration, and balance are not specified. |
+
+### Fog, elevation, encounters, and movement references
+
+Duet's elevated squares and Fog of War are a spatial prototype. Three-dimensional chess is a reference for thinking about layered positions and how elevation changes sight; it does not select a particular 3D chess ruleset or make Duet's numeric vision rules canonical. For future map movement, Federation Commander and Federation & Empire are reference points for Star Trek-inspired tactical and operational movement. The exact source rules, scale, and adaptation have not been selected. These references are design research, not licenses or copied rules.
+
+When opposing players encounter one another under Fog of War, the intended resolution is a diplomacy exchange. A card frames the available resolution or stakes; a die clarifies uncertainty only when the card does not settle the result. This is a design principle, not yet a complete deterministic procedure: initiative, card timing, permissible outcomes, ties, retreat, and the interaction with movement costs still need definition before implementation or competitive play.
+
+### MOBA direction and promotion boundary
+
+The intended MOBA scenario is a team facing Daughter and Death as the Nexus-like opposing objective. PIXIE and Mortis may be playable defenders, extending the four-against-one premise of *Violet's Revenge*. More than one Queen can make sense in this team mode because heroes and roles are distributed across a team; that is not a change to four-player chess. The canonical chess variant retains the single Rebirth piece in the Rebirth army and its existing promotion boundary. MOBA hero count, repeated Queens, team composition, and objective rules remain open balance decisions.
+
+### How intentional gaps support the team
+
+A documented open question can be an invitation to contribute: researching a movement reference, proposing a diplomacy procedure, testing a card interaction, or mapping an accessibility need. These bounded gaps are meant to build shared understanding, morale, and a sense of authorship across related projects. They are not undisclosed defects, promises of employment, or a reason to leave player-facing rules vague. Before a mode is playable, its rules must be explicit. Before work begins, contributors need a clear scope, time commitment, publicness, credit choice, and exit path; paid production requires a separate written agreement. See `CONTRIBUTING.md` and the studio mission.
+
+## 6. Business Model, Team, and Live / Work / Play Vision
+
+The commercial question is how a welcoming entry point can support a durable family of experiences. The current hypothesis is a learnable starter experience that opens into optional deeper play, story, and deck-building. Starter access, additional decks, expansions, events, and related creative work are possible product areas to research, not approved prices, revenue forecasts, or launch commitments. The model should keep the basic learning path accessible and make the value of optional purchases legible. Deck ownership can express perspective and privilege inside the fiction; it should not let spending buy team authority, canon control, or a guaranteed win.
+
+The team model follows the same progression as the games: people can enter through a small, bounded task, learn through review and playtesting, take ownership of a system, and grow into coordination or leadership when they choose. Connected repos are intended to build on one another so skills and relationships can develop over time. Collaboration, credit, belonging, and morale are goals in their own right. They do not substitute for wages, and unpaid participation must not be described as a job, promised path to employment, or compensation.
+
+The wider live / work / play vision is to explore rehabilitating property into accessible places where people can live, work, learn, create, and play together. Residents and local participants should help shape the design and governance. No property, financing, rehabilitation, or operating program is claimed to exist as a result of this concept.
+
+Universal basic income is a long-term social vision already stated in the studio mission. It belongs in the conversation about who benefits from productivity, creative work, housing, and community infrastructure. It is not a current payment from Loptr Lab, a project benefit, or compensation for participation. People on fixed incomes and people with circumstances that could qualify them for public support should be able to participate in shaping this work without being asked to disclose private records or assume that participation is financially safe. Any effect on an individual's benefits depends on their own circumstances and applicable program rules; the project does not determine eligibility. This is a design and policy conversation, not benefits, legal, housing, or tax advice.
+
+## 7. Paragon as a Process Reference
+
+Paragon is a reference for creative permission, a mix of team perspectives, learning through player response, and a game designed to grow—not a source of mechanics, characters, assets, or business guarantees. In a 2015 GameSpot interview, executive producer John Wasilczyk described the rare freedom to “make anything,” the team’s mix of action-game and MOBA experience, and the intention to observe how players interacted with the game and adapt it. The useful connection is the development posture: combine different expertise, make the experience understandable, learn from real play, and evolve deliberately. It does not mean Paragon's design or commercial outcome can be transferred to Veiled Dominion.
+
+Reference: [GameSpot interview with John Wasilczyk](https://www.gamespot.com/articles/epic-talks-moving-from-gears-of-war-to-mobas-with-/1100-6432936/).
+
+## 8. Documentation Rules
 
 - Do not silently promote experimental mechanics.
 - Do not rewrite historical material as current canon.
