@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Loptr Lab</title>
+    <link>https://loptrlab.com/</link>
+    <description>Accessible technology, creative learning, and studio research from Loptr Lab. Field Notes document what we build, test, learn, and explore.</description>
+    <language>en-US</language>
+    <lastBuildDate>Wed, 02 Dec 2026 16:27:22 GMT</lastBuildDate>
+    <generator>Loptr Lab</generator>
+    <atom:link href="https://loptrlab.com/feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://loptrlab.com/atom.xml" rel="alternate" type="application/atom+xml" />
+    <item>
+      <title>A World of Games That Grows With You</title>
+      <link>https://loptrlab.com/field-notes/a-world-of-games-that-grows-with-you.html</link>
+      <guid isPermaLink="true">https://loptrlab.com/field-notes/a-world-of-games-that-grows-with-you.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>How Veiled Dominion connects game progression, ethical business design, collaborative team building, UBI, and a live/work/play property vision.</description>
+      <category>Field Notes</category>
+      <category>Game Design</category>
+      <category>Creative Technology</category>
+      <category>Studio Vision</category>
+      <category>Accessibility</category>
+    </item>
+    <item>
+      <title>Putting Ourselves to Work: From Disability Benefits to Accessible Entrepreneurship</title>
+      <link>https://loptrlab.com/field-notes/putting-ourselves-to-work.html</link>
+      <guid isPermaLink="true">https://loptrlab.com/field-notes/putting-ourselves-to-work.html</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A studio research statement on accessible entrepreneurship, sustainable paid work and benefits-aware economic participation.</description>
+      <category>Field Notes</category>
+      <category>Accessible Work</category>
+      <category>Entrepreneurship</category>
+      <category>Economic Security</category>
+      <category>Accessibility</category>
+    </item>
+    <item>
+      <title>One Universe, Many Entrances: Designing Transmedia Systems Without Losing Continuity</title>
+      <link>https://loptrlab.com/field-notes/one-universe-many-entrances.html</link>
+      <guid isPermaLink="true">https://loptrlab.com/field-notes/one-universe-many-entrances.html</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A transmedia systems case study connecting source authority, narrative canon, rights, deployment integrity and accessible entrepreneurship.</description>
+      <category>Field Notes</category>
+      <category>Transmedia</category>
+      <category>Continuity</category>
+      <category>Rights and Provenance</category>
+      <category>Accessibility</category>
+    </item>
+  </channel>
+</rss>
