@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://loptrlab.com/sitemap.xml
+Sitemap: https://loptrlab.com/feed.xml
