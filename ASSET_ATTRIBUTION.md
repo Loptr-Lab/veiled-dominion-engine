@@ -31,4 +31,4 @@ At present, `assets/` contains placeholder SVGs created for scaffolding and inte
 - Author: original, built for this project
 - Source: n/a (original work, not third-party)
 - License: same as repo (MIT)
-- Notes: derived from the studio's existing dolphin/dragon marks and the Obsidian Realm sigil grammar; see `docs/design/DESIGN_BIBLE.md`
+- Notes: derived from the studio's existing dolphin/dragon marks and the Obsidian Realm sigil grammar; see `docs/design/DESIGN_BIBLE.md`. `sigils/sigil-loptr-lab-avatar.png` is a static raster export of the Loptr Lab sigil in the studio homepage palette.
