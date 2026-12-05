@@ -60,6 +60,8 @@ The wider doctoral project compares Loptr Lab with approximately two or three in
 
 This repository should document Loptr Lab's own practice accurately. It should not manufacture comparisons, findings, or scholarly conclusions that have not yet been established through the research method.
 
+The public Field Note [Designing the Invisible: What Scarlet Nexus Teaches Us About Building Original IP](https://loptrlab.com/field-notes/designing-the-invisible.html) records a contextual corporate-studio development comparison: evaluation builds, knowledge-sharing across disciplines, relationships in game design, and soundtrack-led transmedia production. It informs RQ2 and RQ3 as a question-generating reference, not a selected independent-studio case, a research finding, or evidence that the same resources or outcomes are available to Loptr Lab.
+
 ## Current research-relevant decisions
 
 - **Canonical:** The four-player repository is the rules authority.

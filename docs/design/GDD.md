@@ -148,6 +148,10 @@ Paragon is a reference for creative permission, a mix of team perspectives, lear
 
 Reference: [GameSpot interview with John Wasilczyk](https://www.gamespot.com/articles/epic-talks-moving-from-gears-of-war-to-mobas-with-/1100-6432936/).
 
+### Scarlet Nexus as a comparative reference
+
+[Designing the Invisible: What Scarlet Nexus Teaches Us About Building Original IP](https://loptrlab.com/field-notes/designing-the-invisible.html) examines relationship-dependent abilities, differing character perspectives, the studio's evaluation-build process and musical identity. These inform research questions about existing narrative presentation, diplomacy and accessible multimodal cues; they do not authorize new mechanics, hidden-information disclosures, asset reuse or canon changes. See [Bandai Namco Studios' development retrospective](https://www.bandainamcostudios.com/en/behind-the-game/472).
+
 ## 8. Documentation Rules
 
 - Do not silently promote experimental mechanics.
