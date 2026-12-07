@@ -2,12 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://loptrlab.com/</id>
   <title>Loptr Lab</title>
-  <updated>2026-12-06T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://loptrlab.com/atom.xml" />
   <link rel="alternate" type="application/rss+xml" href="https://loptrlab.com/feed.xml" />
   <link rel="alternate" type="text/html" href="https://loptrlab.com/" />
   <author><name>Loptr Lab</name></author>
   <subtitle>Accessible technology, creative learning, and studio research. Field Notes document what we build, test, learn, and explore.</subtitle>
+  <entry><id>https://loptrlab.com/field-notes/bridge-between-worlds.html</id><title>The Bridge Between Worlds: From Why So Serious? to Wembley</title><link rel="alternate" href="https://loptrlab.com/field-notes/bridge-between-worlds.html" /><published>2026-12-07T00:00:00Z</published><updated>2026-12-07T00:00:00Z</updated><summary>Public production pitch for independent, accessible transmedia entertainment and the Road to Wembley pilot.</summary></entry>
   <entry>
     <id>https://loptrlab.com/field-notes/artist-agreements-living-catalogue.html</id>
     <title>The Living Catalogue: Artist Agreements Before the First Recording</title>
