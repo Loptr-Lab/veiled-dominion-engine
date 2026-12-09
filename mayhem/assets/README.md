@@ -18,3 +18,7 @@ The banner depicts a gold-faced gaming mascot wearing a headset with green circu
 ## Persistent PIXIE mark — 15 November 2026
 
 `pixie-companion-sigil.png` reuses the approved canonical guidance mark byte-identically via Holdings. SHA-256: `8900781e2d0c5f8873ccc975395253fb5c609a92077a74940af121c9317eed12`. It replaces the persistent control’s generic Unicode star; page-specific Mayhem artwork and breathing sigil remain intact. No generated art or new identity is introduced.
+
+## Master Plan vertical sigil — 9 December 2026
+
+The owner approved the gold-and-teal vertical graphic in the Master Plan mockup for right-hand placement. `master-plan-sigil.webp` is a static 300 × 578 WebP crop of that approved illustration (cropped from the original 1448 × 1086 mockup, then resized and web-compressed; not a newly drawn replacement). SHA-256: `90f1ad55e2ea87161691d6fc4d713539937a92736cc5f6de16dd98741d92d3dd`. Source approval is for the Mayhem presentation; no new broader licensing grant or change to the existing GoM or PIXIE identity. The five marks are preserved in their original order; their value names are not assigned here because the canonical list was not confirmed. Only a small overlay at the central jewel breathes using the existing Loptr Lab core-only seven-second opacity convention. Rings, geometry, five marks and layout remain static. Reduced-motion disables the effect. The existing Mayhem breathing emblem also follows the core-only rule; its geometry is unchanged.
