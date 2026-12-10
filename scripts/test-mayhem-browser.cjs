@@ -42,15 +42,18 @@ const report = process.env.MAYHEM_AXE_REPORT || "/tmp/mayhem-axe.json";
   ok(await guide.locator('img').count() === 1, 'approved sigil reused');
   await p.keyboard.press('Enter');
   ok(await p.locator('a[href="https://github.com/Loptr-Lab/veiled-dominion-engine/issues"]').count()>0,'existing public contribution route');
-  ok(await p.locator('#site-breadcrumbs').count() === 1, 'Mayhem breadcrumb JSON-LD');
+  ok(await p.locator('#mayhem-breadcrumbs').count() === 1, 'Mayhem breadcrumb JSON-LD');
+  ok(await p.locator('#readiness-review').isVisible(), 'public assignment board');
+  ok(await p.locator('.mayhem-hero a[href="#readiness-review"]').count() === 1, 'hero assignment CTA');
+  for (const route of ['https://github.com/ibloud/pixie-holdings/issues/74','https://github.com/ibloud/ibloud.github.io/issues/44','https://github.com/ibloud/pixie-holdings/issues/14','https://github.com/ibloud/pixie-holdings/issues/16','https://github.com/Loptr-Lab/veiled-dominion-engine/issues/90']) ok(await p.locator('#readiness-review a[href="'+route+'"]').count()>0, 'existing assignment '+route);
   ok(await p.locator('#community-funding').isVisible(), 'open organizational support section');
   ok(/Open participation paths, not paid tiers/i.test(await p.locator('#play').innerText()), 'play paths are not sponsorship tiers');
   for (const href of [
     'https://buymeacoffee.com/loptrlab',
     'https://www.patreon.com/LoptrLab/',
-    'https://github.com/sponsors/ibloud',
     'https://paypal.me/ibloud',
   ]) ok(await p.locator('#community-funding a[href="' + href + '"]').count() === 1, 'support route ' + href);
+  ok(await p.locator('#community-funding a[href="https://github.com/sponsors/ibloud"]').count() === 0, 'unapproved GitHub Sponsors not linked');
   ok(/without paying/i.test(await p.locator('#community-funding').innerText()), 'participation is not paywalled');
   ok(/not establish the legal recipient/i.test(await p.locator('#community-funding').innerText()), 'financial status caveat visible');
   await p.getByText("Reading settings",{exact:true}).click();
