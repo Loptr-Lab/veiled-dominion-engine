@@ -11,6 +11,7 @@ PACS0001:
   anchor: "training/training-display.js:PACS0001"
   sync_with:
     - "field-notes/index.html"
+    - "field-notes/15-minutes-for-change.html"
     - "field-notes/bridge-between-worlds.html"
     - "field-notes/artist-agreements-living-catalogue.html"
     - "field-notes/putting-ourselves-to-work.html"
