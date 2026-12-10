@@ -98,3 +98,9 @@ The page now states that public materials reviewed do not establish the payment-
 Added browser assertions for the breadcrumb, all four support routes, open participation language and financial evidence caveat. Source changes are not a preview, production deployment, legal review, tax reconciliation or launch approval.
 
 The four existing play options are now labelled Paths 0–3, with an explicit note that they are open participation paths rather than membership or sponsorship tiers; the $5 materials target is explicitly optional. This prevents the existing low-cost play guidance from being mistaken for the platform-based organizational support routes.
+
+## Organizational readiness / 10 December 2026
+
+The existing Mayhem landing now exposes a public assignment board at `/mayhem/#readiness-review`, with direct links to existing issues: portfolio #44 and #50, Holdings #14–18 and #74, and engine #90. The home page, Mayhem navigation, hero, participation panel and PIXIE guide provide explicit routes. Existing departments, governance, rights gates, approved assets, stylesheet and no-email/no-application-database policy are preserved. PACS0001 remains intact (metadata only, no visible breadcrumbs).
+
+Public evidence is a sanitized routing summary; private emails and case-specific details are not published. Legal intake/referrals, vocational service limits, technical support feedback and grant eligibility were reviewed; none establishes a retained professional, funded engagement or awarded grant. Public service links are prospective resources, not invitations or confirmations of participation. Existing issue owners retain authority; prospective contributors propose scope and request assignment, and independent review is required. No assignee was appointed, no outreach sent, no costs incurred. Source checks and deployment/device verification are separate.
