@@ -26,6 +26,9 @@ jobs:
       - name: Verify PACS0001 Field Notes invariant
         run: node scripts/check-field-notes-breadcrumbs.cjs
 
+      - name: Verify contribution publication source
+        run: node scripts/check-change-publication.cjs
+
       - name: Typecheck
         run: npm run typecheck
 
@@ -86,3 +89,15 @@ jobs:
       - name: Validate issue template config exists
         run: |
           test -f .github/ISSUE_TEMPLATE/config.yml
+
+  canonical-publication:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Verify canonical contribution publication
+        run: node scripts/check-change-publication.cjs --live
