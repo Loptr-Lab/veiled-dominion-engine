@@ -36,3 +36,6 @@ The dramatic question is not "who is evil?" but:
 ## Cross-project link
 
 Holdings maintains the decision chronology and business evidence. Atmosphere examines power, ownership, and dependency at the system level. Mayhem explores the human and cultural consequences. Findings should cross-link without collapsing the three perspectives into one verdict.
+## Research status, 12 December 2026
+
+The [Holdings chronology framework](https://github.com/ibloud/pixie-holdings/blob/c5d697c7ce4957e2433ab07b96728ba3039fe93e/research/strategic-history/lucian-grainge-simulation.md) supplies a method for reconstructing decisions. The [Atmosphere investigation](https://github.com/ibloud/pixie-device-stewardship/pull/49) is an unpublished research proposal. Keep creative interpretation separate from sourced events and counterevidence. Neither record establishes private motives, canon or publication permission.
