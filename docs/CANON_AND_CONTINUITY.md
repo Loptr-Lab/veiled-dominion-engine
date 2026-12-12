@@ -123,6 +123,10 @@ The rules page traces the alternative victory philosophy to Lady Violet question
 
 The rules page expressly deprioritizes dice relative to cards. The archived hybrid is historical; the later chess-first pivot is recorded in the archive. Duet's Sealed Deck unlock is a separate experimental readiness mechanism and does not reverse the educational order. No cross-game resource transfer, unlock criteria for dice-to-cards-to-chess, deck effects, or four-against-two control system is specified here. Do not implement these from the continuity map alone.
 
+## Threshold study boundary — December 12, 2026
+
+The [Weaver Threshold review (DUET PR #134)](https://github.com/Loptr-Lab/duet-solo-hackathon/pull/134) is a reading and curriculum presentation proposal, not a rules source. It uses existing dice/cards/chess educational progression and the principle of restraint as study questions. Existing Sanctuary, Radius of Ruin, owner-turn Veil expiration, Leadership Points and The Fall remain governed by the working rulebook. No new piece, resource, card rank, spiritual scoring, relationship outcome, or victory condition follows from the study. The Systems Quartet and personal-deck arbitration remain open design work; no automatic promotion from DUET. The existing public-domain provenance and proprietary-IP boundaries apply. The reading surface requires no account and gives no player advantage. Confidential production narrative stays in its owning production records, not the engine.
+
 ## Cross-repository rules contract
 
 ### Canonical Veiled lifecycle
