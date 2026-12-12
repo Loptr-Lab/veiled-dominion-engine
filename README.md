@@ -1,8 +1,39 @@
 # Veiled Dominion Engine
 
+## Loptr Lab mission and participation
+
+Loptr Lab is a pre-seed, people-over-profit, accessibility-first venture working toward a self-sustaining model within a capitalist economy. Money sustains the work; meaningful change for people is its purpose. We accept funding only on terms that keep people and accessibility first. Our long-term vision includes universal basic income. We aim to bring change to life and leave a transparent record of what we tried, what worked, and what failed so others can carry it forward. This mission governs our projects, funding decisions, and partnerships; it is not a temporary marketing position.
+
+Current open review and contribution opportunities are voluntary and unpaid. Before work begins, agree in writing on scope, time, what will be public, credit preferences, and an exit path. You can stop at any point. Participation does not promise employment, ownership, revenue share, academic credit, or future pay. Any paid commission or other formal arrangement requires a separate signed agreement before work begins. External assistance or benefits belong to the participant and are not compensation from Loptr Lab.
+
+Financial support is optional and sustains infrastructure, maintenance, accessibility work, and documented development. Paying does not buy contributor status, canon authority, approvals, ownership, or employment. Participation and accessibility are not sponsorship rewards. Project-specific licenses and existing signed agreements continue to apply.
+
+[Full mission and participation terms](https://github.com/ibloud/ibloud.github.io/blob/main/MISSION.md).
+
+
 Veiled Dominion is a 4-player chess variant that reimagines the board not as a battlefield of conquest, but as a classroom for restraint. One player controls **Rebirth**, a piece dangerously overpowered by standard rules. The other three must cooperate—without a formal alliance—to suppress her by mastering restraint.
 
 **Status:** Early open prototype (v0.1). Core rules and architecture are documented; engine implementation is in progress. See [`ARCHITECTURE_OVERVIEW.md`](./ARCHITECTURE_OVERVIEW.md) for what's built.
+
+---
+
+## PIXIE
+
+**P.I.X.I.E. — Paraconsistent Inclusive Xenodochial Intuitive Ecstatic** is a cross-project Loptr Lab interface and stewardship layer. Veiled Dominion is one receiving production context in which PIXIE may be presented; this repository does not make the game engine the sole canonical home or owner of PIXIE. PIXIE is an ethical, accessibility-oriented presentation and mediation presence: she can help a person encounter, navigate, hear, and engage with the work without deciding what the work means or making choices on the player's behalf.
+
+PIXIE is **not Rebirth**, and PIXIE is not the Keeper. The Keeper/archive and PIXIE/interface have distinct functions. Individual prototypes may expose PIXIE capabilities differently; those implementation choices do not create a new character identity or rewrite narrative canon.
+
+Current review surface: [`50 Ways to Leave Another`](./50-ways.html). Its browser prototype includes an opt-in PIXIE reader using the browser's available speech synthesis. This is a review implementation, not a claim that the full PIXIE runtime is complete.
+
+See [`docs/interactive/PIXIE_50_WAYS_INTEGRATION.md`](./docs/interactive/PIXIE_50_WAYS_INTEGRATION.md) and [`docs/CANON_AND_CONTINUITY.md`](./docs/CANON_AND_CONTINUITY.md) for the current boundary and continuity rules.
+
+---
+
+## Documentation
+
+See [`docs/CANON_AND_CONTINUITY.md`](./docs/CANON_AND_CONTINUITY.md) for canon, continuity, reinterpretation, and IP boundaries.
+
+See [`docs/interactive/PIXIE_50_WAYS_INTEGRATION.md`](./docs/interactive/PIXIE_50_WAYS_INTEGRATION.md) for the current PIXIE review integration and accessibility boundary.
 
 ---
 
@@ -55,18 +86,6 @@ Full rules: [`RULEBOOK_v0.1`](./docs/RULEBOOK_v0.1). Full design doc: [`docs/des
 
 ---
 
-## Documentation
-
-| Doc | Covers |
-|---|---|
-| [`RULEBOOK_v0.1`](./docs/RULEBOOK_v0.1) | Complete playable rules |
-| [`docs/design/GDD.md`](./docs/design/GDD.md) | Master design document |
-| [`ARCHITECTURE_OVERVIEW.md`](./ARCHITECTURE_OVERVIEW.md) | Engine architecture, turn lifecycle, snapshot contract |
-| [`docs/CONTRIBUTOR_SKILLSET_AND_RESOURCES.md`](./docs/CONTRIBUTOR_SKILLSET_AND_RESOURCES.md) | What you need to know before contributing engine code |
-| [`docs/variants/`](./docs/variants/) | Thematic variant proofs-of-concept |
-
----
-
 ## Accessibility
 
 Veiled Dominion's visual identity relies on extreme contrast (void-black vs. amber glow), which creates real risk for photosensitive and vestibular-sensitive players if not engineered carefully. We're building accessibility-first:
@@ -74,6 +93,7 @@ Veiled Dominion's visual identity relies on extreme contrast (void-black vs. amb
 - [`docs/ENGINE_ACCESSIBILITY_A11Y_PARADOX.md`](./docs/ENGINE_ACCESSIBILITY_A11Y_PARADOX.md) — rendering/temporal-safety rules
 - [`docs/ENGINE_ACCESSIBILITY_AUDIO_AURA.md`](./docs/ENGINE_ACCESSIBILITY_AUDIO_AURA.md) — non-visual play design for blind/low-vision players
 - [`docs/ACCESSIBILITY_GRANT_POSITIONING.md`](./docs/ACCESSIBILITY_GRANT_POSITIONING.md) — current build status against these specs
+- [`docs/interactive/PIXIE_50_WAYS_INTEGRATION.md`](./docs/interactive/PIXIE_50_WAYS_INTEGRATION.md) — current PIXIE reader/accessibility review surface
 
 These docs track implementation status honestly (planned vs. built) — check there before assuming any given accessibility feature is live.
 
@@ -98,15 +118,13 @@ Start with the [Loptr-Lab/training](https://github.com/Loptr-Lab/training) repo 
 
 ## Support
 
-Loptr Lab is an independent creative studio. If you'd like to support this project's development: see [`SPONSORS.md`](./SPONSORS.md) and [`SPONSORSHIP_STRATEGY.md`](./SPONSORSHIP_STRATEGY.md), or [become a sponsor](https://github.com/sponsors/Loptr-Lab).
+Loptr Lab is an independent creative studio. If you'd like to support this project's development: see [`SPONSORS.md`](./docs/SPONSORS.md) and [`SPONSORSHIP_STRATEGY.md`](./docs/SPONSORSHIP_STRATEGY.md), or [become a sponsor](https://github.com/sponsors/Loptr-Lab).
 
 ---
 
 ## License and fan forks
 
-Software is MIT-licensed; original rules, narrative, documentation, and original art are
-CC BY-NC-SA 4.0. Loptr Lab names and marks are reserved. See [LICENSE.md](./LICENSE.md) and
-[FAN_FORK_GUIDE.md](./FAN_FORK_GUIDE.md) before redistributing or publishing a fork.
+Software is MIT-licensed; original rules, narrative, documentation, and original art are CC BY-NC-SA 4.0. Loptr Lab names and marks are reserved. See [LICENSE.md](./LICENSE.md) and [FAN_FORK_GUIDE.md](./FAN_FORK_GUIDE.md) before redistributing or publishing a fork.
 
 ## 📬 Contact
 
