@@ -16,9 +16,13 @@ By contributing to this project, you help scale an extensible, decentralized fra
 
 To maintain a healthy open-source ecosystem while strictly protecting the commercial integrity of the broader brand lore, this repository enforces two distinct licensing boundaries:
 
-### A. Software and creative-content licenses
+### A. The Engine Code and Public Assets (`CC BY-NC-SA 4.0`)
 
-Follow the existing [licensing map](LICENSE.md): software source, tests and build configuration use [MIT](LICENSE-CODE.md), unless a file says otherwise. Original rules text, narrative, curriculum, documentation and visual assets are separately governed by [LICENSE-CONTENT.md](LICENSE-CONTENT.md). Check file-level exceptions and attribution before reuse. This summary corrects the older blanket noncommercial-code description; no license files or rights are changed.
+All source code, public-domain design documentation, configuration tooling, and core state machine files in this repository are licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License**.
+
+* **What this means for you:** You are completely free to share, copy, remix, transform, and build upon these engine frameworks for *non-commercial* purposes, provided you give appropriate credit and release derivatives under the same license.
+* **Commercial Exclusion:** You may *not* use this material for commercial advantage or monetary compensation without explicit written permission from Loptr Lab.
+* **Full License Text:** See [`LICENSE.md`](./LICENSE.md) in the repository root.
 
 ### B. Commercial Brand Core & Intellectual Property Restrictions
 
