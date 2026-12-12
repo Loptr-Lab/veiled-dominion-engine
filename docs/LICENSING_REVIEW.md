@@ -1,7 +1,8 @@
 # Public licensing review and contributor disclosure
 
-Updated 16 November 2026. Status: unresolved; independent legal review pending.
-This notice records a conflict and next actions. It does not select a controlling license, change a license grant, revoke existing permissions, or certify clearance.
+First recorded 16 November 2026. Updated 12 December 2026.
+
+> **Independent legal review pending.** This summary is for information only. It grants no rights. Before relying on disputed terms, ask qualified counsel to verify ownership, applicable licenses and permissions for the intended use.
 
 ## What conflicts
 | Source | Published statement |
