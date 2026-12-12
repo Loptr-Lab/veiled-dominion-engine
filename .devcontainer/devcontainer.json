@@ -1,0 +1,27 @@
+{
+  "name": "Veiled Dominion Dev Sandbox",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-20-bookworm",
+  "postCreateCommand": "npm ci",
+  "waitFor": "postCreateCommand",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-dotnettools.csdevkit",
+        "davidanson.vscode-markdownlint",
+        "ms-dotnettools.csharp",
+        "ms-dotnettools.vscode-dotnet-runtime",
+        "ms-vscode.makefile-tools"
+      ],
+      "settings": {
+        "omnisharp.useModernNet": true,
+        "[csharp]": {
+          "editor.formatOnSave": true,
+          "editor.defaultFormatter": "ms-dotnettools.csharp"
+        }
+      }
+    }
+  },
+  "forwardPorts": [],
+  "remoteUser": "vscode",
+  "mounts": []
+}
