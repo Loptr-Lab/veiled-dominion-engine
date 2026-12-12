@@ -85,3 +85,28 @@ Do not merge or promote this branch without separate approval. Before launch: co
 ## Adaptive participation and repair amendment — 15 November 2026
 
 See the [existing canonical consolidation handoff](https://github.com/ibloud/ibloud.github.io/blob/review/ifixit-pilot-record/docs/PIXIE_CONSOLIDATION.md#adaptive-employment--implementation-and-source-record-15-november-2026) for source register, continuity audit, file inventory, tests, preview/release record and remaining acceptance gates. This review adds no live provider, affiliation, data collection, employment promise or third-party outreach. Existing approval gates remain.
+
+
+## Organizational support and legal-status alignment — 22 November 2026
+
+Updated `mayhem/index.html` to describe the four owner-designated support destinations (Buy Me a Coffee, Patreon, GitHub Sponsors, PayPal.me/ibloud) as optional organizational support, separate from open play, contribution, belonging and Mayhem's existing free/low-cost participation options. Added Loptr Lab → Gods of Mayhem breadcrumb JSON-LD while retaining the existing noindex/nofollow release setting.
+
+Replaced the prior active-looking corporate sponsorship ladder and percentage allocation with the current platform-channel model. The former $2–$1,000 tier matrix, $2,500 monthly target mix, milestone amounts and sponsor perks are now superseded planning history in `docs/SPONSORSHIP_STRATEGY.md`; they are not current offers or verified receipts. B2B licensing, branded editions, distribution, commissions and royalties remain separate negotiations requiring rights review, an identified contracting party and written terms.
+
+The page now states that public materials reviewed do not establish the payment-account holders, legal recipient, consolidated receipts, reconciled payouts, entity-level financial statements or tax filings. Private provider dashboards, bank records and tax documents were not inspected. It does not claim that no entity or private records exist, and does not claim charitable/tax-deductible status.
+
+Added browser assertions for the breadcrumb, all four support routes, open participation language and financial evidence caveat. Source changes are not a preview, production deployment, legal review, tax reconciliation or launch approval.
+
+The four existing play options are now labelled Paths 0–3, with an explicit note that they are open participation paths rather than membership or sponsorship tiers; the $5 materials target is explicitly optional. This prevents the existing low-cost play guidance from being mistaken for the platform-based organizational support routes.
+
+## Organizational readiness / 10 December 2026
+
+The existing Mayhem landing now exposes a public assignment board at `/mayhem/#readiness-review`, with direct links to existing issues: portfolio #44 and #50, Holdings #14–18 and #74, and engine #90. The home page, Mayhem navigation, hero, participation panel and PIXIE guide provide explicit routes. Existing departments, governance, rights gates, approved assets, stylesheet and no-email/no-application-database policy are preserved. PACS0001 remains intact (metadata only, no visible breadcrumbs).
+
+Public evidence is a sanitized routing summary; private emails and case-specific details are not published. Legal intake/referrals, vocational service limits, technical support feedback and grant eligibility were reviewed; none establishes a retained professional, funded engagement or awarded grant. Public service links are prospective resources, not invitations or confirmations of participation. Existing issue owners retain authority; prospective contributors propose scope and request assignment, and independent review is required. No assignee was appointed, no outreach sent, no costs incurred. Source checks and deployment/device verification are separate.
+
+## 15 Minutes for Change — 10 December 2026
+Owner correction to merged PR #93: make low-barrier, virtual-first contributions primary; retain its optional larger assignments and evidence routing. Four direct paths use existing Made Sick and GitHub destinations; no new form, platform, membership, financial commitment or appointments. Public source precedents: Free Geek Twin Cities and MPCA repair collaboration, Minnesota Legislative Auditor 2024 oversight report and city MDHR investigation; no partnership or causation attributed. Add linked Field Note, archive, sitemap, feeds and PACS0001 registration. Existing governance, CSS, artwork and privacy/rights boundaries unchanged. Source checks are not physical-device or live acceptance.
+
+## Publication verification and social cover — 10 December 2026
+The GitHub Pages dynamic workflow [48529820979](https://github.com/Loptr-Lab/veiled-dominion-engine/actions/runs/48529820979) packaged both HTML paths and reported successful deployment of merge 729541b to https://loptrlab.com/. A separate web retrieval showed the prior revision; that does not establish a DNS misconfiguration. Retain the canonical Pages configuration and Vercel preview/production mirror. Add the generated minimalist cover as a resized 600×314 JPEG (verified Git blob 06c65dde06aa8f59492b6130a15228ef11261c9d), absolute Open Graph and Twitter image metadata, source assertions, and bounded post-push canonical HTTPS verification in existing Repo Hygiene CI. The live check validates content markers and the deployed image bytes rather than relying on a hosting success flag. Physical device and actual LinkedIn crawler acceptance remain separate.

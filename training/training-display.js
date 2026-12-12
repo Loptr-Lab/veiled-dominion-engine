@@ -17,6 +17,7 @@
   apply();
   system.addEventListener('change', apply);
   document.addEventListener('DOMContentLoaded', () => {
+    // PACS0001 — BreadcrumbList is metadata only; keep explicit page navigation and reading controls.
     const header = document.querySelector('.masthead');
     if (!header) return;
     const settings = document.createElement('details');
