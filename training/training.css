@@ -113,12 +113,8 @@ select{max-width:100%}
 }
 
 
-/* Visible breadcrumbs rendered from existing structured data */
-.training-breadcrumbs{max-width:72rem;margin:0 auto;padding:.75rem 1rem;font-size:.9rem}
-.training-breadcrumbs ol{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
-.training-breadcrumbs li+li::before{content:"/";opacity:.6;margin-right:.5rem}
-.training-breadcrumbs a{text-underline-offset:3px}
-.training-breadcrumbs [aria-current="page"]{opacity:.75}
+/* PACS0001: cached legacy display scripts must not expose breadcrumb trails. */
+.training-breadcrumbs{display:none!important}
 
 /* Gods of Mayhem: scoped brand variant of the existing shared training components.
    No motion; emerald/violet are decorative accents, not body-text foregrounds. */
@@ -165,16 +161,16 @@ select{max-width:100%}
 .mayhem-breath-sigil{display:block;width:min(100%,27rem);height:auto;overflow:visible;color:var(--the-light)}
 .mayhem-breath-halo,.mayhem-breath-ring,.mayhem-breath-cross,.mayhem-breath-diamond,.mayhem-breath-inner,.mayhem-breath-ticks{fill:none;stroke:currentColor;vector-effect:non-scaling-stroke}
 .mayhem-breath-halo{stroke-width:1;opacity:.35;stroke-dasharray:3 12}
-.mayhem-breath-ring{stroke-width:2;opacity:.7;transform-origin:160px 160px;animation:mayhem-breathe 6s ease-in-out infinite}
+.mayhem-breath-ring{stroke-width:2;opacity:.7}
 .mayhem-breath-cross{stroke-width:2;opacity:.65}
-.mayhem-breath-diamond{stroke-width:3;transform-origin:160px 160px;animation:mayhem-breathe 6s ease-in-out infinite}
-.mayhem-breath-inner{stroke:var(--mayhem-emerald);stroke-width:4;transform-origin:160px 160px;animation:mayhem-breathe 6s ease-in-out infinite reverse}
-.mayhem-breath-core{fill:var(--the-light)}
+.mayhem-breath-diamond{stroke-width:3}
+.mayhem-breath-inner{stroke:var(--mayhem-emerald);stroke-width:4}
+.mayhem-breath-core{fill:var(--the-light);animation:mayhem-breathe 7s ease-in-out infinite}
 .mayhem-breath-ticks{stroke-width:2;opacity:.65}
 .mayhem-breath-figure figcaption{font-size:.68em;font-weight:650;letter-spacing:.15em;color:var(--text-muted);text-align:center}
-@keyframes mayhem-breathe{0%,100%{transform:scale(.94);opacity:.65}50%{transform:scale(1.055);opacity:1}}
+@keyframes mayhem-breathe{0%,100%{opacity:1}50%{opacity:.5}}
 @media(max-width:60rem){.mayhem-play-intro{grid-template-columns:1fr}.mayhem-breath-figure{min-height:15rem}.mayhem-breath-sigil{width:min(65%,18rem)}}
-@media(prefers-reduced-motion:reduce){.mayhem-breath-ring,.mayhem-breath-diamond,.mayhem-breath-inner{animation:none;transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.mayhem-breath-core,.mayhem-master-plan-accent{animation:none;opacity:1}}
 @media(forced-colors:active){.mayhem-breath-inner{stroke:CanvasText}}
 
 /* Mayhem section rhythm refinements retained from the recruitment build. */
@@ -206,3 +202,45 @@ select{max-width:100%}
 .mayhem-pixie-panel li+li{margin-top:.4rem}
 @media(max-width:36rem){.mayhem-pixie{right:.75rem;bottom:.75rem;width:min(20rem,calc(100vw - 1.5rem))}}
 @media(forced-colors:active){.mayhem-pixie-details{border:2px solid CanvasText}}
+
+/* Studio homepage: shared reading preferences and existing sigil identity. */
+.studio-home .container{width:min(100%,48rem);margin-inline:auto;padding-inline:var(--gutter)}
+.studio-home>section{padding-block:clamp(2.5rem,7vw,5rem);border-bottom:1px solid var(--line)}
+.studio-home .masthead{width:min(calc(100% - 2 * var(--gutter)),48rem);display:block;padding-block:1rem;border-bottom:0}
+.studio-home .hero-sigil-row{margin-bottom:1.25rem}
+.studio-home .hero-sigil{width:6rem;height:6rem;display:block}
+.studio-home .hero-eyebrow{font-weight:600;color:var(--the-light);letter-spacing:.08em;text-transform:uppercase}
+.studio-home .hero-quote{font-style:italic;color:var(--text-muted);margin-block:.75rem 1.5rem}
+.studio-home .hero-headline{max-width:24ch;color:var(--text-primary);font-size:clamp(2.1em,5vw,3.5em)}
+.studio-home .hero-sub{font-size:1.15em;color:var(--text-primary)}
+.studio-home .hero-ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-block-start:1.5rem}
+.studio-home .section-title{color:var(--the-light);margin-block-end:1.25rem}
+.studio-home p,.studio-home li{color:var(--text-primary)}
+.studio-home .roles-list,.studio-home .funding-list{list-style:none;padding:0}
+.studio-home .roles-list li,.studio-home .funding-list li{border-inline-start:2px solid var(--line);padding-inline-start:1rem;margin-block-end:1.5rem}
+.studio-home .role-title,.studio-home .funding-title{display:block;font-size:1.3em;font-weight:600;margin-block-end:.5rem}
+.studio-home .role-desc,.studio-home .funding-desc{display:block;font-size:1em;color:var(--text-muted)}
+.studio-home .button-link{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;max-width:100%;padding:.65rem 1rem;border:1px solid var(--the-light);border-radius:.5rem;font:600 1em/1.45 var(--font-main);text-decoration:none;text-align:center;overflow-wrap:anywhere}
+.studio-home .button-link.ghost{border-color:var(--line);color:var(--text-primary)}
+.studio-home .button-link:hover{text-decoration:underline;border-color:var(--the-light)}
+.studio-home .cta-final{font-size:1.2em}
+.studio-home .footer-note{width:min(calc(100% - 2 * var(--gutter)),48rem);margin:auto;padding-block:2rem;color:var(--text-muted);text-align:center;font-size:1em}
+.studio-home .footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem 1.25rem;margin-top:1rem}
+.studio-home .footer-mark-row{display:flex;justify-content:center;margin-bottom:.5rem}
+.studio-home .mark-icon{width:1.5rem;height:1.5rem}
+.studio-home .sigil-loptr-lab .ring{fill:none;stroke:var(--line);stroke-width:1.5}
+.studio-home .sigil-loptr-lab :is(.spoke,.node,.frame){fill:none;stroke:var(--text-muted);stroke-width:1.5;stroke-linejoin:round}
+.studio-home .sigil-loptr-lab .core{fill:var(--the-light);animation:studio-sigil-breathe 7s ease-in-out infinite}
+@keyframes studio-sigil-breathe{0%,100%{opacity:1}50%{opacity:.5}}
+@media(max-width:44rem){.studio-home .hero-ctas .button-link{flex:1 1 100%}}
+
+/* Master Plan: approved vertical artwork is static; only the central accent breathes. */
+.mayhem-master-plan-intro{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,.85fr);gap:clamp(1.5rem,5vw,4rem);align-items:start;margin-block-end:2rem}
+.mayhem-master-plan-copy{min-width:0}.mayhem-master-plan-copy h2{margin-block-start:0}
+.mayhem-master-plan-art{margin:0;min-width:0;display:flex;justify-content:center;align-items:flex-start}
+.mayhem-master-plan-sigil{position:relative;width:min(100%,20rem);margin-inline:auto}
+.mayhem-master-plan-sigil img{display:block;width:100%;height:auto;border-radius:.25rem}
+.mayhem-master-plan-accent{position:absolute;left:50.8%;top:21.55%;width:3.6%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,var(--the-light) 0%,transparent 72%);pointer-events:none;animation:mayhem-breathe 7s ease-in-out infinite}
+@media(max-width:60rem){.mayhem-master-plan-intro{grid-template-columns:1fr;gap:1.5rem}.mayhem-master-plan-sigil{width:min(100%,17rem)}}
+@media(prefers-reduced-motion:reduce){.mayhem-master-plan-accent{animation:none;opacity:1}}
+@media(forced-colors:active){.mayhem-master-plan-accent{display:none}}
