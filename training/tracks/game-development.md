@@ -15,11 +15,25 @@ Implement and test game systems, use an engine and source control, create or int
 
 Separate requirements for programming, art, audio, design, testing, and target-platform builds. A minimum configuration must run the real learning tasks reliably; preferred capabilities must be tied to a documented barrier or workflow gain. Review [accessibility needs](../accessibility/index.md) before comparing systems.
 
+## Applied game design: Float Chess evolution
+
+[Compare the archived October prototype with the maintained Derry game](./float-chess-evolution.md). Learn rules/presentation separation, feedback, accessible input, player agency, regression tests and release provenance using real project revisions. The archive is source-only; practice uses the maintained game. No new variant or engine.
+
 ## Duet architecture provenance
 
 For the Veiled Dominion / Duet development path, use the [Duet development provenance guide](./duet-development-provenance.md). The current Duet Hackathon is the production/playtest build. The architecture lab is the extraction/validation layer, and the permanent Loptr Lab engine receives only validated reusable systems.
 
 Do not model this as a direct production-to-engine fork. Preserve provenance and test the boundary between presentation-specific Duet code and reusable engine architecture.
+
+## ATmosphere Games — AT Protocol toolkits
+
+Optional developer reference, reviewed 4 December 2026. Explore [ATmosphere Games toolkits](https://atmosphere.games/tools) and [game record documentation](https://atmosphere.games/docs). Independently maintained projects; verify licensing, maturity and compatibility before adoption.
+
+**Applied example:** [DUET's existing game definition](https://atmosphere.games/the-rift.bsky.social/veiled-dominion-duet) advertises open access with no required or optional player records. It is a browser game, not a Web Tile.
+
+**Evaluation:** [DASL Web Tiles](https://tangled.org/robin.berjon.com/dasl-tiles) are a candidate for isolated, portable side quests; do not migrate DUET's networked game. The [Game Host Kit](https://tangled.org/colorado.atprotocol.space/game-host-kit) is an MIT-licensed JavaScript convention for tile-to-host requests, optional identity, character data and consented saves. It is not an OAuth replacement or an AT Protocol standard. Its upstream examples and tests are documented, not independently executed here. Evaluate against existing DUET [player-owned record work (#24)](https://github.com/Loptr-Lab/duet-solo-hackathon/issues/24); do not add a second storage or authentication system. Astro and Svelte integrations are conditional on framework fit; Godot, Unity and RPG Maker are educational references, not current DUET dependencies.
+
+**Practice:** Read the kit's example and protocol; trace an anonymous session, declined save and allowed save using synthetic data. Check keyboard and screen-reader behavior before any adoption. Keep guest play intact, validate schemas, require explicit consent, and record actual test results in the existing owning issue. No real PDS writes, packages, accounts, purchases or infrastructure are required for this reading exercise.
 
 ## Xbox development workstation path
 
