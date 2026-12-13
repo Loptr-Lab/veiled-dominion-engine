@@ -47,3 +47,18 @@ After approval: rerun the existing Pages build, verify the checked-out source SH
 and successful deployment, verify HTTP 200 at /training/ without client redirects,
 check equipment/contributor routes and one branded canonical per HTML page, then
 reapply the prepared training canonical metadata. Do not claim release beforehand.
+
+## Observation — 13 December 2026
+
+Read-only observation on 13 December 2026: `https://loptrlab.com/training/` returned
+HTTP 200 and served a branded guide page; it did not serve the October 13 redirect
+described in the 21 October release-state snapshot above. The page's
+`publication-source.json` reported Training source commit
+`b1817d3d6b64e761de7510428a3f4964bbbdae0b`. At the time checked, `Loptr-Lab/training`
+`main` was `c6a9b64a67f209ebf50cb1da8096a3ca1e685f77`. A read-only page comparison
+found that the branded page and the GitHub Pages alias differ. These observations
+record the published source identifier and the current authoring branch identifier;
+they do not establish why they differ or assert broader page currentness.
+
+No synchronization, deployment, release, or publication change was performed. The
+existing explicit owner-approval gate for synchronization/release remains in force.
