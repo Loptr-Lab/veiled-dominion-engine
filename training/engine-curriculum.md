@@ -1,16 +1,17 @@
 ---
 title: Veiled Dominion Engine — Game Development Training Curriculum
 description: A structured technical training program in game design and development, offered by Loptr Lab
-permalink: /training/
+permalink: /training/engine-curriculum/
 ---
 
 # Veiled Dominion Engine: Game Development Training Curriculum 
 
 **Offered by:** Loptr Lab
-**Program type:** Applied technical training in game design, software engineering, and digital art
-**Format:** Self-paced, project-based, with milestone checkpoints
-**Sponsoring project:** [Veiled Dominion Engine](https://github.com/Loptr-Lab/veiled-dominion-engine) — an open-source 4-player asymmetric strategy game
-**Hands-on exercise:** [Veiled Dominion Training](https://github.com/Loptr-Lab/training) — the graded TypeScript coding exercise this curriculum's Track A milestones are based on
+Program type: Applied technical training in game design, software engineering, and digital art
+
+- **Format:** Self-paced, project-based, with milestone checkpoints
+- **Sponsoring project:** [Veiled Dominion Engine](https://github.com/Loptr-Lab/veiled-dominion-engine) — an open-source 4-player asymmetric strategy game
+
 ---
 
 ## Repository Distinction
@@ -22,7 +23,7 @@ This curriculum references two related but different repositories:
 
 Participants following Track A may use the training repo for structured programming practice before contributing to the full engine project.
 
-**Canonical location note:** For now, this curriculum page remains in the engine repository as the public program overview, while the hands-on exercise materials live in the separate training repository.
+**Archive note:** This specialized game-development curriculum is retained as a separate reference. The general Loptr Lab training entry point is https://loptr-lab.github.io/training/.
 
 ---
 
@@ -141,8 +142,6 @@ This training program is designed and administered by Loptr Lab with attention t
 Participants with specific accommodation needs are encouraged to contact Loptr Lab directly to discuss adjustments to pacing, format, or checkpoint structure.
 
 ---
-
-## Contact
 
 ## Contact
 **Program sponsor:** Loptr Lab

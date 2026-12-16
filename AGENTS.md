@@ -1,0 +1,71 @@
+# Repository instruction entry — Loptr-Lab/veiled-dominion-engine
+
+Scope: this repository. Four-player Veiled Dominion rules and in-progress engine; includes Gods of Mayhem and a separate candidate exercise.
+
+Before work, explicitly read the [shared ecosystem instructions](https://github.com/ibloud/ibloud.github.io/blob/main/docs/ECOSYSTEM_INSTRUCTIONS.md)
+(or `docs/ECOSYSTEM_INSTRUCTIONS.md` in a locally available `ibloud/ibloud.github.io` checkout),
+then the local sources below and any applicable nested `AGENTS.md`.
+A link does not automatically load or inherit instructions. The shared instructions merged through
+portfolio PR #59. Read the current version on main. If unavailable,
+identify the gap and stop only work dependent on it; do not fabricate its contents.
+Local security, privacy, canon, license, tests and release authority remain local.
+
+## Local essentials and sources
+
+Keep four-player canon separate from Duet and the TypeScript exercise. Starter placeholders and CI exceptions are not verified gameplay. LICENSE.md maps software to MIT; older CONTRIBUTING.md wording says CC BY-NC-SA for code: unresolved authority conflict, not permission to relicense. Preserve behavior and ask the owner only before work dependent on resolving that conflict. Mayhem is the existing human team/community and paper-playtest pathway, not an AI or membership backend.
+
+Read: [README.md](README.md), [ARCHITECTURE_OVERVIEW.md](ARCHITECTURE_OVERVIEW.md), [docs/RULEBOOK_v0.1](docs/RULEBOOK_v0.1), [docs/CANON_AND_CONTINUITY.md](docs/CANON_AND_CONTINUITY.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [LICENSE.md](LICENSE.md).
+Inspect existing changes, open issues/PRs and unpublished work before creating a duplicate.
+Use the current contribution entry in README and the local contribution policy where present;
+record ideas as proposals, not automatic assignments. Identify exact source conflicts and
+preserve behavior; do not invent precedence or relax a hold.
+
+## Existing work
+
+Read [boundary PR #57](https://github.com/Loptr-Lab/veiled-dominion-engine/pull/57) and [stabilization issue #41](https://github.com/Loptr-Lab/veiled-dominion-engine/issues/41); do not restart candidate or canonical-engine work.
+
+## Checks and release boundary
+
+Commands confirmed in local scripts/configuration (not a claim of current passing results):
+
+- `npm run typecheck`
+- `npm test -- --runInBand`
+
+CNAME loptrlab.com is configured; live deployment and current review URL unverified.
+No merge, deploy, release, DNS, authentication or infrastructure change is authorized
+by this instruction structure. Preserve existing palettes, symbols, stylesheet ownership,
+privacy and governance gates. Report committed documentation, checks, previews, merged
+source and observed live behavior separately. Automated checks do not establish physical
+iPad/Safari/VoiceOver acceptance. MCP tools do not automatically discover or enforce this file.
+
+No nested AGENTS.md was found in the inspected revision; add one only for materially different directory requirements.
+
+# AGENTS.md
+
+Follow existing CONTRIBUTING.md, project canon and rights gates. Read the full registry before code work. Known touch-points are not exhaustive; search for other consumers and update this registry in the same change. Report consulted IDs and actual test results; a self-reported check is not proof.
+
+## PACS Registry
+
+Convention adapted from Pietro Impagliazzo's [PACS specification](https://github.com/pietro-works/PACS/blob/main/SPEC.md), MIT. No upstream CLI or hooks installed.
+
+```yaml
+PACS0001:
+  anchor: "training/training-display.js:PACS0001"
+  sync_with:
+    - "field-notes/index.html"
+    - "field-notes/15-minutes-for-change.html"
+    - "field-notes/bridge-between-worlds.html"
+    - "field-notes/artist-agreements-living-catalogue.html"
+    - "field-notes/putting-ourselves-to-work.html"
+    - "field-notes/one-universe-many-entrances.html"
+    - "field-notes/a-world-of-games-that-grows-with-you.html"
+    - "field-notes/whittier-community-asset-reuse.html"
+    - "mayhem/index.html"
+    - "training/training.css"
+    - "scripts/check-field-notes-breadcrumbs.cjs"
+  fails_silently: "A page renders visible breadcrumb navigation although the HTML and build remain valid."
+  justification: "BreadcrumbList is search metadata only throughout the site. Explicit navigation and reading controls remain available."
+  verify: "scripts/check-field-notes-breadcrumbs.cjs"
+```
+
+Use field-notes-breadcrumbs for Field Notes JSON-LD and mayhem-breadcrumbs for Mayhem; retain existing site-breadcrumbs metadata elsewhere. Never generate visible breadcrumb trails. Preserve explicit navigation and reading controls. CI must fail when this registry or its required invariant disappears. Deployment and device acceptance are separate from source checks.

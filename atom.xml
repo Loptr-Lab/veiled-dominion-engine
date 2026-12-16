@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://loptrlab.com/</id>
+  <title>Loptr Lab</title>
+  <updated>2026-12-10T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://loptrlab.com/atom.xml" />
+  <link rel="alternate" type="application/rss+xml" href="https://loptrlab.com/feed.xml" />
+  <link rel="alternate" type="text/html" href="https://loptrlab.com/" />
+  <author><name>Loptr Lab</name></author>
+  <subtitle>Accessible technology, creative learning, and studio research. Field Notes document what we build, test, learn, and explore.</subtitle>
+  <entry><id>https://loptrlab.com/field-notes/whittier-community-asset-reuse.html</id><title>Whittier: Building Community Infrastructure That Can Last</title><link rel="alternate" href="https://loptrlab.com/field-notes/whittier-community-asset-reuse.html"/><published>2026-12-10T00:00:00Z</published><updated>2026-12-10T00:00:00Z</updated><summary>A local adaptive-reuse case study connecting cooperative history, lived experience, accessible production, site approval and long-term stewardship.</summary></entry>
+  <entry><id>https://loptrlab.com/field-notes/15-minutes-for-change.html</id><title>15 Minutes for Change: What Happens When We Stop Working in Silos?</title><link rel="alternate" href="https://loptrlab.com/field-notes/15-minutes-for-change.html"/><published>2026-12-10T00:00:00Z</published><updated>2026-12-10T00:00:00Z</updated><summary>A virtual-first invitation to connect existing resources, share lived experience and contribute focused advice without formal membership.</summary></entry>
+  <entry><id>https://loptrlab.com/field-notes/bridge-between-worlds.html</id><title>The Bridge Between Worlds: From Why So Serious? to Wembley</title><link rel="alternate" href="https://loptrlab.com/field-notes/bridge-between-worlds.html" /><published>2026-12-07T00:00:00Z</published><updated>2026-12-07T00:00:00Z</updated><summary>Public production pitch for independent, accessible transmedia entertainment and the Road to Wembley pilot.</summary></entry>
+  <entry>
+    <id>https://loptrlab.com/field-notes/artist-agreements-living-catalogue.html</id>
+    <title>The Living Catalogue: Artist Agreements Before the First Recording</title>
+    <link rel="alternate" href="https://loptrlab.com/field-notes/artist-agreements-living-catalogue.html" />
+    <published>2026-12-06T00:00:00Z</published>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary type="text">A production-stage legal research note on authorship, payment, clearance, accessibility, incapacity and creative succession.</summary>
+    <category term="field-notes" label="Field Notes" />
+    <category term="rights-and-provenance" label="Rights and Provenance" />
+  </entry>
+  <entry>
+    <id>https://loptrlab.com/field-notes/a-world-of-games-that-grows-with-you.html</id>
+    <title>A World of Games That Grows With You</title>
+    <link rel="alternate" href="https://loptrlab.com/field-notes/a-world-of-games-that-grows-with-you.html" />
+    <published>2026-11-30T00:00:00.000Z</published>
+    <updated>2026-11-30T22:27:08Z</updated>
+    <summary type="text">How Veiled Dominion connects game progression, ethical business design, collaborative team building, UBI, and a live/work/play property vision.</summary>
+    <category term="field-notes" label="Field Notes" />
+    <category term="game-design" label="Game Design" />
+    <category term="creative-technology" label="Creative Technology" />
+    <category term="studio-vision" label="Studio Vision" />
+    <category term="accessibility" label="Accessibility" />
+  </entry>
+  <entry>
+    <id>https://loptrlab.com/field-notes/putting-ourselves-to-work.html</id>
+    <title>Putting Ourselves to Work: From Disability Benefits to Accessible Entrepreneurship</title>
+    <link rel="alternate" href="https://loptrlab.com/field-notes/putting-ourselves-to-work.html" />
+    <published>2026-11-25T00:00:00.000Z</published>
+    <updated>2026-11-28T21:10:20Z</updated>
+    <summary type="text">A studio research statement on accessible entrepreneurship, sustainable paid work and benefits-aware economic participation.</summary>
+    <category term="field-notes" label="Field Notes" />
+    <category term="accessible-work" label="Accessible Work" />
+    <category term="entrepreneurship" label="Entrepreneurship" />
+    <category term="economic-security" label="Economic Security" />
+    <category term="accessibility" label="Accessibility" />
+  </entry>
+  <entry>
+    <id>https://loptrlab.com/field-notes/one-universe-many-entrances.html</id>
+    <title>One Universe, Many Entrances: Designing Transmedia Systems Without Losing Continuity</title>
+    <link rel="alternate" href="https://loptrlab.com/field-notes/one-universe-many-entrances.html" />
+    <published>2026-11-25T00:00:00.000Z</published>
+    <updated>2026-11-28T21:10:20Z</updated>
+    <summary type="text">A transmedia systems case study connecting source authority, narrative canon, rights, deployment integrity and accessible entrepreneurship.</summary>
+    <category term="field-notes" label="Field Notes" />
+    <category term="transmedia" label="Transmedia" />
+    <category term="continuity" label="Continuity" />
+    <category term="rights-and-provenance" label="Rights and Provenance" />
+    <category term="accessibility" label="Accessibility" />
+  </entry>
+</feed>
