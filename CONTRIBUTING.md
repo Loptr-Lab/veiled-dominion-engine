@@ -192,7 +192,7 @@ Before opening a pull request, ensure every item is satisfied:
   
 - [ ] **Code Compiles:** `npm run typecheck` returns zero TypeScript errors
 
-- [ ] **Tests Pass:** `npm test` returns 100% pass rate
+- [ ] **Applicable tests pass:** Production, integration, documentation, security and publication checks must pass. Candidate implementations must pass the full mandatory Jest suite. For an unrelated publication change, the unchanged public starter may retain only its documented baseline failures (24 failures in `engine.test.ts` and `edge-rules.test.ts`); the existing CI verifies exact starter/contract hashes, failure reasons and that all other suites pass. Record these as failures, not as candidate or game acceptance. See [stabilization issue #41](https://github.com/Loptr-Lab/veiled-dominion-engine/issues/41).
   - New piece mechanics require corresponding unit test blocks
   - Edge cases (e.g., Veil stacking, Dash interactions) must be explicitly tested
 
@@ -244,7 +244,7 @@ Closes #[issue-number] (if applicable)
 
 ## ✅ Compliance Checklist
 - [ ] Code compiles without errors
-- [ ] All tests pass
+- [ ] Applicable tests pass; any unchanged candidate starter failures are explicitly recorded and verified by CI
 - [ ] No commercial IP included
 - [ ] Public domain provenance documented
 - [ ] CC BY-NC-SA 4.0 compliance confirmed
