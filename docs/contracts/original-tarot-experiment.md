@@ -46,6 +46,19 @@ Combat and narrative state have separate authority. Story variation cannot silen
 
 These are future acceptance scenarios, not tests already passing. Measure balance by matchup, skill and mode; combine bot exploit checks with human clarity/agency tests. Do not infer balance from equal point totals or a small win-rate sample.
 
+## Replay evidence for the proposed experiment
+
+[Predecessor 1.14 Eternals](https://www.predecessorgame.com/en-US/news/patch-notes/Patch_notes_1.14) illustrates configurable builds without establishing balance here. Borrow the scenario reporting pattern from [Tartarus Arena](https://github.com/BartekZawadzki/TartarusArena#verification). Its MIT grant excludes Epic content. Only documentation was examined.
+
+Use the existing TypeScript/Jest harness for future isolated cases. Leave shared v1 fixtures unchanged. For each case capture commit, rules and fixture versions, seed, ordered inputs, expected and observed state, pass or failure and the first divergent step.
+
+1. Replay the same seed and choices from a clean start and from a save. Compare offered choices, costs and final objective.
+2. Submit an unoffered choice and resubmit a consumed choice. Compare snapshots before and after each rejection, including rewards and random sequence position.
+3. With no eligible story, offer the safe fallback in plain language. Verify recovery without a duplicate reward or combat change.
+4. Repeat by keyboard and screen reader with reduced motion. Record focus, announced outcome and recovery separately from physical iPad and VoiceOver results.
+
+These cases remain pending. Cross-engine parity requires equivalent runs. Four-player rules, Duet, PIXIE and candidate scoring remain independent. The software wording in LICENSE.md and CONTRIBUTING.md remains unresolved.
+
 ## Rights and licensing
 
 Use original writing, generic placeholders and subsequently commissioned/cleared assets. A reference link does not relicense source documentation. LICENSE.md remains authoritative for this repository's license map; no new grant covers external characters, artwork, brands or source assets. Keep third-party asset files and historical lore out of browser bundles and generation inputs. Do not assume a tarot deck's art or guidebook is public domain because its symbolism is old.
