@@ -152,6 +152,10 @@ Reference: [GameSpot interview with John Wasilczyk](https://www.gamespot.com/art
 
 [Designing the Invisible: What Scarlet Nexus Teaches Us About Building Original IP](https://loptrlab.com/field-notes/designing-the-invisible.html) examines relationship-dependent abilities, differing character perspectives, the studio's evaluation-build process and musical identity. These inform research questions about existing narrative presentation, diplomacy and accessible multimodal cues; they do not authorize new mechanics, hidden-information disclosures, asset reuse or canon changes. See [Bandai Namco Studios' development retrospective](https://www.bandainamcostudios.com/en/behind-the-game/472).
 
+### Cultural authenticity and healthier engagement — comparative review lens (2026-12-15)
+
+Extend the existing Scarlet Nexus comparison, not its mechanics. Preserve culturally specific identities and character agency; treat urban and international settings as lived communities, not racial shorthand or a uniform cyberpunk aesthetic. Ancestral intuition is a narrative/design lens for cultural knowledge and lived experience, not a racial trait, stat or canonical power. PIXIE and Rebirth remain distinct. Ask whether cooperation preserves refusal and autonomy, whether existing mercy/diplomacy paths are understandable, and whether presentation, stopping points, help and sensitive-content options respect player choice and accessibility without revealing hidden state. Review motion, photosensitivity, difficulty and sensitive content against [Xbox Accessibility Guidelines](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines). These are research questions, not new rules, approved features, health outcomes or a release gate. See the expanded [Field Note](../../field-notes/designing-the-invisible.html) for evidence and limitations.
+
 ## 8. Documentation Rules
 
 - Do not silently promote experimental mechanics.
