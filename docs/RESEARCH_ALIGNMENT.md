@@ -62,6 +62,10 @@ This repository should document Loptr Lab's own practice accurately. It should n
 
 The public Field Note [Designing the Invisible: What Scarlet Nexus Teaches Us About Building Original IP](https://loptrlab.com/field-notes/designing-the-invisible.html) records a contextual corporate-studio development comparison: evaluation builds, knowledge-sharing across disciplines, relationships in game design, and soundtrack-led transmedia production. It informs RQ2 and RQ3 as a question-generating reference, not a selected independent-studio case, a research finding, or evidence that the same resources or outcomes are available to Loptr Lab.
 
+### Cultural authenticity and player agency (December 15, 2026)
+
+Extend the existing Scarlet Nexus Field Note as a contextual comparison. Distinguish a critic's observations about one game from broader literature on exclusion and stereotypes ([Argaman et al., 2026](https://doi.org/10.3389/fpsyg.2026.1796305)), and engagement research from therapeutic efficacy ([Oxford Internet Institute, 2022](https://www.oii.ox.ac.uk/major-new-study-finds-little-evidence-for-causal-connection-between-well-being-and-video-game-playing/)). RQ2: examine how culturally specific worldbuilding, character autonomy and production review shape narrative decisions. RQ3: examine whether bounded review, selective perspectives and accessible choices support sustainable production. Document design decisions, reviewer feedback with consent, observed accessibility barriers and actual test results; no participant health profile, clinical outcome or claim of causal benefit. DUET remains the distinct accessibility artifact. No new mechanics, clinical study, independent case selection or partner commitment is established.
+
 ## Current research-relevant decisions
 
 - **Canonical:** The four-player repository is the rules authority.
