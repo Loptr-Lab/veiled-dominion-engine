@@ -9,6 +9,9 @@ const script = read('training/training-display.js');
 assert.match(script,/PACS0001/);
 const files = fs.readdirSync(path.join(root,'field-notes')).filter(n=>n.endsWith('.html'));
 assert.ok(files.includes('index.html') && files.includes('putting-ourselves-to-work.html') && files.includes('one-universe-many-entrances.html'));
+assert.ok(files.includes('designing-the-invisible.html'), 'Comparative development Field Note must exist');
+assert.match(read('AGENTS.md'), /field-notes\/designing-the-invisible\.html/);
+assert.match(read('field-notes/index.html'), /href="\.\/designing-the-invisible\.html"/);
 for(const file of files){
  const html=read('field-notes/'+file);
  const matches=[...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*id="field-notes-breadcrumbs"[^>]*>([\s\S]*?)<\/script>/g)];

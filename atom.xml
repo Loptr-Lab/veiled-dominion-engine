@@ -22,6 +22,17 @@
     <category term="rights-and-provenance" label="Rights and Provenance" />
   </entry>
   <entry>
+    <id>https://loptrlab.com/field-notes/designing-the-invisible.html</id>
+    <title>Designing the Invisible: What Scarlet Nexus Teaches Us About Building Original IP</title>
+    <link rel="alternate" href="https://loptrlab.com/field-notes/designing-the-invisible.html" />
+    <published>2026-12-05T00:00:00Z</published>
+    <updated>2026-12-05T19:02:00Z</updated>
+    <summary type="text">A comparative game-development study of prototyping, relationships, musical identity and multidisciplinary original IP production.</summary>
+    <category term="field-notes" label="Field Notes" />
+    <category term="game-design" label="Game Design" />
+    <category term="music" label="Music" />
+  </entry>
+  <entry>
     <id>https://loptrlab.com/field-notes/a-world-of-games-that-grows-with-you.html</id>
     <title>A World of Games That Grows With You</title>
     <link rel="alternate" href="https://loptrlab.com/field-notes/a-world-of-games-that-grows-with-you.html" />

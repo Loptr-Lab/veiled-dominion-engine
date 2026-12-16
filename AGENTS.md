@@ -60,6 +60,7 @@ PACS0001:
     - "field-notes/one-universe-many-entrances.html"
     - "field-notes/a-world-of-games-that-grows-with-you.html"
     - "field-notes/whittier-community-asset-reuse.html"
+    - "field-notes/designing-the-invisible.html"
     - "mayhem/index.html"
     - "training/training.css"
     - "scripts/check-field-notes-breadcrumbs.cjs"
