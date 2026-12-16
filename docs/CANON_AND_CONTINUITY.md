@@ -34,6 +34,7 @@ When sources conflict, use the following order and preserve the lower-ranked sou
 6. **Historical/archive**
    - *Daddy's Little Mortis — Game Blueprint*
    - Old Dice/Card/Chess Veiled Dominion rulebook
+   - [Battle the Beast](https://github.com/ibloud/battle-the-beast) — historical transformative-fiction laboratory; no rules authority
 
 Historical sources record design provenance. They do not become current rules unless an explicit decision promotes them.
 
@@ -75,6 +76,8 @@ Resonance describes psychic intrusion, psychic defense, mastery/restraint, and c
 ### Historical/archive work
 
 Archived designs remain available as provenance. Do not normalize their terminology or mechanics into current canon merely to make documents appear consistent.
+
+*Battle the Beast* explores distributed power, restraint, persistent consequence and repair. Its [lineage crosswalk](https://github.com/ibloud/battle-the-beast/blob/main/docs/VEILED_DOMINION_LINEAGE.md) may inform franchise-neutral design questions and playtest lenses; no third-party characters, plot, terminology, art or dialogue transfer into Veiled Dominion.
 
 ## The five-lesson continuity spine
 
@@ -176,3 +179,7 @@ docs/variants contains models, incubation work, and case studies. None sets cano
 - Discord exhibitions, supporter rewards, and store mockups do not create canon or commercial permission.
 
 See docs/variants/VARIANT_REGISTRY.yml.
+
+## Original tarot hero experiment — 2026-10-08
+
+The [receiving contract](contracts/original-tarot-experiment.md) records a separate experimental hero/build/story design. Its Major Arcana archetypes and proposed story state do not become Veiled Dominion canon, reinterpret PIXIE/Rebirth, or modify the GDD/rulebook. Historical third-party character assignments remain external research and must not become production data by automatic ingestion. Promotion requires an explicit future design decision and evidence.

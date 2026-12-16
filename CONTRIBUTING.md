@@ -1,5 +1,10 @@
 # Contributing to Veiled Dominion Engine
 
+> **Licensing review pending:** This repository has conflicting published software and creative-content terms. Read [the public disclosure and next actions](docs/LICENSING_REVIEW.md). This notice does not change or revoke existing grants.
+
+
+Read [AGENTS.md](AGENTS.md) first for the shared reading requirement, local authority, checks and existing-work/release boundaries. This route supplements the contribution requirements below.
+
 ## Mission and participation terms
 
 Current open review and contribution opportunities are voluntary and unpaid. Before work begins, agree in writing on scope, time, what will be public, credit preferences, and an exit path. You can stop at any point. Participation does not promise employment, ownership, revenue share, academic credit, or future pay. Any paid commission or other formal arrangement requires a separate signed agreement before work begins. External assistance or benefits belong to the participant and are not compensation from Loptr Lab.
@@ -187,7 +192,7 @@ Before opening a pull request, ensure every item is satisfied:
   
 - [ ] **Code Compiles:** `npm run typecheck` returns zero TypeScript errors
 
-- [ ] **Tests Pass:** `npm test` returns 100% pass rate
+- [ ] **Applicable tests pass:** Production, integration, documentation, security and publication checks must pass. Candidate implementations must pass the full mandatory Jest suite. For an unrelated publication change, the unchanged public starter may retain only its documented baseline failures (24 failures in `engine.test.ts` and `edge-rules.test.ts`); the existing CI verifies exact starter/contract hashes, failure reasons and that all other suites pass. Record these as failures, not as candidate or game acceptance. See [stabilization issue #41](https://github.com/Loptr-Lab/veiled-dominion-engine/issues/41).
   - New piece mechanics require corresponding unit test blocks
   - Edge cases (e.g., Veil stacking, Dash interactions) must be explicitly tested
 
@@ -239,7 +244,7 @@ Closes #[issue-number] (if applicable)
 
 ## ✅ Compliance Checklist
 - [ ] Code compiles without errors
-- [ ] All tests pass
+- [ ] Applicable tests pass; any unchanged candidate starter failures are explicitly recorded and verified by CI
 - [ ] No commercial IP included
 - [ ] Public domain provenance documented
 - [ ] CC BY-NC-SA 4.0 compliance confirmed

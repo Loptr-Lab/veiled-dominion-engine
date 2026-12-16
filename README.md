@@ -1,5 +1,14 @@
 # Veiled Dominion Engine
 
+## Repository instructions and contribution entry
+
+Start with [AGENTS.md](AGENTS.md), explicitly read the
+[shared ecosystem instructions](https://github.com/ibloud/ibloud.github.io/blob/main/docs/ECOSYSTEM_INSTRUCTIONS.md), then follow the local sources and existing
+issues/PRs identified there. Portfolio PR #59 merged the shared instructions. Read current main.
+A link does not load instructions automatically. Project-specific canon, privacy,
+security, licensing and release gates remain in this repository.
+
+
 ## Loptr Lab mission and participation
 
 Loptr Lab is a pre-seed, people-over-profit, accessibility-first venture working toward a self-sustaining model within a capitalist economy. Money sustains the work; meaningful change for people is its purpose. We accept funding only on terms that keep people and accessibility first. Our long-term vision includes universal basic income. We aim to bring change to life and leave a transparent record of what we tried, what worked, and what failed so others can carry it forward. This mission governs our projects, funding decisions, and partnerships; it is not a temporary marketing position.
@@ -30,6 +39,8 @@ See [`docs/interactive/PIXIE_50_WAYS_INTEGRATION.md`](./docs/interactive/PIXIE_5
 ---
 
 ## Documentation
+
+The [original tarot hero experiment](./docs/contracts/original-tarot-experiment.md) is a separate, documentation-only design track for original characters, build choices and consequential stories. It does not change the four-player rules or claim a playable hero-card runtime.
 
 See [`docs/CANON_AND_CONTINUITY.md`](./docs/CANON_AND_CONTINUITY.md) for canon, continuity, reinterpretation, and IP boundaries.
 
