@@ -55,6 +55,8 @@ See [`docs/interactive/PIXIE_50_WAYS_INTEGRATION.md`](./docs/interactive/PIXIE_5
 
 ## Local Development Quick Start
 
+For a local four-player browser playtest, follow the [table instructions](local/README.md).
+
 The canonical C# review core now builds headlessly with .NET 8; it is a restricted engine review, **not yet a complete match client**. See [the implementation review](docs/CANONICAL_ENGINE_REVIEW.md) for source ownership, unresolved rules, reproducible scenarios, and limitations.
 
 ```bash

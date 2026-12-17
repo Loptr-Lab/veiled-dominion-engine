@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Veiled Dominion · Local table</title
+  ><link rel="stylesheet" href="table.css" />
+  <main>
+    <header>
+      <h1>Veiled Dominion</h1>
+      LOCAL TABLE &nbsp; / &nbsp; FOUR PLAYERS
+    </header>
+    <div class="layout">
+      <section aria-label="Cross board">
+        <p>North N ↓ &nbsp; East E ← &nbsp; South S ↑ &nbsp; West W →</p>
+        <div
+          id="board"
+          role="group"
+          aria-label="Board, arrow keys to explore, Enter to select"
+        ></div>
+        <p>○ Ruin &nbsp; + Sanctuary &nbsp; V Veiled &nbsp; ◆ Legal target</p>
+        <p>
+          K Leader · Q Queen · R Rook · B Bishop · H Knight · P Pawn · D Death ·
+          ✦ Rebirth
+        </p>
+      </section>
+      <aside>
+        <h2 id="turn">Setting the table…</h2>
+        <div id="score"></div>
+        <p id="message" role="status" aria-atomic="true"></p>
+        <label
+          ><input type="checkbox" id="spend" /> Spend a Boon this cycle</label
+        >
+        <button id="offer">Sacrifice selected piece</button>
+        <h3>Table settings</h3>
+        <label
+          ><input id="safe" type="checkbox" checked /> Safe Mode · bold
+          outlines</label
+        >
+        <label
+          >Death on restart
+          <select id="side">
+            <option>Left rook</option>
+            <option>Right rook</option>
+          </select></label
+        >
+        <button id="reset">Restart match</button>
+        <details open>
+          <summary>How to play</summary>
+          <p>
+            Select your piece, then a marked square. Use arrows and Enter or
+            Space. Escape cancels. First letter indicates army. Coordinates
+            begin at A1 in the northwest.
+          </p>
+          <p>
+            North needs 10 leadership points. Withdraw from danger, shield your
+            Leader or Rebirth, or end adjacent to an enemy without capturing.
+            Five friendly Veils give Mortals victory. Most openings trigger five
+            immediately. Try sacrificing G2, then spend the Boon next round.
+          </p>
+          <p>
+            Death protects nearby allies. Veils clear at owner start. Three lost
+            allies unlock a queen dash through blockers to empty squares.
+            Repeated friendly Veils are unresolved and blocked. Spend a Boon if
+            available or move Rebirth clear. Review build. The four Void squares
+            block play. Check delivery, checkmate, promotion, castling, en
+            passant and Death captures are unavailable.
+          </p>
+        </details>
+        <details>
+          <summary>Inspect or replay</summary>
+          <label
+            >Snapshot or replay JSON<textarea
+              id="data"
+              rows="6"
+            ></textarea></label
+          ><button id="load">Replay setup and moves</button>
+        </details>
+      </aside>
+    </div>
+  </main>
+  <script src="table.js"></script>
+</html>

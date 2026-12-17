@@ -31,6 +31,7 @@ public sealed class ReviewMatch
     public int FriendlyVeilingCount => friendlyVeiled.Count;
     public string Outcome { get; private set; }
     public bool DashUnlocked { get; private set; }
+    public bool RadiusSuppressed => radiusSuppressed;
 
     public ReviewMatch(IEnumerable<Piece> pieces)
     {
@@ -56,6 +57,8 @@ public sealed class ReviewMatch
         return fresh;
     }
 
+    public string PieceIdAt(BoardCoordinate position) => board.GetPieceAt(position)?.Id;
+
     public string Snapshot() => JsonSerializer.Serialize(new
     {
         TurnNumber, ActivePlayer, Phase, Boons, DashUnlocked, FriendlyVeilingCount, Outcome,
@@ -66,7 +69,7 @@ public sealed class ReviewMatch
         Graveyard = graveyard.Select(p => new { p.Id, p.Type, p.Owner, p.Seat }),
         FriendlyVeiledIds = friendlyVeiled.OrderBy(id => id, StringComparer.Ordinal),
         Actions = actions, Events = events,
-        Limitations = new[] { "Promotion", "Death capture", "Simultaneous victory", "Checkmate/elimination", "Castling/en passant" }
+        Limitations = new[] { "Repeat-friendly-Veil counting", "Promotion", "Death capture", "Simultaneous victory", "Checkmate/elimination", "Castling/en passant" }
     });
 
     public IReadOnlyList<string> InspectAuraTargets() => RadiusOfRuinSystem.EligibleTargets(board);
@@ -81,7 +84,12 @@ public sealed class ReviewMatch
         return Movement.Validate(board, piece, target, dash);
     }
 
-    public ActionResult Apply(PlayerAction action)
+    public ActionResult Apply(PlayerAction action) => Resolve(action, false);
+
+    public ActionResult PreviewMovement(PlayerAction action) =>
+        action?.Kind is ActionKind.Move or ActionKind.Sacrifice ? Resolve(action, true) : new(false, "Expected move or sacrifice.");
+
+    private ActionResult Resolve(PlayerAction action, bool preview)
     {
         if (action == null) return new(false, "Action is required.");
         if (Phase == TurnPhase.Terminal) return new(false, "Match is terminal.");
@@ -135,7 +143,9 @@ public sealed class ReviewMatch
         if (order.Where(owner => owner != ActivePlayer).Any(owner => Movement.InCheck(candidate, owner)))
             return new(false, "ReviewBoundary: check delivery awaits complete checkmate/elimination adjudication.");
         var targets = radiusSuppressed ? Array.Empty<string>() : RadiusOfRuinSystem.EligibleTargets(candidate);
-        var newFriendly = targets.Where(id => candidate.AllPieces.Single(p => p.Id == id).Owner == Faction.Rebirth && !friendlyVeiled.Contains(id)).ToArray();
+        var newFriendly = targets.Where(id => candidate.AllPieces.Single(p => p.Id == id).Owner == Faction.Rebirth).ToArray();
+        if (newFriendly.Any(friendlyVeiled.Contains))
+            return new(false, "DecisionRequired: count repeat applications or distinct friendly pieces for The Fall.");
         int mercy = 0;
         if (ActivePlayer == Faction.Rebirth && action.Kind == ActionKind.Move && removed == null)
         {
@@ -146,6 +156,7 @@ public sealed class ReviewMatch
         }
         if (LeadershipPoints + mercy >= 10 && FriendlyVeilingCount + newFriendly.Length >= 5)
             return new(false, "DecisionRequired: simultaneous Leadership and The Fall victory precedence.");
+        if (preview) return new(true, "Legal");
         RadiusOfRuinSystem.Apply(candidate, targets);
         board = candidate;
         if (removed != null) graveyard.Add(removed.Copy());

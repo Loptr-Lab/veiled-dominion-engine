@@ -94,3 +94,6 @@ AutoSave/
 /Library/
 /Temp/
 /Obj/
+
+**/bin/
+**/obj/

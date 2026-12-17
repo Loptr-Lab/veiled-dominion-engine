@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: auto;
+  background: #10131d;
+  color: #f6f1e7;
+  font: 16px/1.45 system-ui;
+}
+main {
+  max-width: 1160px;
+  margin: auto;
+  padding: 2vw;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #75684e;
+  padding-bottom: 1em;
+  font: 12px system-ui;
+  letter-spacing: 0.16em;
+  color: #ffcd80;
+}
+h1,
+h2 {
+  font: normal clamp(28px, 4vw, 48px) Georgia;
+  margin: 0;
+  letter-spacing: 0.01em;
+}
+h2 {
+  font-size: 32px;
+  color: #ffcd80;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 4vw;
+}
+section {
+  text-align: center;
+  min-width: 0;
+}
+aside {
+  padding-top: 2em;
+}
+#board {
+  display: grid;
+  grid-template-columns: repeat(14, 1fr);
+  container-type: inline-size;
+}
+button,
+select,
+textarea {
+  font: inherit;
+  background: #252c41;
+  color: inherit;
+  border: 1px solid #818ca9;
+  padding: 0.45em;
+  cursor: pointer;
+  border-radius: 4px;
+}
+#board button {
+  position: relative;
+  aspect-ratio: 1;
+  padding: 0;
+  border-radius: 0;
+  border: 1px solid #43506a;
+  font: bold 2.55cqw Georgia;
+}
+#board .alt {
+  background: #192032;
+}
+#board small {
+  font: bold 1.65cqw system-ui;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  color: white;
+}
+.n0 {
+  color: #ffd192;
+}
+.n1 {
+  color: #90e9ff;
+}
+.n2 {
+  color: #ffafb9;
+}
+.n3 {
+  color: #b5efba;
+}
+#board .legal {
+  border: 2px dashed white;
+}
+#board [aria-pressed="true"] {
+  box-shadow: inset 0 0 0 3px #ffbd63;
+}
+.bold #board button {
+  border-color: #919ab0;
+}
+.bold #board .legal {
+  border: 3px dashed #ffdf90;
+}
+:focus-visible {
+  outline: 3px solid #ffdf90;
+  outline-offset: 2px;
+  z-index: 2;
+}
+label,
+details,
+#score,
+aside button {
+  display: block;
+  margin: 0.8em 0;
+}
+summary {
+  cursor: pointer;
+  color: #ffda96;
+}
+textarea {
+  width: 100%;
+}
+#message {
+  border-left: 3px solid #ffcd80;
+  padding-left: 1em;
+  overflow-wrap: anywhere;
+}
+button:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+@media (max-width: 800px) {
+  .layout {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  aside {
+    padding-top: 0;
+  }
+  section {
+    overflow: auto;
+  }
+  #board {
+    min-width: 392px;
+  }
+}

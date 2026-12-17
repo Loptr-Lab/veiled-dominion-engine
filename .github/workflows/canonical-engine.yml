@@ -5,6 +5,7 @@ on:
       - 'src/**/*.cs'
       - 'src/VeiledDominion.Core.csproj'
       - 'tests/canonical/**'
+      - "local/**"
       - '.github/workflows/canonical-engine.yml'
   workflow_dispatch:
 permissions:
@@ -19,3 +20,11 @@ jobs:
           dotnet-version: '8.0.x'
       - run: dotnet build src/VeiledDominion.Core.csproj --configuration Release
       - run: dotnet run --project tests/canonical/VeiledDominion.Regression.csproj --configuration Release
+      - run: dotnet build local/Table.csproj --configuration Release
+      - name: Verify local table against the review core
+        run: |
+          dotnet run --project local --configuration Release --no-build &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl --retry 10 --retry-connrefused --retry-delay 1 --fail --silent http://127.0.0.1:5184/ >/dev/null
+          node --test local/table.test.cjs
