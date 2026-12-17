@@ -1,5 +1,14 @@
 # Veiled Dominion Engine
 
+## Repository instructions and contribution entry
+
+Start with [AGENTS.md](AGENTS.md), explicitly read the
+[shared ecosystem instructions](https://github.com/ibloud/ibloud.github.io/blob/main/docs/ECOSYSTEM_INSTRUCTIONS.md), then follow the local sources and existing
+issues/PRs identified there. Portfolio PR #59 merged the shared instructions. Read current main.
+A link does not load instructions automatically. Project-specific canon, privacy,
+security, licensing and release gates remain in this repository.
+
+
 ## Loptr Lab mission and participation
 
 Loptr Lab is a pre-seed, people-over-profit, accessibility-first venture working toward a self-sustaining model within a capitalist economy. Money sustains the work; meaningful change for people is its purpose. We accept funding only on terms that keep people and accessibility first. Our long-term vision includes universal basic income. We aim to bring change to life and leave a transparent record of what we tried, what worked, and what failed so others can carry it forward. This mission governs our projects, funding decisions, and partnerships; it is not a temporary marketing position.
@@ -14,6 +23,11 @@ Financial support is optional and sustains infrastructure, maintenance, accessib
 Veiled Dominion is a 4-player chess variant that reimagines the board not as a battlefield of conquest, but as a classroom for restraint. One player controls **Rebirth**, a piece dangerously overpowered by standard rules. The other three must cooperate—without a formal alliance—to suppress her by mastering restraint.
 
 **Status:** Early open prototype (v0.1). Core rules and architecture are documented; engine implementation is in progress. See [`ARCHITECTURE_OVERVIEW.md`](./ARCHITECTURE_OVERVIEW.md) for what's built.
+
+**Creative lineage:** Veiled Dominion is original IP with a documented development
+history. [`docs/CREATIVE_LINEAGE.md`](./docs/CREATIVE_LINEAGE.md) explains how
+earlier narrative experiments contributed transferable design questions without
+transferring third-party expression or overriding this repository's canon.
 
 ---
 
@@ -30,6 +44,8 @@ See [`docs/interactive/PIXIE_50_WAYS_INTEGRATION.md`](./docs/interactive/PIXIE_5
 ---
 
 ## Documentation
+
+The [original tarot hero experiment](./docs/contracts/original-tarot-experiment.md) is a separate, documentation-only design track for original characters, build choices and consequential stories. It does not change the four-player rules or claim a playable hero-card runtime.
 
 See [`docs/CANON_AND_CONTINUITY.md`](./docs/CANON_AND_CONTINUITY.md) for canon, continuity, reinterpretation, and IP boundaries.
 
@@ -115,6 +131,10 @@ This project follows a [Code of Conduct](./CODE_OF_CONDUCT.md). See [`SECURITY.m
 See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for engine contribution guidelines and [`docs/CONTRIBUTOR_SKILLSET_AND_RESOURCES.md`](./docs/CONTRIBUTOR_SKILLSET_AND_RESOURCES.md) for the skills and arc you'll need.
 
 Interested in contributing but new to the codebase? The [training curriculum](https://github.com/Loptr-Lab/training) is a structured on-ramp, including a hands-on graded exercise that mirrors this engine's architecture.
+
+For narrative, archival, research, accessibility, production, and rights work
+across the wider practice, see the
+[Loptr Lab ecosystem collaboration pathways](https://ibloud.github.io/collaborate/).
 
 ---
 

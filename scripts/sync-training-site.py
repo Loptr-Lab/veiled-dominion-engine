@@ -8,13 +8,30 @@ assert (source/'docs/index.html').is_file(), 'Pass a checkout of Loptr-Lab/train
 commit=subprocess.check_output(['git','-C',str(source),'rev-parse','HEAD'],text=True).strip()
 target=root/'training'
 origin='https://loptrlab.com/training/'
+# The branded site shares these assets with Field Notes and Mayhem. Its
+# versions carry production layout and the PACS0001 reading-controls contract.
+shared_assets = {'training.css', 'training-display.js'}
 urls=[]
 for item in sorted((source/'docs').rglob('*')):
  if not item.is_file(): continue
  rel=item.relative_to(source/'docs')
- out=target/rel; out.parent.mkdir(parents=True,exist_ok=True)
- text=item.read_text().replace('https://loptr-lab.github.io/training/',origin)
+ out=target/rel
+ if rel.as_posix() in shared_assets and out.is_file(): continue
+ out.parent.mkdir(parents=True,exist_ok=True)
+ try:
+  text=item.read_text().replace('https://loptr-lab.github.io/training/',origin)
+ except UnicodeDecodeError:
+  shutil.copyfile(item,out)
+  continue
  if item.suffix=='.html':
+  # Keep publication-only verification and social metadata unless authored upstream.
+  if out.exists():
+   previous=out.read_text().split('</head>')[0]
+   for tag in re.findall(r'<meta\b[^>]*>|<script type="application/ld\+json">.*?</script>',previous,re.S):
+    key=re.search(r"(?:name|property)=[\"']([^\"']+)",tag)
+    if key and re.search(r"(?:name|property)=[\"']"+re.escape(key[1])+r"[\"']",text): continue
+    if not key and 'application/ld+json' not in tag: continue
+    if tag not in text: text=text.replace('</head>',tag+'\n</head>',1)
   path=rel.as_posix()
   if path.endswith('index.html'): path=path[:-10]
   url=origin+path
