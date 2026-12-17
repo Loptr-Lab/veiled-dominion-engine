@@ -9,11 +9,11 @@
   <main>
     <header>
       <h1>Veiled Dominion</h1>
-      LOCAL TABLE &nbsp; / &nbsp; FOUR PLAYERS
+      LOCAL TABLE &nbsp; / &nbsp; SUIT COLOR TEST
     </header>
     <div class="layout">
       <section aria-label="Cross board">
-        <p>North N ↓ &nbsp; East E ← &nbsp; South S ↑ &nbsp; West W →</p>
+        <div class="suits" id="suits"></div>
         <div
           id="board"
           role="group"
@@ -26,7 +26,7 @@
         </p>
       </section>
       <aside>
-        <h2 id="turn">Setting the table…</h2>
+        <div id="badge" hidden></div><h2 id="turn">Setting the table…</h2>
         <div id="score"></div>
         <p id="message" role="status" aria-atomic="true"></p>
         <label

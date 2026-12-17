@@ -1,5 +1,16 @@
 const $ = (id) => document.getElementById(id),
   names = ["North", "East", "South", "West"];
+const suits = ["♥︎ Hearts", "♣︎ Clubs", "♦︎ Diamonds", "♠︎ Spades"];
+const domains = ["Restoration", "Fortification", "Intelligence", "Conquest"];
+names.forEach((name, i) => {
+  const label = document.createElement("span");
+  label.className = "n"+i;
+  label.textContent = name+" "+"↓←↑→"[i]+" "+suits[i];
+  const domain = document.createElement("small");
+  domain.textContent = domains[i];
+  label.append(domain);
+  $("suits").append(label);
+});
 const mark = {
   King: "K",
   Queen: "Q",
@@ -25,6 +36,7 @@ function describe(c) {
     c.type
       ? names[c.seat] + " " + (c.type === "King" ? "Leader" : c.type)
       : "empty",
+    c.type ? suits[c.seat].slice(2).trim() : "",
     c.veil ? "Veiled" : "",
     c.ruin ? (state.quiet ? "Ruin suppressed" : "Radius of Ruin") : "",
     c.sanctuary ? "Sanctuary" : "",
@@ -41,7 +53,7 @@ function draw() {
       c.seat +
       ((c.id + Math.floor(c.id / 14)) % 2 ? " alt" : "") +
       (legal ? " legal" : "");
-    b.textContent = c.type ? names[c.seat][0] + mark[c.type] : "";
+    b.replaceChildren();
     const tag = document.createElement("small");
     tag.textContent =
       (c.ruin ? (state.quiet ? "×" : "○") : "") +
@@ -49,6 +61,12 @@ function draw() {
       (c.blocked ? "VOID" : "") +
       (c.veil ? "V" : "") +
       (legal ? "◆" : "");
+    if(c.type){
+      const token=document.createElement("span");
+      token.className=tag.textContent?"token marked":"token";
+      token.textContent=names[c.seat][0]+mark[c.type];
+      b.append(token);
+    }
     b.append(tag);
     b.title = describe(c) + (legal ? ", legal destination" : "");
     b.setAttribute("aria-label", b.title);
@@ -148,6 +166,9 @@ async function refresh(input, returnFocus = false) {
       }
     }
     $("data").value = JSON.stringify(state, null, 2);
+    $("badge").className="n"+state.turn;
+    $("badge").textContent=state.result?"Match ended":suits[state.turn]+" · "+domains[state.turn];
+    $("badge").hidden=false;
     $("turn").textContent =
       state.result ||
       names[state.turn] + " to move" + (state.check ? " · Check" : "");
