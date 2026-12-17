@@ -4,8 +4,8 @@ const suits = ["♥︎ Hearts", "♣︎ Clubs", "♦︎ Diamonds", "♠︎ Spade
 const domains = ["Restoration", "Fortification", "Intelligence", "Conquest"];
 names.forEach((name, i) => {
   const label = document.createElement("span");
-  label.className = "n"+i;
-  label.textContent = name+" "+"↓←↑→"[i]+" "+suits[i];
+  label.className = "n" + i;
+  label.textContent = name + " " + "↓←↑→"[i] + " " + suits[i];
   const domain = document.createElement("small");
   domain.textContent = domains[i];
   label.append(domain);
@@ -51,6 +51,7 @@ function draw() {
     b.className =
       "n" +
       c.seat +
+      (c.seat === state.turn && !state.result ? " active" : "") +
       ((c.id + Math.floor(c.id / 14)) % 2 ? " alt" : "") +
       (legal ? " legal" : "");
     b.replaceChildren();
@@ -61,10 +62,10 @@ function draw() {
       (c.blocked ? "VOID" : "") +
       (c.veil ? "V" : "") +
       (legal ? "◆" : "");
-    if(c.type){
-      const token=document.createElement("span");
-      token.className=tag.textContent?"token marked":"token";
-      token.textContent=names[c.seat][0]+mark[c.type];
+    if (c.type) {
+      const token = document.createElement("span");
+      token.className = tag.textContent ? "token marked" : "token";
+      token.textContent = names[c.seat][0] + mark[c.type];
       b.append(token);
     }
     b.append(tag);
@@ -166,9 +167,11 @@ async function refresh(input, returnFocus = false) {
       }
     }
     $("data").value = JSON.stringify(state, null, 2);
-    $("badge").className="n"+state.turn;
-    $("badge").textContent=state.result?"Match ended":suits[state.turn]+" · "+domains[state.turn];
-    $("badge").hidden=false;
+    $("badge").className = "n" + state.turn;
+    $("badge").textContent = state.result
+      ? "Match ended"
+      : suits[state.turn] + " · " + domains[state.turn];
+    $("badge").hidden = false;
     $("turn").textContent =
       state.result ||
       names[state.turn] + " to move" + (state.check ? " · Check" : "");
