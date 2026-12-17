@@ -1,8 +1,8 @@
 {
   "repository": "Loptr-Lab/training",
-  "commit": "e82072845471fb83a771974cbdca6792046bc897",
+  "commit": "f203a6e6556f4bdede59416b986b85eeabebb28f",
   "source_directory": "docs",
   "canonical_base": "https://loptrlab.com/training/",
   "generated_by": "scripts/sync-training-site.py",
-  "execution_method": "Equivalent file transformation through GitHub API; Python script not executed in this environment."
+  "execution_method": "Incremental transformation of all changed docs from merged Training PR #97 through GitHub API, using sync-training-site.py rules; Python script not executed. Shared production CSS maintained separately."
 }
