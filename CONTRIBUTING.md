@@ -51,6 +51,10 @@ When contributing code comments, thematic variables, or rulesets derived from hi
 
 ---
 
+## Current implementation and source authority
+
+Before choosing work, read [the executable setup baseline](docs/DEVELOPMENT_ENVIRONMENT.md#what-these-commands-actually-run) and [canon/implementation boundaries](docs/CANON_AND_CONTINUITY.md). The TypeScript exercise is unfinished and is not the canonical four-player engine; documented movement and network architecture are not evidence of completed runtime behavior. Existing `good first issue` labels may refer to unbuilt systems or disputed rules. Confirm target implementation, reproduction, acceptance, assignment and reviewer on the existing issue before coding.
+
 ## 🏗️ 2. Development Environment Setup
 
 ### Quick Start (Recommended)
