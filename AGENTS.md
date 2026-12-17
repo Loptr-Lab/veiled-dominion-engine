@@ -61,6 +61,7 @@ PACS0001:
     - "field-notes/a-world-of-games-that-grows-with-you.html"
     - "field-notes/whittier-community-asset-reuse.html"
     - "field-notes/designing-the-invisible.html"
+    - "field-notes/the-wild-fate-credit-choice.html"
     - "mayhem/index.html"
     - "training/training.css"
     - "scripts/check-field-notes-breadcrumbs.cjs"
