@@ -1,6 +1,6 @@
 # The Wild Fate: Credit, Choice, and the Work Behind Violet’s Deck
 
-> **Status:** LinkedIn article draft and process reflection. This does not establish Violet’s deck as canon or change Veiled Dominion’s four-player rules. “The Wild Fate” is the song and essay motif here, not a finalized card specification.
+> **Status:** Field Notes version published December 17, 2026; this file preserves the LinkedIn article copy. It does not establish Violet’s deck as canon or change Veiled Dominion’s four-player rules. “The Wild Fate” is the song and essay motif here, not a finalized card specification. See the [Field Notes article](../field-notes/the-wild-fate-credit-choice.html).
 
 *Companion to the Suno share: [Listen to “The Wild Fate”](https://suno.com/s/m1PxgdUv0Cy0jw1N).*
 
