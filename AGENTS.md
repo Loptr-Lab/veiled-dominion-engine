@@ -71,3 +71,9 @@ PACS0001:
 ```
 
 Use field-notes-breadcrumbs for Field Notes JSON-LD and mayhem-breadcrumbs for Mayhem; retain existing site-breadcrumbs metadata elsewhere. Never generate visible breadcrumb trails. Preserve explicit navigation and reading controls. CI must fail when this registry or its required invariant disappears. Deployment and device acceptance are separate from source checks.
+
+## Local four-player review table
+
+Keep local/Table.cs on src/Match/ReviewMatch.cs validation and snapshot semantics.
+Verify with tests/canonical and local/table.test.cjs as described in local/README.md.
+Preserve the separate candidate exercise baseline and PACS0001.

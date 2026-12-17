@@ -6,6 +6,10 @@ This directory contains lightweight design, continuity, architecture, and resear
 
 Veiled Dominion is a cross-stack prototype (`C#`, `TypeScript`, `HTML`) with custom bundling/runtime behavior. These docs keep game logic, architecture, implementation decisions, continuity authority, and research evidence aligned as the project evolves.
 
+## Play the local prototype
+
+The [four-player guide](../local/README.md) walks through a playable round, the expected result of each action and the code behind it. The browser and .NET 8 engine run on one computer. The prototype is available for review in [PR #104](https://github.com/Loptr-Lab/veiled-dominion-engine/pull/104). A public browser release and online matches are outside this build.
+
 ## Documentation map
 
 - `CANON_AND_CONTINUITY.md`  

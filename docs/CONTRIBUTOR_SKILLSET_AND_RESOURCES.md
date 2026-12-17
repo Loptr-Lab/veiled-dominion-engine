@@ -1,5 +1,11 @@
 # Loptr Lab: Contributor Skillset & Resources
 
+## Start with a playable round
+
+You can explore the [local prototype](../local/README.md) before writing any code. Try the sacrifice opening and compare it with an ordinary pawn move. Record the square, next player, friendly Veil count and Boon count. Could you identify the result without relying on color? Include any feedback you missed, along with the browser, zoom level and input method you used.
+
+For a first code walkthrough, [follow the same move through the C# engine](../local/README.md#trace-a-move).
+
 ## ⚠️ Read This Before Writing Code
 
 Veiled Dominion is not a standard chess game. It is a 4-player, asymmetric, state-manipulation engine built on a 14x14 cross-shaped board.
