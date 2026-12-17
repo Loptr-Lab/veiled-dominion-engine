@@ -22,7 +22,10 @@ Financial support is optional and sustains infrastructure, maintenance, accessib
 
 Veiled Dominion is a 4-player chess variant that reimagines the board not as a battlefield of conquest, but as a classroom for restraint. One player controls **Rebirth**, a piece dangerously overpowered by standard rules. The other three must cooperate—without a formal alliance—to suppress her by mastering restraint.
 
-**Status:** Early open prototype (v0.1). Core rules and architecture are documented; engine implementation is in progress. See [`ARCHITECTURE_OVERVIEW.md`](./ARCHITECTURE_OVERVIEW.md) for what's built.
+**Playable local prototype · v0.1** — Four players can take turns in one browser on a computer running the C# engine. The [review build in PR #104](https://github.com/Loptr-Lab/veiled-dominion-engine/pull/104) supports local playtesting. There is no public play link or online multiplayer.
+
+- **Learners** can [try a first round](local/README.md#try-a-first-round) and see how a sacrifice changes the outcome. One person can play all four seats.
+- **Developers** can [trace a move and run the checks](local/README.md#trace-a-move). The prototype runs independently of Unity, DUET and the Training exercises.
 
 **Creative lineage:** Veiled Dominion is original IP with a documented development
 history. [`docs/CREATIVE_LINEAGE.md`](./docs/CREATIVE_LINEAGE.md) explains how
@@ -55,7 +58,9 @@ See [`docs/interactive/PIXIE_50_WAYS_INTEGRATION.md`](./docs/interactive/PIXIE_5
 
 ## Local Development Quick Start
 
-For a local four-player browser playtest, follow the [table instructions](local/README.md).
+### Play locally with .NET 8
+
+Follow the [setup instructions](local/README.md#run-the-table) to start the browser table. The commands below check the engine without opening the board.
 
 The canonical C# review core now builds headlessly with .NET 8; it is a restricted engine review, **not yet a complete match client**. See [the implementation review](docs/CANONICAL_ENGINE_REVIEW.md) for source ownership, unresolved rules, reproducible scenarios, and limitations.
 
@@ -64,18 +69,20 @@ dotnet build src/VeiledDominion.Core.csproj
 dotnet run --project tests/canonical/VeiledDominion.Regression.csproj
 ```
 
+### Separate TypeScript exercise
+
 The TypeScript/Jest exercise below remains unrelated to canonical gameplay. Its deliberately unfinished stubs are not C# engine verification.
 
-### Prerequisites
+#### Prerequisites
 - Node.js 20+
 - npm 10+
 
-### Bootstrap
+#### Bootstrap
 ```bash
 npm ci
 ```
 
-### Verify locally
+#### Verify locally
 ```bash
 npm run typecheck
 npm test
