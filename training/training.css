@@ -114,6 +114,37 @@ select{max-width:100%}
 }
 
 
+/* Training homepage only: mirror the layout from Loptr-Lab/training's
+   docs/training.css. The publish sync preserves this shared stylesheet.
+   Keep header controls, intro, featured lab and routes in DOM/Tab order. */
+.masthead:has(> .home-hero){display:block}
+.masthead:has(> .home-hero) .display-controls{display:grid;grid-template-columns:minmax(0,1fr)}
+.masthead:has(> .home-hero) .display-controls select{width:100%;min-width:0}
+.masthead > .home-hero{display:grid;grid-template-columns:minmax(0,1fr);gap:1.25rem}
+.masthead .home-hero > .home-intro{display:block;min-width:0}
+.home-intro > .button{margin-block-end:1.25rem}
+.masthead .home-featured h2{font-size:clamp(1.35em,2.5vw,1.9em)}
+.masthead .home-featured .button{display:inline-flex;width:auto}
+
+.training-home-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:1.25rem;align-items:start}
+.training-home-grid>*{min-width:0;margin:0}
+.training-home-grid>.home-grid-cell{display:grid;gap:1.25rem;min-width:0}
+.training-home-grid :is(.home-section-grid,.checks){grid-template-columns:minmax(0,1fr)}
+.training-home-grid > .brief:has(> .home-section-grid){grid-column:1 / -1}
+.training-home-grid .home-section-grid{display:grid;gap:1rem;margin-block-start:1.25rem}
+.training-home-grid .home-section-card{min-width:0;border:1px solid var(--line);border-radius:.65rem;padding:1.25rem;background:var(--void)}
+.training-home-grid .home-section-card h3{margin-block-end:.5rem}
+.training-home-grid .home-section-card p{color:var(--text-muted);font-size:.95em}
+.training-home-grid .home-section-card ul{margin-block-end:0;padding-inline-start:1.25rem}
+.training-home-grid .home-section-card li+li{margin-block-start:.45rem}
+.training-home-grid .home-resource-links{display:flex;flex-wrap:wrap;gap:.75rem;margin-block-start:1rem}
+@media(min-width:48rem){
+ .training-home-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+ :root:not([data-text-size=largest]) .training-home-grid .home-section-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .training-home-grid .home-section-card:last-child{grid-column:1 / -1}
+}
+:root[data-text-size=largest] .training-home-grid{grid-template-columns:minmax(0,1fr);align-items:start}
+
 /* PACS0001: cached legacy display scripts must not expose breadcrumb trails. */
 .training-breadcrumbs{display:none!important}
 
