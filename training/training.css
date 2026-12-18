@@ -130,6 +130,7 @@ select{max-width:100%}
 .training-home-grid>*{min-width:0;margin:0}
 .training-home-grid>.home-grid-cell{display:grid;gap:1.25rem;min-width:0}
 .training-home-grid :is(.home-section-grid,.checks){grid-template-columns:minmax(0,1fr)}
+.training-home-grid > .brief:has(> .home-section-grid){grid-column:1 / -1}
 .training-home-grid .home-section-grid{display:grid;gap:1rem;margin-block-start:1.25rem}
 .training-home-grid .home-section-card{min-width:0;border:1px solid var(--line);border-radius:.65rem;padding:1.25rem;background:var(--void)}
 .training-home-grid .home-section-card h3{margin-block-end:.5rem}
@@ -139,6 +140,8 @@ select{max-width:100%}
 .training-home-grid .home-resource-links{display:flex;flex-wrap:wrap;gap:.75rem;margin-block-start:1rem}
 @media(min-width:48rem){
  .training-home-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+ :root:not([data-text-size=largest]) .training-home-grid .home-section-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .training-home-grid .home-section-card:last-child{grid-column:1 / -1}
 }
 :root[data-text-size=largest] .training-home-grid{grid-template-columns:minmax(0,1fr);align-items:start}
 
