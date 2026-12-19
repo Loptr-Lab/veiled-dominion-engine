@@ -135,6 +135,14 @@ The Grad Student has already woken the Kraken. Whether she intended to wake it s
 
 Her destination has its own sound and pages: [NOT A TOY](https://fearlessrecords.com/artists/not-a-toy/) and [Romantasy Illustrated](https://www.romantasyillustrated.com/aboutus) are Dominique’s separate music and editorial references. She’s genuinely happy for him and glad to be on her own way. She doesn’t yet know where she’s headed; she just wants a minute to get her bearings without watching her six. Hold on her opening the magazine rather than checking the door behind her. Leave the next destination open. The relief is not a new romance, victory, or exile. No use of recordings, layouts, logos, or named collaborators is approved by the reference.
 
+## The bounty: changing the winner versus changing the terms
+
+**Separate development comparison, not shared canon.** In the Story Lab, the fictional bounty pays the Hacker to use a person as a means to an end. In *Violet’s Revenge*, the useful parallel is a fictional sponsor offering a challenger a bigger stage in exchange for beating the incumbent. The studio question is who gets to set the terms, who gets credited, and whether collaborators can say no. No real artist is the target of this fictional bounty or is represented as agreeing to it.
+
+**Public credits to study:** Ren and CHINCHILLA are jointly billed on [“Chalk Outlines”](https://ren-chinchilla.lnk.to/ChalkOutlines), Eden Nash is featured on [“Ocean”](https://www.youtube.com/watch?v=xoi7pI0zGPA), and Lily Fangz, Ren and Chris Webby share billing on [“HALFWAYHOUSE”](https://renmakesmusic.bandcamp.com/track/halfwayhouse). Drake and SZA’s [“Slime You Out”](https://www.youtube.com/watch?v=2_gLD1jarfU) is a separate counterexample to a simple collaborators-versus-no-collaborators comparison. Credits tell us how a release is billed, not the private terms, treatment or intent of anyone involved.
+
+**Dramatic choice:** The bounty pays for a new name at the top but leaves the collaborators’ own say out of the terms. Violet exploits the omission to stop the original payout rather than crown a replacement. Let a collaborator state what they want before Violet decides how to use her power. This preserves the cost of breaking the bargain and lets the room see the difference between a new winner and changed terms. Keep it a proposed scene, not a claim about the original audition’s exact wording.
+
 ## Release log format
 
 For each new official YouTube upload worth keeping: verified upload date, track and artist/feature credit, official URL, one observable craft detail, what we would adapt in our own language, and rights status. An official upload is a reference, not permission. No samples, lyrics, visual assets, soundalikes, real-person casting, outreach, or promises. Keep the album release date distinct from the video upload date. A commission or any use of an existing track is a separate agreement.
