@@ -58,6 +58,24 @@ Before publishing organization-wide financial results or making entity-specific 
 
 The IRS explains that federal reporting depends on the actual business structure. A sole proprietorship, for example, has no legal identity apart from its individual owner; this document does not determine that Loptr Lab is a sole proprietorship. See [IRS Topic 407: Business income](https://www.irs.gov/taxtopics/tc407), [IRS Publication 583: Starting a Business and Keeping Records](https://www.irs.gov/publications/p583), and [IRS recordkeeping guidance](https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep).
 
+## Proposed pilot: from a DUET table to a Veiled Dominion playtest
+
+**Milestone record · 19 December 2026 · planning only.** This does not change current support terms, activate a paid benefit, announce a playtest, or solicit investment.
+
+| Step | What exists | What would count as evidence |
+| --- | --- | --- |
+| DUET: test demand for hosting | A [free, no-sign-in two-player browser prototype](https://duet.loptrlab.com/break/duet/play/). | Run one optional, small hosted table with an agreed date and capacity. Keep ordinary play and rules free. Measure seats booked and paid, attendance, repeat interest, and net receipts after platform fees, refunds and hosting costs. |
+| Veiled Dominion: test the game | A [four-seat local browser review prototype](../local/README.md), not public matchmaking. DUET is a separate experiment and does not set four-player rules or share this runtime. | Scope one bounded four-seat scenario with a clear finish, tested rules, a replay and a trainee walkthrough. Confirm the existing GameXcel playtest offer can be used for this build and that the test can be delivered before advertising it. Have new players finish the scenario and record where they needed help. |
+| Gods of Mayhem: test the production workflow | The [evidence merged into the Training repository](https://github.com/Loptr-Lab/training/pull/100) (live publication not verified) records an AI-assisted, original Blender rig. Dominique reported directing, reviewing and restoring a weight-shift edit from a physical iPad. This does not establish native Codex MCP, Unreal, or VoiceOver acceptance. | Prove one reversible, documented Unreal edit on a compatible host. Then scope Violet, an original character, from an approved silhouette and expression sheet to a rig brief and a small playable scene. Verify rights and record tools, sources, AI contributions, human decisions and review results. No finished Violet rig or playable Unreal build is claimed. |
+
+Use the existing Buy Me a Coffee route for a proposed one-off hosted session, subject to verifying how it can be delivered. Consider Patreon only if there is demand for a recurring session. Payment would be for hosting, not preferential access to the free game, required feedback, QA labor or investment rights. Do not put structured accessibility testing behind a paywall. Budget a separate paid test with a person who relies on VoiceOver, using their usual device, settings and inputs; report only the setup tested.
+
+Use actual reconciled proceeds, if any, to assess a capped engineer-trainer engagement. Agree on payment, scope, rights, acceptance and the teach-back in writing before assigning work. Verify the payee and applicable terms before collecting money for any hosted offer; the [licensing review](LICENSING_REVIEW.md) remains open and commercial rights are not assumed. Record aggregate session results without publishing participant details or unapproved credit.
+
+Keep **one evidence log and two cases for funding**. For a future [Epic MegaGrants application](https://www.unrealengine.com/megagrants), document the Unreal deliverable, human evaluation and what the grant would fund. This is a self-set AI-assisted development challenge, not a verified solo-MOBA entry requirement or an Epic endorsement. For a pre-seed deck, show who actually paid, whether they returned, what the milestone cost and what capital would unlock. Supporter purchases, grants and securities are distinct. No paid table, reconciled project proceeds, investment round, grant, or partner commitment is announced here.
+
+**Attribution:** Dominique Devereaux set the creative direction, designed the pilot sequence and directed and reviewed the iPad handoff. OpenAI’s Dix assisted with the Blender rig workflow and organizing and drafting this milestone record. This disclosure is not independent validation.
+
 ## Status vocabulary
 
 - **Current support route:** an owner-designated payment destination; not proof of payout, revenue, recipient identity or tax treatment.
