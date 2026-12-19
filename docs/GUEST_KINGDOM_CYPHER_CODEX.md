@@ -57,6 +57,16 @@ Everyone is watching the crisis in the sky. The Queen is trying to go home. Her 
 
 **One image for the table read:** The Queen’s clearance appears inside. Outside, an empty place on the wall stays unfilled until someone chooses what should go there. No spectacle is needed to explain the choice.
 
+## Violet’s portal: the Other Side is not the Flipside
+
+**Minneapolis anchor:** First Avenue records [Polyphia in the Mainroom on October 17, 2023](https://first-avenue.com/event/2023-10-polyphia/), on the *Remember That You Will Die* tour, with DOMi & JD Beck. Dominique places her first event approach around that time. The date anchors the story; it is not evidence of a booking, response, or partnership. Polyphia’s [“Playing God”](https://www.youtube.com/watch?v=Z5NoQg8LdDk) is the existing creative reference for how intricate playing can sit over a steady pulse, not a recording to use.
+
+**Flipside is a change in how the world is shown.** In [the contemporary *Kidd Video* coverage](https://www.worldradiohistory.com/Archive-All-Music/Cash-Box/80s/1984/CB-1984-12-15.pdf#page=12), the performers cross from live action into animation. Borrow that change of visual language, not the show’s name for the destination, characters, guitar trigger, or music.
+
+**The Other Side is what Violet discovers by crossing.** G-Eazy’s “The Otherside” is a possible companion listening reference, distinct from the Prince/G-Eazy mashup discussed for the Queen. No verified official upload is attached. The look of a scene can change without anyone crossing; the portal only happens when Violet elects to step through.
+
+**Same wall, opposite directions:** The Queen comes to the Midwest Office looking for the way home and turns back for her people. Violet comes to the same wall looking for a way into a world she hasn’t seen. A house-light cue falls across the unlettered space between two names. The perspective changes first, then Violet decides whether to cross. Hold the cue long enough to read it; offer a spoken or captioned equivalent and no flashes. Keep this as a proposed story entrance, not a new mechanic or a merger of Violet’s arc with the Queen’s.
+
 ## Release log format
 
 For each new official YouTube upload worth keeping: verified upload date, track and artist/feature credit, official URL, one observable craft detail, what we would adapt in our own language, and rights status. An official upload is a reference, not permission. No samples, lyrics, visual assets, soundalikes, real-person casting, outreach, or promises. Keep the album release date distinct from the video upload date. A commission or any use of an existing track is a separate agreement.
