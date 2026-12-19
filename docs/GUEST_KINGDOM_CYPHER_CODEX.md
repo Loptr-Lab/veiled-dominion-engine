@@ -10,6 +10,14 @@ Keep the hearing, the midnight threshold and the Queen’s return as distinct pa
 
 For a table read, ask two separate questions: What stayed the same? What did this character learn that the others didn’t? Flag accidental contradictions in the rules, timeline or consent, but don’t remove an overlap just because it reappears.
 
+## Generational spine: the hill is inherited
+
+Violet, Death’s daughter, inherits a struggle someone else has already had to live through. She doesn’t know who she’ll become if she stops repeating it. The story asks whether people keep reaching the same end because it’s unavoidable, because they learned the same responses, or because a system keeps rewarding those responses. Death is not the system she has to defeat. Her work is to discover what keeps handing the same burden to the next person and whether that part can change.
+
+**Writer’s room test:** Show the same office form in two generations with different names. In the first pass, doing it alone is treated as proof the person deserves to leave. In Violet’s pass, someone offers to read the terms with her. She can accept without handing over the decision. That’s a possible scene, not a settled rule of the Office or an answer to who Violet becomes. Help should change what she can see, not substitute someone else’s victory for hers.
+
+**Reference triangle:** [Quadeca’s “Sisyphus”](https://www.youtube.com/watch?v=bFvUBvpr7Es) for the burden of repeating the climb; [NF’s “LOST” featuring Hopsin](https://www.youtube.com/watch?v=fxrkhf17fU0) for the feeling of not having a route through; [Hopsin’s “Arrival”](https://www.youtube.com/watch?v=qmzkUKO_J7c) as a separate arrival cue to consider. If the film [*Arrival*](https://www.paramount.com/movies/arrival) is also in play, keep it a distinct comparison about how understanding changes a choice. None of these references commits a track, guest, or performer.
+
 ## Earth Placement: the guest table
 
 In the proposed Earth Placement framing, the off-planet placement agency invites visiting kingdoms to exchange verses before Earth decides whom to admit. The agency can open the door. It cannot sign for the guests. An “against” matchup is a disagreement between fictional kingdoms, never a claim that the reference artists are feuding or playing these roles.
