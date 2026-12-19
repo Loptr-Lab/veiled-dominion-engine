@@ -47,6 +47,16 @@ At an Earth placement hearing, the agency calls one name. The House’s delegate
 
 Carry over the feeling of a shared night, the choice to cross back for someone, and the dread of a place no longer behaving normally. Do not use the song, characters, costumes, plot, score, imagery, or performers’ likenesses. Keep the night version optional; use the same one-scene table-read test.
 
+## The Queen’s return: the Midwest Office
+
+**Proposed Urban Alien Adventures episode beat, not game canon.** Use [Marvel’s *Secret Wars* reading list](https://share.marvel.com/comics/discover/508/secret-wars) for the idea of a world assembled from incompatible territories, the Doomsday-scale spectacle as misdirection in our fiction, and [*Men in Black II*](https://www.sonypictures.com/movies/meninblackii) as a reference for the extraordinary hiding in an ordinary Earth institution. These are separate craft references, not an explanation of Marvel’s films or a shared universe.
+
+Everyone is watching the crisis in the sky. The Queen is trying to go home. Her next stop is the **Midwest Office**, a fictional Earth Placement office in Minneapolis. Put it behind a venue wall inspired by how [First Avenue keeps the names of past performers visible and leaves room for future ones](https://first-avenue.com/about/the-stars/). Inside, the departure board counts only the people cleared to leave; outside, the wall remembers who showed up. The Queen sees the mismatch. The door recognizes her, but she turns back before taking it. She doesn’t give up the right to go home; she refuses a departure record that erases the people who got her there. The travelers choose how, or whether, to put their names on the record.
+
+**Music direction:** Carry the emotional switch from the promise of a way out to the cost of leaving. Use an original cue or silence at the turn. The Minneapolis collaboration trail is real and separate from the fiction: [MOD SUN with G-Eazy on “Goddess”](https://www.youtube.com/watch?v=89PlZ5Gvan0), then [MOD SUN with Machine Gun Kelly and blackbear on “Shoot ’Em Down”](https://www.youtube.com/watch?v=TZvvmkk9L3M). A credit is not a casting lead, a personal-history claim, or permission to use the music.
+
+**One image for the table read:** The Queen’s clearance appears inside. Outside, an empty place on the wall stays unfilled until someone chooses what should go there. No spectacle is needed to explain the choice.
+
 ## Release log format
 
 For each new official YouTube upload worth keeping: verified upload date, track and artist/feature credit, official URL, one observable craft detail, what we would adapt in our own language, and rights status. An official upload is a reference, not permission. No samples, lyrics, visual assets, soundalikes, real-person casting, outreach, or promises. Keep the album release date distinct from the video upload date. A commission or any use of an existing track is a separate agreement.
