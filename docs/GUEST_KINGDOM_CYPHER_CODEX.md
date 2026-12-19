@@ -75,6 +75,17 @@ For a development exercise, compare selected G-Eazy or Drake material as a catal
 
 [pgLang and Project 3 Agency](https://pg-lang.com/) are separate production references: pgLang’s public work shows how music can extend into a short film, tour or event; Project 3 Agency is the client-service lane. For Loptr Lab, practice this separation at a small scale: create one owned Violet scene that reads on its own, then offer one separately scoped, paid production brief with a named buyer, a deliverable, credits and rights agreed up front. No proposed agency partnership or change to Veiled Dominion's rules.
 
+## The street-level crossing: the coin and the audition
+
+**Dominique’s story sequence, not a historical account or a casting announcement.** The documented [October 17, 2023 Polyphia show at First Avenue](https://first-avenue.com/event/2023-10-polyphia/) dates the Minneapolis reference. It does not place any other artist there. For the public-facing version, write the busker as a fictional role; no named-person portrayal, performance or likeness is assumed.
+
+1. **Nicollet Mall.** A musician is busking. We see an unidentified hand flip a strange coin into the open case. The hand leaves the frame. Hold just long enough for the wrong-looking coin to register; allow a caption or spoken description so the beat does not depend on sight or hearing alone.
+2. **The first crossing.** Cut to the musician inside the room inspired by [Devil’s Advocate on Nicollet Mall](https://devilsadvocatemn.com/minneapolis/). Don’t explain who put the coin there or what it promises yet. The familiar downtown street has become a route he didn’t expect to take.
+3. **The audition.** He reaches the room inspired by [Minneapolis’s Hell’s Kitchen](https://hellskitcheninc.com/), auditions, and loses. End on the loss. The coin gets him across a threshold, not past the judgment. The restaurants are real location references; the audition is fictional.
+4. **Down the road.** Keep [*Crossroads* (1986)](https://www.sonypictures.com/movies/crossroads) for the later echo: a musician facing what their skill can and cannot buy. Don’t recreate the film’s duel or turn the audition loss into a hidden victory.
+
+Violet’s house-light portal and the Queen’s return still read separately. This street sequence gives the audience an earlier example of a crossing without explaining every threshold or claiming the coins in other sequences are the same prop.
+
 ## Release log format
 
 For each new official YouTube upload worth keeping: verified upload date, track and artist/feature credit, official URL, one observable craft detail, what we would adapt in our own language, and rights status. An official upload is a reference, not permission. No samples, lyrics, visual assets, soundalikes, real-person casting, outreach, or promises. Keep the album release date distinct from the video upload date. A commission or any use of an existing track is a separate agreement.
