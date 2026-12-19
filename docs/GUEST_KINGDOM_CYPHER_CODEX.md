@@ -111,7 +111,7 @@ Violet’s house-light portal and the Queen’s return still read separately. Th
 
 The Grad Student has already woken the Kraken. Whether she intended to wake it stays open. Its arrival makes the world outside the pub feel suddenly larger and full of motion. Use [Rockstar’s *Grand Theft Auto VI*](https://www.rockstargames.com/VI) for that sense of a place carrying on beyond any single character and for the effect of music giving a city its own voice. No imported characters, map, radio, game mechanics, or playable sequence. **She does not play his game.** She can be happy for him and leave him there without punishing him for staying or claiming the world she helped disturb.
 
-Her destination has its own sound and pages: [NOT A TOY](https://fearlessrecords.com/artists/not-a-toy/) and [Romantasy Illustrated](https://www.romantasyillustrated.com/aboutus) are Dominique’s separate music and editorial references. Give her a direction away from the pub that feels chosen, not like exile. No use of recordings, layouts, logos, or named collaborators is approved by the reference.
+Her destination has its own sound and pages: [NOT A TOY](https://fearlessrecords.com/artists/not-a-toy/) and [Romantasy Illustrated](https://www.romantasyillustrated.com/aboutus) are Dominique’s separate music and editorial references. She’s genuinely happy for him and glad to be on her own way. She doesn’t yet know where she’s headed; she just wants a minute to get her bearings without watching her six. Hold on her opening the magazine rather than checking the door behind her. Leave the next destination open. The relief is not a new romance, victory, or exile. No use of recordings, layouts, logos, or named collaborators is approved by the reference.
 
 ## Release log format
 
