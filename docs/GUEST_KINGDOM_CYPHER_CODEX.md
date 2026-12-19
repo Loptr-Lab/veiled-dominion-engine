@@ -18,6 +18,12 @@ Violet, Death’s daughter, inherits a struggle someone else has already had to 
 
 **Reference triangle:** [Quadeca’s “Sisyphus”](https://www.youtube.com/watch?v=bFvUBvpr7Es) for the burden of repeating the climb; [NF’s “LOST” featuring Hopsin](https://www.youtube.com/watch?v=fxrkhf17fU0) for the feeling of not having a route through; [Hopsin’s “Arrival”](https://www.youtube.com/watch?v=qmzkUKO_J7c) as a separate arrival cue to consider. If the film [*Arrival*](https://www.paramount.com/movies/arrival) is also in play, keep it a distinct comparison about how understanding changes a choice. None of these references commits a track, guest, or performer.
 
+### NF: a catalogue can tell a story across releases
+
+Read the [official NF catalogue](https://www.nfrealmusic.com/music/) across *Mansion*, *Therapy Session*, *Perception*, *The Search*, *CLOUDS* (where “LOST” belongs), *HOPE* and *FEAR*. This is a comparative reading, not a claim that every release follows one literal plot. [*FEAR*, released November 14, 2025](https://www.universalmusic.ca/2025/11/14/nfs-fear-ep-first-new-music-since-the-chart-topping-2023-album-hope-out-today/), is the latest official project verified for this note. The label explicitly connects the burning building on its cover to 2015’s *Mansion*. The return after *HOPE* makes the earlier image mean something different; it doesn't make the intervening journey disappear. “WHO I WAS” also credits mgk, a documented music-world link back to the MOD SUN collaboration, not a story-world tie or partnership.
+
+**Apply the structure, not the imagery.** Violet can return to the same threshold another generation stood at. An audience that remembers the earlier scene should understand the new one differently, but a newcomer still needs to see what Violet can do now that the earlier character could not. Reuse the door, coin or form only when the return changes who gets to decide. Do not borrow NF’s imagery, sound, lyrics, characters, or title for a story asset.
+
 ## Earth Placement: the guest table
 
 In the proposed Earth Placement framing, the off-planet placement agency invites visiting kingdoms to exchange verses before Earth decides whom to admit. The agency can open the door. It cannot sign for the guests. An “against” matchup is a disagreement between fictional kingdoms, never a claim that the reference artists are feuding or playing these roles.
