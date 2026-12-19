@@ -86,6 +86,17 @@ For a development exercise, compare selected G-Eazy or Drake material as a catal
 
 Violet’s house-light portal and the Queen’s return still read separately. This street sequence gives the audience an earlier example of a crossing without explaining every threshold or claiming the coins in other sequences are the same prop.
 
+## Violet’s Revenge: the candle reforms
+
+**Proposed adaptation beat, from Dominique’s scene direction.** Keep the Grad Student’s point of view throughout. This is a *Violet’s Revenge* wake-up sequence; it does not establish that the Grad Student, Violet, the Queen, Rebirth or PIXIE are interchangeable. It uses First Avenue as a real place in the fictional sequence, not a claim about the venue.
+
+1. **From hospital to First Avenue.** She enters in hospital white. As she crosses the threshold, the garment becomes a colorful oversized T-shirt dress. [Hospital Records merch](https://www.hospitalrecords.com/collections/merch) is the wardrobe reference and the visual pun, not the hospital name or an existing branded dress. For the review, use an original silhouette and graphics with no logo.
+2. **The candle.** She finds it nearly burned out. Stay with it as the wax gathers and the candle reforms. Let the effect read continuously, without a flash. Polyphia’s [“Playing God”](https://www.youtube.com/watch?v=Z5NoQg8LdDk) is Dominique’s intended background cue. Treat it as a temp reference only. The scene must work silent or with an original placeholder; no existing recording is cleared.
+3. **Her hand.** Cut from the re-forming candle to the Grad Student’s hand. A field hockey stick is already in it. It’s a reveal, not an action beat. No explanation of how it got there yet.
+4. **Waking.** She wakes to the police liaison watching over her, visibly worried. The liaison belongs to the waking scene; don’t turn their concern into an interrogation. Leave open whether the candle, the dress or the stick survives the crossing. The first read should register concern before asking what was real.
+
+**Readability:** Let the change of silhouette and fabric carry the wardrobe shift as well as color. In a text or described cut, name the candle rebuilding and the stick in her hand. The cue must not be the sole sign that she crossed.
+
 ## Release log format
 
 For each new official YouTube upload worth keeping: verified upload date, track and artist/feature credit, official URL, one observable craft detail, what we would adapt in our own language, and rights status. An official upload is a reference, not permission. No samples, lyrics, visual assets, soundalikes, real-person casting, outreach, or promises. Keep the album release date distinct from the video upload date. A commission or any use of an existing track is a separate agreement.
