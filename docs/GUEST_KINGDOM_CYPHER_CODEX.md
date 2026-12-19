@@ -35,6 +35,18 @@ At an Earth placement hearing, the agency calls one name. The House’s delegate
 - [Men in Black](https://www.sonypictures.com/movies/meninblack): use the craft principle of an ordinary-looking office that handles extraordinary arrivals. Don’t bring over costumes, characters, agencies, dialogue, or branding.
 - [8 Mile](https://www.universalpicturesathome.com/movies/8-mile): study the dramatic pressure of a room listening to one voice at a time. A guest cypher is not a recreation of an elimination battle. The original scene changes the stakes from winning the room to giving someone a real choice.
 
+## Night version: Last Call at Earth Placement
+
+**Verified reference chain:** Don Toliver’s [“VOGUE” from *NITROUS*](https://www.youtube.com/watch?v=1QVc2oudTYU) features Tame Impala and FKA twigs. FKA twigs plays Shelly opposite Bill Skarsgård’s Eric in [*The Crow* (2024)](https://www.youtube.com/watch?v=djSKp_pwmOA). Skarsgård is the bridge to Pennywise and [HBO’s *IT: Welcome to Derry*](https://press.wbd.com/us/property/it-welcome-derry). “A night in Derry” is a tonal note here, not an asserted episode or track title. This is a chain of credits and craft references, not a shared universe or a casting proposal.
+
+**Three beats for an original night scene:**
+
+1. **Arrival:** Let the guest cypher feel like a night people are glad they came out for. The hall briefly belongs to the people in it.
+2. **Last call:** After midnight, the placement board starts displaying the wrong names. The door answers to the board, not to the people standing there. The room itself starts to feel untrustworthy.
+3. **Turnback:** The delegate could leave alone. They turn back and take the empty chair beside the last person waiting. That person catches the error and decides how they want to be named. The delegate waits for their answer instead of rescuing them on someone else’s terms.
+
+Carry over the feeling of a shared night, the choice to cross back for someone, and the dread of a place no longer behaving normally. Do not use the song, characters, costumes, plot, score, imagery, or performers’ likenesses. Keep the night version optional; use the same one-scene table-read test.
+
 ## Release log format
 
 For each new official YouTube upload worth keeping: verified upload date, track and artist/feature credit, official URL, one observable craft detail, what we would adapt in our own language, and rights status. An official upload is a reference, not permission. No samples, lyrics, visual assets, soundalikes, real-person casting, outreach, or promises. Keep the album release date distinct from the video upload date. A commission or any use of an existing track is a separate agreement.
