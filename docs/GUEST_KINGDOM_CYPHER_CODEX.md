@@ -12,6 +12,12 @@ In the proposed Earth Placement framing, the off-planet placement agency invites
 | The Receipt Court | Authorship should be argued where everyone can hear the answer. | Proof can turn into spectacle if the court prizes the takedown over the correction. | [Ez Mil & Eminem: Realest](https://www.youtube.com/watch?v=Yy_dzjijAk0) and [Eminem feat. Ez Mil: Head Honcho](https://www.youtube.com/watch?v=-vkqC72sAkU). Study what changes when the featured artist and the lead trade places across two releases. |
 | The Unmoored Fleet | A song can make strangers feel like they arrived together. | A loud entrance can become a demand for attention rather than an invitation. | Unassigned. If Dominique confirms Don Toliver’s *NITROUS*, study [Party With The Boys](https://www.youtube.com/watch?v=fPmllLdiZCQ) and [the shared first-listen format](https://jp.youtube.com/blog?entry=h4GMmy6CYHE). Exact spelling “nitrious” also matches [Nitrolex’s EP](https://music.apple.com/us/album/nitrious-ep/1864230226); do not substitute one for the other. |
 
+## Worked example: a guest verse and a world of its own
+
+[AZ Chike’s “Look Like My Mama” featuring Tyler, The Creator](https://www.youtube.com/watch?v=87gO7HMUHeo) is an AZ Chike release, not a *CHROMAKOPIA* track. Read it alongside Tyler's [*CHROMAKOPIA* project](https://www.chromakopia.com/) and its [official “NOID” video](https://www.youtube.com/watch?v=Qer3lwd5hyA). The useful comparison is scale: a guest can be distinctly themselves on somebody else’s record, while a larger project can give the audience several ways into one world. The official album site groups tracks, videos, a map and tour imagery. The comparison is an editorial lens, not a claim that the releases share a story or setting.
+
+For Earth Placement, give each visiting kingdom **one original signal that travels and one local response**. The House of Mirrors arrives with a three-tap knock and a blank credit card. The Receipt Court answers with a pause, then reads the corrected credit only if the maker agrees. That cue can exist as text, captioned sound or a simple visual, and the guest gets to change the response. If a reader can tell who is visiting and who decides what is shared without knowing either music reference, the scene works.
+
 ## First matchup: The House of Mirrors against the Receipt Court
 
 **The question:** When a performance reaches Earth with the wrong name on it, who gets to correct the record?
