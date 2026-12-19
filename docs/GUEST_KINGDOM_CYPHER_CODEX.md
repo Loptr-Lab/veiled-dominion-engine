@@ -2,6 +2,14 @@
 
 **Status:** Proposed Urban Alien Adventures adaptation material. Not approved lore, a new faction roster, or four-player game rules. Start with [Canon and Continuity](CANON_AND_CONTINUITY.md) and [Creative Lineage](CREATIVE_LINEAGE.md).
 
+## Writer’s room hypothesis: same ending, different lesson
+
+The overlaps are the focal point. Different choices can lead to a conclusion none of the characters can avoid, as death is an endpoint no one escapes. That does not make the choices interchangeable or pointless. The dramatic question is what each character understands, and what they do differently, when they arrive. Treat the returning images as deliberate points of convergence, not evidence that distinct characters are the same person.
+
+Keep the hearing, the midnight threshold and the Queen’s return as distinct passes unless the writer later decides how they fit in one chronology. At the hearing, the question is who can choose how to be named. At midnight, it is whether someone waits long enough to let another person answer. At the Midwest Office, it is what the Queen refuses to leave behind even when her way home opens. The same image can come back; each pass should change what the audience thinks the image means.
+
+For a table read, ask two separate questions: What stayed the same? What did this character learn that the others didn’t? Flag accidental contradictions in the rules, timeline or consent, but don’t remove an overlap just because it reappears.
+
 ## Earth Placement: the guest table
 
 In the proposed Earth Placement framing, the off-planet placement agency invites visiting kingdoms to exchange verses before Earth decides whom to admit. The agency can open the door. It cannot sign for the guests. An “against” matchup is a disagreement between fictional kingdoms, never a claim that the reference artists are feuding or playing these roles.
