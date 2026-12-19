@@ -18,16 +18,20 @@ In the proposed Earth Placement framing, the off-planet placement agency invites
 
 For Earth Placement, give each visiting kingdom **one original signal that travels and one local response**. The House of Mirrors arrives with a three-tap knock and a blank credit card. The Receipt Court answers with a pause, then reads the corrected credit only if the maker agrees. That cue can exist as text, captioned sound or a simple visual, and the guest gets to change the response. If a reader can tell who is visiting and who decides what is shared without knowing either music reference, the scene works.
 
-## First matchup: The House of Mirrors against the Receipt Court
+## First matchup: The Turnback
 
-**The question:** When a performance reaches Earth with the wrong name on it, who gets to correct the record?
+The House of Mirrors against the Receipt Court.
 
-At an Earth placement hearing, the House brings a gorgeous reel with an empty credit line. The Court demands the name on the mic. The maker declines to answer in public. The host stops the clock and lets the maker choose whether to correct the credit privately, speak, or pass. The crowd sees the line get corrected without learning what the maker chose not to share. The turn is restraint, not a louder comeback.
+**The question:** When your way out is open and theirs isn’t, do you take it?
 
-**Table read:** Two original eight-bar turns or two short written statements on the same question; each side gets a clean handoff. The maker can answer, pass, or ask for a private correction. No elimination, hit points, fixed tempo, or gameplay rewards. One reader can speak both parts. Offer printed or captioned text and no-audio participation with equal standing. Ask a first-time reader to name the disagreement and say what changed when the host stopped the clock. Revise only what they couldn’t follow.
+At an Earth placement hearing, the agency calls one name. The House’s delegate gets a door out, but the people who brought the work with them are still waiting. The delegate stops on the threshold, turns around, and goes back to the bench. The Court stops arguing about who earned the first pass and reads the names that were left off. The guests decide whether to cross, wait, or speak on their own terms. The delegate can return for them without speaking for them. That is restraint in action: the person with power gives up their head start so the others still have a choice.
+
+**Table read:** Two original eight-bar turns or two short written statements on the same question; each side gets a clean handoff. The maker can answer, pass, or ask for a private correction. No elimination, hit points, fixed tempo, or gameplay rewards. One reader can speak both parts. Offer printed or captioned text and no-audio participation with equal standing. Ask a first-time reader to name what the delegate gave up and whether the people left behind still got to choose. Revise only what they couldn’t follow.
 
 ## Screen references
 
+- [“Look Like My Mama” official video](https://www.youtube.com/watch?v=87gO7HMUHeo) and [AZ Chike’s account of the video’s inspiration](https://www.youtube.com/watch?v=r3J8xyoB85w): the filmmakers draw on *Napoleon Dynamite*, *Dead Presidents*, *Paid in Full*, *Sinners*, and *Men in Black*. Study how the same performers stay recognizable as the setting and genre change. The film references are not the plot of our scene.
+- **Dominique’s separate story note:** the choice to turn back for the homies is the emotional reference. The exact source moment is unpinned; don’t present it as a verified action in a named video or film. Use the choice, not someone else’s staging.
 - [Men in Black](https://www.sonypictures.com/movies/meninblack): use the craft principle of an ordinary-looking office that handles extraordinary arrivals. Don’t bring over costumes, characters, agencies, dialogue, or branding.
 - [8 Mile](https://www.universalpicturesathome.com/movies/8-mile): study the dramatic pressure of a room listening to one voice at a time. A guest cypher is not a recreation of an elimination battle. The original scene changes the stakes from winning the room to giving someone a real choice.
 
