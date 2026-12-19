@@ -105,6 +105,14 @@ Violet’s house-light portal and the Queen’s return still read separately. Th
 
 **Paired reference cues, not a mashup:** [“Down The Road” by Inpatient, Ren, Chris Webby & JP On Da Track](https://renmakesmusic.bandcamp.com/track/down-the-road) is the pull toward the crossroads bargain. [Labrinth’s “The Living”](https://www.youtube.com/watch?v=LltS_oXX2Oo) is Dominique’s answer to that bargain. This juxtaposition is authored for the story; neither track is represented as a real response to the other. Both are references only. For a silent table read, give the bargain one beat of expectation, then let the absence of the promised result do the work.
 
+## Purgatory Pub: she wakes the Kraken; he stays
+
+**Proposed split after the bargain breaks.** The Webby-side character stays in Purgatory Pub and chooses to keep building his world. Dominique’s real-world reference is Chris Webby’s **Webby’s World** community on Grouped, announced as a place for direct fan connection and a release archive. Do not imply that the artist plays the character, that the fictional pub exists inside the real app, or that Grouped is integrated with this production.
+
+The Grad Student has already woken the Kraken. Whether she intended to wake it stays open. Its arrival makes the world outside the pub feel suddenly larger and full of motion. Use [Rockstar’s *Grand Theft Auto VI*](https://www.rockstargames.com/VI) for that sense of a place carrying on beyond any single character and for the effect of music giving a city its own voice. No imported characters, map, radio, game mechanics, or playable sequence. **She does not play his game.** She can be happy for him and leave him there without punishing him for staying or claiming the world she helped disturb.
+
+Her destination has its own sound and pages: [NOT A TOY](https://fearlessrecords.com/artists/not-a-toy/) and [Romantasy Illustrated](https://www.romantasyillustrated.com/aboutus) are Dominique’s separate music and editorial references. Give her a direction away from the pub that feels chosen, not like exile. No use of recordings, layouts, logos, or named collaborators is approved by the reference.
+
 ## Release log format
 
 For each new official YouTube upload worth keeping: verified upload date, track and artist/feature credit, official URL, one observable craft detail, what we would adapt in our own language, and rights status. An official upload is a reference, not permission. No samples, lyrics, visual assets, soundalikes, real-person casting, outreach, or promises. Keep the album release date distinct from the video upload date. A commission or any use of an existing track is a separate agreement.
