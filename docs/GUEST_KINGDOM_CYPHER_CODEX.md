@@ -81,7 +81,7 @@ For a development exercise, compare selected G-Eazy or Drake material as a catal
 
 1. **Nicollet Mall.** A musician is busking. We see an unidentified hand flip a strange coin into the open case. The hand leaves the frame. Hold just long enough for the wrong-looking coin to register; allow a caption or spoken description so the beat does not depend on sight or hearing alone.
 2. **The first crossing.** Cut to the musician inside the room inspired by [Devil’s Advocate on Nicollet Mall](https://devilsadvocatemn.com/minneapolis/). Don’t explain who put the coin there or what it promises yet. The familiar downtown street has become a route he didn’t expect to take.
-3. **The audition.** He reaches the room inspired by [Minneapolis’s Hell’s Kitchen](https://hellskitcheninc.com/), auditions, and loses. End on the loss. The coin gets him across a threshold, not past the judgment. The restaurants are real location references; the audition is fictional.
+3. **The audition.** He reaches the room inspired by [Minneapolis’s Hell’s Kitchen](https://hellskitcheninc.com/), auditions, and loses. End on the loss. The coin gets him across a threshold, not past the judgment. The later jinn reveal supplies the cause of the loss: she breaks the agreement that would have delivered the win. The audition is over; the loss still counts. The restaurants are real location references; the audition is fictional.
 4. **Down the road.** Keep [*Crossroads* (1986)](https://www.sonypictures.com/movies/crossroads) for the later echo: a musician facing what their skill can and cannot buy. Don’t recreate the film’s duel or turn the audition loss into a hidden victory.
 
 Violet’s house-light portal and the Queen’s return still read separately. This street sequence gives the audience an earlier example of a crossing without explaining every threshold or claiming the coins in other sequences are the same prop.
@@ -96,6 +96,14 @@ Violet’s house-light portal and the Queen’s return still read separately. Th
 4. **Waking.** She wakes to the police liaison watching over her, visibly worried. The liaison belongs to the waking scene; don’t turn their concern into an interrogation. Leave open whether the candle, the dress or the stick survives the crossing. The first read should register concern before asking what was real.
 
 **Readability:** Let the change of silhouette and fabric carry the wardrobe shift as well as color. In a text or described cut, name the candle rebuilding and the stick in her hand. The cue must not be the sole sign that she crossed.
+
+## The jinn rule: what the agreement leaves out
+
+**Dominique’s proposed story rule, not real-world contract advice or an assertion about jinn traditions.** She can break any binding by taking leverage from what its terms leave unsaid. She does not need to erase the words or win by their rules. Keep the omission legible and the price of using it visible. The underlying Inpatient development note treats the jinn as outside the binding’s framework, not a different version of the devil. This development beat does not change game mechanics or identify every manifestation of the jinn across projects.
+
+**What happens at Hell’s Kitchen:** He loses because she breaks the terms that would have made the audition a win. Don't cut to a secret victory and don't suggest the music wasn't good enough. The question is what the arrangement could promise him, and what it could claim from him in return.
+
+**Paired reference cues, not a mashup:** [“Down The Road” by Inpatient, Ren, Chris Webby & JP On Da Track](https://renmakesmusic.bandcamp.com/track/down-the-road) is the pull toward the crossroads bargain. [Labrinth’s “The Living”](https://www.youtube.com/watch?v=LltS_oXX2Oo) is Dominique’s answer to that bargain. This juxtaposition is authored for the story; neither track is represented as a real response to the other. Both are references only. For a silent table read, give the bargain one beat of expectation, then let the absence of the promised result do the work.
 
 ## Release log format
 
