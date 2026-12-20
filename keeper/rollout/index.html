@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open Before Ready | The Keeper · Loptr Lab</title>
+<meta name="description" content="A playable reconstruction of an early consumer Web rollout under pressure.">
+<link rel="canonical" href="https://loptrlab.com/keeper/rollout/">
+<link rel="stylesheet" href="../../training/training.css?v=20261129-studio-reading">
+<script src="rollout.js" defer></script>
+</head><body>
+<a class="skip-link" href="#main">Skip to the experiment</a>
+<header class="masthead"><p class="serial">THE KEEPER / PLAYABLE RESEARCH 01</p><h1>Open Before Ready</h1>
+<nav class="actions" aria-label="Keeper navigation"><a class="button" href="../">Evidence register</a><a class="button" href="../network-research.md">Research protocol</a></nav></header>
+<main id="main" class="guide"><article>
+<p class="lead">The public is already at the door. Your network still runs like a prototype.</p>
+<p>You’re running a fictional early Web service that publishes a public notice, accepts a request and returns a receipt. Residents use fast connections, slow lines and different ways of reading the screen. Pick one thing to improve each round. Two versions of your service get the same repair and the same demand: one opens to everyone immediately; the other admits households in stages. See what each launch buys and who pays for it.</p>
+<section aria-labelledby="experiment"><h2 id="experiment">Run the rollout</h2>
+<p>Six rounds. No timer. The experiment runs in your browser, sends no results and can be reset at any time.</p>
+<form id="game" hidden>
+<label for="repair">Use this round’s capacity for</label><br>
+<select id="repair">
+<option value="none">No change — observe the baseline</option>
+<option value="capacity">Add capacity — serve more requests per round</option>
+<option value="text">Add a text-first path — admit slow lines and text-only readers</option>
+<option value="receipt">Finish the receipt — give visitors a durable record</option>
+</select>
+<p><button class="button" id="advance" type="submit">Run round 1</button> <button class="button" id="reset" type="button">Restart both launches</button></p>
+</form>
+<p id="status" role="status">Use the source notes below if the experiment does not load.</p>
+<div id="results" hidden>
+<section aria-labelledby="push-title"><h3 id="push-title">Launch now</h3><p id="push"></p></section>
+<section aria-labelledby="stage-title"><h3 id="stage-title">Open in stages</h3><p id="stage"></p></section>
+<details><summary>Read the round-by-round ledger</summary><ol id="ledger"></ol></details>
+<p><button class="button" id="download" type="button">Save this run as JSON</button></p>
+</div>
+<noscript><p>JavaScript is required for the playable comparison. The model and source notes are still available below.</p></noscript>
+</section>
+<section aria-labelledby="method"><h2 id="method">What the simulation counts</h2>
+<p><strong>Completed:</strong> the household gets the notice, submits a request and receives a durable receipt. <strong>Pending:</strong> admitted, but the request is still unresolved. <strong>Waiting at the gate:</strong> wants to use the service but has not been admitted yet. <strong>Blocked attempts:</strong> repeat attempts from admitted households the interface does not support; not a count of unique people. <strong>Load deferrals:</strong> eligible requests not processed that round because capacity ran out. Queueing and exclusion are different costs.</p>
+<details><summary>Inputs and assumptions</summary><p>Both launches use 50 fictional households arriving across six rounds (8, 8, 18, 6, 5, 5). Every four arrivals include two fast-line households, one slow-line household and one text-only household. Round 3 increases demand in both launches. First in, first served among eligible requests. Launch now admits all arrivals; staged launch admits up to 5, 6, 8, 10, 14 and then all remaining arrivals. A gate delays access rather than removing demand. The prototype starts with five request slots per round and no durable receipts. The capacity repair adds four slots. The text path admits both excluded groups in this deliberately small model, not all real-world access needs. A receipt repair does not silently credit work processed earlier; incomplete requests retry. No parameters are fitted to historical data.</p></details>
+</section>
+<section aria-labelledby="history"><h2 id="history">Reconstruction, not a replay of history</h2>
+<p><a href="https://home.cern/science/computing/the-birth-of-the-web/short-history-web/">CERN released its Web software</a> in 1993; <a href="https://www.ncsa.illinois.edu/research/project-highlights/ncsa-mosaic/">NCSA Mosaic</a> made the Web easier to encounter; <a href="https://www.nsf.gov/impacts/internet">NSF documents the commercial Internet transition</a>. These were distinct changes. There was no single consumer release of the entire Internet. “Pushed before ready” is the scenario you test, not a claim of one coordinated historical decision.</p>
+<p><strong>Read the final ledger:</strong> Did reaching more households early help, or make the prototype a bottleneck? Did staging protect reliability by keeping people out? Play again, change the order of investments, and see whether the conclusion changes.</p>
+<p><small>Designed by Dominique Devereaux / Loptr Lab with Dix (OpenAI). No score is an estimate about real populations or the pandemic.</small></p>
+</section></article></main></body></html>
