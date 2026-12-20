@@ -1,6 +1,14 @@
 "use strict";
 const ARRIVALS = [8, 8, 18, 6, 5, 5];
 const GATES = [5, 6, 8, 10, 14, Infinity];
+const BRIEFS = [
+  "Round 1: The library has put your web address on a flyer. Your receipt screen is still a placeholder.",
+  "Round 2: A resident says the line dropped before the notice finished loading. The next eight households are already trying.",
+  "Round 3: The local paper prints the address. Eighteen households arrive in one round. The crew can make only one repair.",
+  "Round 4: Someone asks for proof that their request went through. They cannot afford to take another afternoon off.",
+  "Round 5: Your front desk wants to know whether requests are waiting at the gate or already queued inside.",
+  "Round 6: The staged gate comes fully open. There is one last repair before you report who was actually served."
+];
 const REPAIRS = {none:"Observe",capacity:"Add capacity",text:"Open the text path",receipt:"Finish receipts"};
 
 function fresh(mode) {
@@ -46,7 +54,7 @@ function bind(doc) {
   function start() {
     push=fresh("push"); staged=fresh("staged"); rounds=[];
     form.hidden=false; output.hidden=true; advance.disabled=false; repair.value="none"; repair.disabled=false;
-    advance.textContent="Run round 1"; ledger.replaceChildren();
+    advance.textContent="Run round 1"; ledger.replaceChildren(); byId("brief").textContent=BRIEFS[0];
     status.textContent="Ready. Both launches start with the same prototype.";
   }
   form.addEventListener("submit", (e)=>{
@@ -66,6 +74,7 @@ function bind(doc) {
     advance.disabled=done; repair.disabled=done;
     status.textContent=(done?"Run complete. ":"Round "+a.round+". ")+(a.round===3?"Demand jumps in both launches. ":"")+
       "Launch now: "+a.completed+" complete. Staged: "+b.completed+" complete.";
+    byId("brief").textContent=done?"Both launches are complete. Compare the ledgers, or restart with another repair order.":BRIEFS[a.round];
     if (done) byId("reset").focus();
   });
   byId("reset").addEventListener("click",()=>{start();repair.focus();});
