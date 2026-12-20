@@ -16,32 +16,44 @@
 <p>Six rounds. No timer. The experiment runs in your browser, sends no results and can be reset at any time.</p>
 <form id="game" hidden>
 <p id="brief" aria-live="polite"></p>
+<aside id="babel" hidden aria-labelledby="babel-title"><h3 id="babel-title">Repairing Babel: Online is not understood</h3><p><strong>STATUS BOARD: ONLINE.</strong> The notice is reachable, but there is no Spanish notice or receipt yet. One resident asks: <span lang="es">¿Recibieron mi solicitud?</span> (Did you receive my request?) Capacity can clear a queue; it can’t answer that question.</p></aside>
 <label for="repair">Use this round’s capacity for</label><br>
 <select id="repair">
 <option value="none">No change — observe the baseline</option>
 <option value="capacity">Add capacity — serve more requests per round</option>
 <option value="text">Add a text-first path — admit slow lines and text-only readers</option>
+<option value="language">Repair Babel — add plain English and Spanish for notices and receipts</option>
 <option value="receipt">Finish the receipt — give visitors a durable record</option>
 </select>
 <p><button class="button" id="advance" type="submit">Run round 1</button> <button class="button" id="reset" type="button">Restart both launches</button></p>
 </form>
+<aside id="translated-notice" hidden aria-labelledby="notice-title"><h3 id="notice-title">The notice now has an answer</h3><p><strong>English:</strong> Send your request. Keep the confirmation when it appears. If there’s no confirmation, your request is still pending.</p><p lang="es"><strong>Español:</strong> Envíe su solicitud. Guarde la confirmación cuando aparezca. Si no aparece, su solicitud sigue pendiente.</p></aside>
 <p id="status" role="status">Use the source notes below if the experiment does not load.</p>
 <div id="results" hidden>
 <section aria-labelledby="push-title"><h3 id="push-title">Launch now</h3><p id="push"></p></section>
 <section aria-labelledby="stage-title"><h3 id="stage-title">Open in stages</h3><p id="stage"></p></section>
 <details><summary>Read the round-by-round ledger</summary><ol id="ledger"></ol></details>
+<section id="coda" tabindex="-1" hidden aria-labelledby="coda-title"><h3 id="coda-title">Coda · Leave a Way Through</h3>
+<p id="coda-result"></p>
+<p><strong>Operator:</strong> We kept it running.</p>
+<p><strong>Resident:</strong> I still couldn’t get through.</p>
+<p><em>One bar of silence. The operator waits. The resident leads the next line.</em></p>
+<p><strong>Together:</strong> Leave a way through.</p>
+<details><summary>Play an approved rehearsal track with the ending</summary><p>No soundtrack is embedded or starts automatically. Choose a local audio file, then press Play. The file stays on this device; the ending works without it.</p><p><label for="cue-file">Local rehearsal audio</label><br><input id="cue-file" type="file" accept="audio/*"></p><p id="cue-status" role="status"></p><audio id="cue-player" controls hidden aria-label="Rehearsal cue"></audio></details>
+</section>
 <p><button class="button" id="download" type="button">Save this run as JSON</button></p>
 </div>
 <noscript><p>JavaScript is required for the playable comparison. The model and source notes are still available below.</p></noscript>
 </section>
 <section aria-labelledby="method"><h2 id="method">What the simulation counts</h2>
-<p><strong>Completed:</strong> the household gets the notice, submits a request and receives a durable receipt. <strong>Pending:</strong> admitted, but the request is still unresolved. <strong>Waiting at the gate:</strong> wants to use the service but has not been admitted yet. <strong>Blocked attempts:</strong> repeat attempts from admitted households the interface does not support; not a count of unique people. <strong>Load deferrals:</strong> eligible requests not processed that round because capacity ran out. Queueing and exclusion are different costs.</p>
-<details><summary>Inputs and assumptions</summary><p>Both launches use 50 fictional households arriving across six rounds (8, 8, 18, 6, 5, 5). Every four arrivals include two fast-line households, one slow-line household and one text-only household. Round 3 increases demand in both launches. First in, first served among eligible requests. Launch now admits all arrivals; staged launch admits up to 5, 6, 8, 10, 14 and then all remaining arrivals. A gate delays access rather than removing demand. The prototype starts with five request slots per round and no durable receipts. The capacity repair adds four slots. The text path admits both excluded groups in this deliberately small model, not all real-world access needs. A receipt repair does not silently credit work processed earlier; incomplete requests retry. No parameters are fitted to historical data.</p></details>
+<p><strong>Completed:</strong> the household gets the notice, submits a request and receives a durable receipt. <strong>Pending:</strong> admitted, but the request is still unresolved. <strong>Waiting at the gate:</strong> wants to use the service but has not been admitted yet. <strong>Blocked attempts:</strong> attempted rounds when admitted households could not read the service. Counts are not unique households. The ledger distinguishes format from language; if both apply, it counts the format barrier first. <strong>Load deferrals:</strong> eligible requests not processed that round because capacity ran out. Queueing and exclusion are different costs.</p>
+<details><summary>Inputs and assumptions</summary><p>Both launches use 50 fictional households arriving across six rounds (8, 8, 18, 6, 5, 5). Every four arrivals include two fast-line households, one slow-line household and one text-only household. Every sixth arrival needs Spanish. The needs can overlap; the distributions are invented. Round 3 increases demand in both launches. First in, first served among eligible requests. Launch now admits all arrivals; staged launch admits up to 5, 6, 8, 10, 14 and then all remaining arrivals. A gate delays access rather than removing demand. The prototype starts with five request slots per round and no durable receipts. The capacity repair adds four slots. The text path addresses slow-line and text-only format barriers; the language repair adds plain English and Spanish without adding capacity or creating missing receipts. Neither repair represents all real-world access needs. A receipt repair does not silently credit work processed earlier; incomplete requests retry. No parameters are fitted to historical data.</p></details>
 </section>
 <section aria-labelledby="history"><h2 id="history">Reconstruction, not a replay of history</h2>
 <p><a href="https://home.cern/science/computing/the-birth-of-the-web/short-history-web/">CERN released its Web software</a> in 1993; <a href="https://www.ncsa.illinois.edu/research/project-highlights/ncsa-mosaic/">NCSA Mosaic</a> made the Web easier to encounter; <a href="https://www.nsf.gov/impacts/internet">NSF documents the commercial Internet transition</a>. These were distinct changes. There was no single consumer release of the entire Internet. “Pushed before ready” is the scenario you test, not a claim of one coordinated historical decision.</p>
 <p>Design reference: the Financial Times’ <a href="https://ig.ft.com/uber-game/"><em>The Uber Game</em></a> puts the reader in a job and lets choices reveal the economics. The Keeper uses that approach with an original scenario and mechanics.</p>
 <p><strong>Where journalism meets code:</strong> <a href="https://amblin.com/movie/jurassic-park/">Sam Neill’s Alan Grant</a> supplies the pre-opening question: who gets to say the system is ready? <a href="https://www.usanetwork.com/usa-insider/why-people-love-mr-robot-will-there-be-more"><em>Mr. Robot</em></a> supplies the accountability question: who controls a system that people already depend on? The code here makes one claim auditable: how many people completed the task, how many were left waiting, and which assumptions produced those numbers. A headline that reports only total traffic misses all three.</p>
+<p><strong>For reviewers:</strong> Play once without the language repair. Then move it ahead of a capacity repair and replay with the remaining choices unchanged. Compare how many households that need Spanish completed the request, not just the total. Can the player tell why “online” and “served” differ without reading the protocol? Check whether the coda follows from what you just did; it should work in silence.</p>
 <p><strong>Read the final ledger:</strong> Did reaching more households early help, or make the prototype a bottleneck? Did staging protect reliability by keeping people out? Play again, change the order of investments, and see whether the conclusion changes.</p>
 <p><small>Designed by Dominique Devereaux / Loptr Lab with Dix (OpenAI). No score is an estimate about real populations or the pandemic.</small></p>
 </section></article></main></body></html>
