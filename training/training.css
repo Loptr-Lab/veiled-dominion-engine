@@ -292,3 +292,14 @@ select{max-width:100%}
 @media(max-width:960px){.mayhem #partners .mayhem-partners-layout{grid-template-columns:minmax(0,1fr)}.mayhem #partners .mayhem-pixie-scene{max-width:100%}}
 @media(forced-colors:active){.mayhem #partners .mayhem-pixie-scene{border:2px solid CanvasText}}
 :root[data-text-size=largest] .mayhem #departments .mayhem-departments{grid-template-columns:minmax(0,1fr)}
+
+/* Mayhem only: keep link groups and card actions legible as labels wrap. */
+.mayhem .actions,
+.mayhem .mayhem-header nav{row-gap:.75rem;column-gap:1.25rem}
+.mayhem .actions>a,
+.mayhem .mayhem-header nav>a{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.mayhem .actions>a:not(.button){min-height:2.75rem;display:inline-flex;align-items:center}
+.mayhem .mayhem-link-group{margin-block:1rem}
+.mayhem #departments .mayhem-departments .panel>[data-department]{padding-block-start:.75rem;overflow-wrap:anywhere}
+@media(max-width:44rem){.mayhem .actions>a{flex-basis:100%}}
+:root[data-text-size=largest] .mayhem .actions>a{flex-basis:100%}
