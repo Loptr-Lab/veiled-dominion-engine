@@ -56,7 +56,27 @@ Source: [Holdings market definitions](https://github.com/ibloud/pixie-holdings/b
 
 Holdings’ synthetic cash, human capacity, accessibility, rights, trust and system pressure are scenario state. Keep them physically separate from external observations and verified business receipts. For the hosted-table research, track direct paid delivery costs (including accessibility), completion, return, and actual repeat payment separately from interest. No synthetic PXCOIN, price quote, session attendance or engagement count equals earned income. No market data automatically mutates the Veiled Dominion game.
 
-## 6. First reviewer packet
+## 6. Economic stability and UN Sustainable Development Goals
+
+**Claim to test:** Disrupted access can interrupt paid work and services; durable interfaces and a portable fallback may shorten the interruption. Test the pathway in order: **disruption → time to restore the same task → work completed or paid on time → full cost and repeat use**. Keep household access, firm continuity and macroeconomic outcomes separate. [World Bank real GDP-per-capita growth](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD.ZG) and documented labor series belong in a country-year analysis, not a direct join with site-day outages or U.S. equity prices. Fiscal support, illness and care burdens, sector exposure, inflation and policy changes are competing explanations. A local test can illuminate one pathway, not identify what share of global stability the Atmosphere proposal causes.
+
+| UN goal reference | What Gods of Mayhem can test | Evidence |
+| --- | --- | --- |
+| [8.5 · Decent work and equal pay](https://sdgs.un.org/goals/goal8) | One paid host brief and paid accessibility review with terms set before work | Effective hourly compensation including prep, pay date, completion and repeat booking |
+| [9.1 and 9.c · Resilient infrastructure and ICT access](https://sdgs.un.org/goals/goal9) | Low-bandwidth play and an independently restorable reader | Task completion, bytes, recovery time and supported devices, not national mobile coverage |
+| [10.2 · Inclusion](https://sdgs.un.org/goals/goal10) | Keep ordinary play free; invite paid testers who use their own devices and input | Barriers independently retested, with safe aggregation only |
+| [16.6 and 16.10 · Accountability and access to information](https://sdgs.un.org/goals/goal16) | Publish fee breakdowns, correction routes and clear exit terms | Can a reviewer trace charges and correct a record? Count unresolved exceptions |
+| [17.18 · Data quality and disaggregation](https://sdgs.un.org/goals/goal17) | Share aggregate evidence, definitions and missingness | Independent reproduction and coverage limits; suppress sparse breakdowns |
+
+These are design and measurement references, not UN endorsement or measured progress against official national indicators.
+
+### Cost Plus Drugs: an example of testing a transparent alternative
+
+[Mark Cuban Cost Plus Drug Company](https://www.costplusdrugs.com/mission/) publishes the components of the price it charges. An [independent JAMA Health Forum economic evaluation](https://pmc.ncbi.nlm.nih.gov/articles/PMC11179122/) estimated potential savings for 11.8% of weighted fills in the studied generic-drug set. That comparison included shipping and used adjusted historical survey costs. It was not a study of realized savings for everyone. This is an analogy about transparent pricing, not healthcare procurement or purchasing advice.
+
+**Mayhem’s analogous test:** Keep ordinary DUET free. Scope one optional hosted table and disclose host prep/delivery, accessibility and tester compensation, tools, fees/refunds, and the studio fee. Compare the buyer’s total with a genuinely equivalent option, or record that none is comparable. Record donated labor at replacement cost instead of hiding it. Verify the access standard, hours and payouts before describing a cost difference as a saving. Repeat the offer only if paid delivery covers the agreed costs and a buyer returns. This is proposed, not a paid offer or authorization to recruit.
+
+## 7. First reviewer packet
 
 - Open the [versioned evidence register](index.html) and [synthetic economy protocol](economy-test.md). Reviewers can independently reject a proposed model without disputing the underlying record.
 - Request review of three things: **which source or geography is missing; which alternative explanation could overturn H1; which real export/restore or accessibility test could falsify H2.** Include record ID, dataset edition, definition, population/coverage, proposed correction and what would change the conclusion. Use the existing public contribution route for public evidence only; no public case reports about individuals.
