@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "revision": "2026-12-20",
+  "corrections": [],
+  "records": [
+    {
+      "id": "K-001",
+      "theme": "Media",
+      "status": "Public record",
+      "date": "2004",
+      "title": "Janet Jackson: broadcast and regulation",
+      "source": "US Department of Justice, FCC v. CBS petition",
+      "url": "https://www.justice.gov/osg/brief/fcc-v-cbs-corp-petition-0",
+      "supports": "The petition and appended records document a two-performer broadcast and a penalty directed at CBS.",
+      "limit": "Not a court finding about race, intent, or how every outlet treated Jackson.",
+      "lastReviewed": "2026-12-20"
+    },
+    {
+      "id": "K-002",
+      "theme": "Media",
+      "status": "First-person account",
+      "date": "2018-10-04",
+      "title": "Halsey: speaking about Without Me",
+      "source": "Halsey on The Zane Lowe Show",
+      "url": "https://music.apple.com/us/post/1438130796",
+      "supports": "An artist interview provides room to speak in her own voice about the song.",
+      "limit": "Not evidence of private conduct, or that her coverage was uniformly fair.",
+      "lastReviewed": "2026-12-20"
+    },
+    {
+      "id": "K-003",
+      "theme": "Media",
+      "status": "First-person account",
+      "date": "2020-10",
+      "title": "Megan Thee Stallion: credibility and anti-Black sexism",
+      "source": "Megan Thee Stallion, New York Times Opinion video",
+      "url": "https://www.youtube.com/watch?v=x14j9J6tLvs",
+      "supports": "Megan describes racism and sexism Black women face when speaking about harm.",
+      "limit": "Her account is evidence of what she said, not a controlled comparison with Halsey or Jackson.",
+      "lastReviewed": "2026-12-20"
+    },
+    {
+      "id": "K-004",
+      "theme": "Media",
+      "status": "Research abstract",
+      "date": "2025-01-30",
+      "title": "How news coverage framed WAP",
+      "source": "Ayleen Cabas-Mijares and Jules Balli, Journal of Communication Inquiry",
+      "url": "https://doi.org/10.1177/01968599241313346",
+      "supports": "The public abstract describes critical analysis of news coverage of Cardi B and Megan Thee Stallion.",
+      "limit": "Abstract only. This study does not measure the distribution of Jackson or Halsey coverage.",
+      "lastReviewed": "2026-12-20"
+    },
+    {
+      "id": "K-005",
+      "theme": "Amplification",
+      "status": "Platform account",
+      "date": "2021",
+      "title": "What YouTube says its recommendations use",
+      "source": "YouTube, On YouTube’s recommendation system",
+      "url": "https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/",
+      "supports": "YouTube describes multiple ranking signals including viewing behavior and satisfaction feedback.",
+      "limit": "A platform account, not an independent audit or an explanation for any individual recommendation.",
+      "lastReviewed": "2026-12-20"
+    },
+    {
+      "id": "K-006",
+      "theme": "Amplification",
+      "status": "First-person account",
+      "date": "2017",
+      "title": "Shane Dawson and early personality-led YouTube",
+      "source": "Tom Ward interview with Shane Dawson in Forbes",
+      "url": "https://www.forbes.com/sites/tomward/2017/07/27/all-aboard-the-shane-train-an-interview-with-shane-dawson/",
+      "supports": "A creator describes his YouTube career; an example of personality-led programming.",
+      "limit": "Does not establish that Dawson originated the format or influenced Akademiks or Ross.",
+      "lastReviewed": "2026-12-20"
+    },
+    {
+      "id": "K-007",
+      "theme": "Amplification",
+      "status": "First-person account",
+      "date": "2022",
+      "title": "Akademiks and The War in Chiraq",
+      "source": "VladTV interview with DJ Akademiks",
+      "url": "https://www.vladtv.com/article/280227/dj-akademiks-details-starting-his-war-in-chiraq-youtube-channel",
+      "supports": "Akademiks describes starting his recurring Chicago commentary channel.",
+      "limit": "His retrospective account does not verify the channel’s claims about people or neighborhoods.",
+      "lastReviewed": "2026-12-20"
+    },
+    {
+      "id": "K-008",
+      "theme": "Amplification",
+      "status": "Original reporting",
+      "date": "2022-09",
+      "title": "Chicago counter-source: O-Block coverage",
+      "source": "The TRiiBE, original local reporting",
+      "url": "https://thetriibe.com/2022/09/who-is-behind-the-hip-hop-blogs-spreading-fake-news-about-o-block-parkway-gardens-on-social-media/",
+      "supports": "Local reporting examines unreliable hip-hop blog claims about Parkway Gardens.",
+      "limit": "Does not establish that every creator covered the neighborhood the same way.",
+      "lastReviewed": "2026-12-20"
+    },
+    {
+      "id": "K-009",
+      "theme": "Amplification",
+      "status": "Published appearance",
+      "date": "Year not recorded",
+      "title": "Adin Ross appears on Akademiks’s show",
+      "source": "Off the Record, episode 018",
+      "url": "https://open.spotify.com/episode/4AiNtzptt38f19IBh4Mmyx",
+      "supports": "The episode lists Ross as a guest: one documented link between creators.",
+      "limit": "An appearance is not evidence of a broader chain of influence or coordination.",
+      "lastReviewed": "2026-12-20"
+    },
+    {
+      "id": "K-010",
+      "theme": "Infrastructure",
+      "status": "Historical technical reference",
+      "date": "Historical SDK documentation",
+      "title": "What SpatialOS distributes",
+      "source": "Improbable SpatialOS Unity SDK tour",
+      "url": "https://github.com/stanimprobable/UnitySDK/blob/master/docs/get-started/tour.md",
+      "supports": "Worker processes run game logic over entities and components. The demo reports worker load and simulation metrics.",
+      "limit": "Historical architecture, not a claim about current vendor availability, fit, pricing or any built-in economy.",
+      "lastReviewed": "2026-12-20"
+    },
+    {
+      "id": "K-011",
+      "theme": "Studio application",
+      "status": "Fiction",
+      "date": "2026-12-20",
+      "title": "The Hidden Atmosphere transmission",
+      "source": "Loptr Lab, What the Clip Leaves Out and its story context",
+      "url": "https://loptrlab.com/press/what-the-clip-leaves-out.html",
+      "supports": "The fictional hacker’s three clocks are event, edit and resurfacing. They suggest which timestamps to distinguish in research.",
+      "limit": "A design device, not a record of a breach, a relationship or a causal chain.",
+      "lastReviewed": "2026-12-20"
+    },
+    {
+      "id": "K-012",
+      "theme": "Studio application",
+      "status": "Design proposal",
+      "date": "2026-12-20",
+      "title": "Reward context rather than replay alone",
+      "source": "Keeper Game Economist experiment",
+      "url": "economy-test.md",
+      "supports": "Test two reward rules over the same synthetic event log before recruiting any testers.",
+      "limit": "Synthetic comparison only. No real economic effect, price, funded role or engine dependency has been verified.",
+      "lastReviewed": "2026-12-20"
+    }
+  ]
+}
