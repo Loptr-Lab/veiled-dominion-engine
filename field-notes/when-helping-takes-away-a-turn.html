@@ -38,6 +38,40 @@
 <p>This is the observed behavior documented in the <a href="https://github.com/Loptr-Lab/veiled-dominion-engine/blob/7f6960788a8567f22eed359bde1818ff0efdffea/local/README.md">local prototype replay instructions</a>, not a proposed tutorial outcome or a balance finding. We need to know if the consequence is readable before deciding whether the opening itself should change.</p>
 </section>
 
+<section aria-labelledby="lesson">
+<h2 id="lesson">Try the next position on paper</h2>
+<p>This is a <strong>separate local lesson position</strong>, not the opening above. North already sacrificed its reserve pawn at D2 to earn one Boon. One four-seat rotation is complete and North moves next. Nothing has been spent yet.</p>
+<figure class="panel">
+<figcaption><strong>Local board crop.</strong> Columns E to H, rows 3 to 6. The rest of the board is not shown.</figcaption>
+<svg width="100%" viewBox="0 0 520 270" role="img" aria-labelledby="crop-title crop-description" xmlns="http://www.w3.org/2000/svg">
+<title id="crop-title">Four-by-four crop of the lesson board</title>
+<desc id="crop-description">Rebirth at E4, Death at H3, North’s pawn at G4, and North’s knight at G6. F4 and F5 are possible destinations. The same position is described below the diagram.</desc>
+<path d="M40 42H512V258H40Z M158 42V258 M276 42V258 M394 42V258 M40 96H512 M40 150H512 M40 204H512" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<g fill="currentColor" text-anchor="middle" font-size="22">
+<text x="99" y="30">E</text><text x="217" y="30">F</text><text x="335" y="30">G</text><text x="453" y="30">H</text>
+<text x="24" y="76">3</text><text x="24" y="130">4</text><text x="24" y="184">5</text><text x="24" y="238">6</text>
+<text x="453" y="77">Death</text><text x="99" y="131">Rebirth</text><text x="217" y="131">F4</text><text x="335" y="131">Pawn</text><text x="217" y="185">F5</text><text x="335" y="239">Knight</text>
+</g>
+</svg>
+<p><strong>Same position in words:</strong> Rebirth is on E4. Death is on H3. North’s pawn on G4 is inside Death’s Sanctuary. North’s knight on G6 is outside Sanctuary. F4 and F5 are empty; either is a legal destination for Rebirth. North has one Boon, earned by the earlier D2 sacrifice.</p>
+</figure>
+<p><strong>Predict before revealing:</strong> For each choice, which ally retains their normal movement, and how many Boons will be left?</p>
+<ol>
+<li>Move Rebirth from E4 to F5.</li>
+<li>Move Rebirth from E4 to F4 instead.</li>
+<li>Spend one Boon, then move Rebirth from E4 to F5.</li>
+</ol>
+<details class="panel">
+<summary>Reveal the three local outcomes</summary>
+<ol>
+<li><strong>E4 to F5:</strong> G4’s pawn is protected by Sanctuary. The G6 knight is in range and becomes Veiled, losing its usual knight movement. One Boon remains.</li>
+<li><strong>E4 to F4:</strong> G4’s pawn stays protected. The G6 knight is outside Ruin and keeps its movement. One Boon remains.</li>
+<li><strong>Spend the Boon, then E4 to F5:</strong> Ruin is suppressed for this cycle; both allies keep their usual movement. No Boons remain.</li>
+</ol>
+<p><a href="https://github.com/Loptr-Lab/veiled-dominion-engine/blob/d68e3ae2e08194cbf5a54981e6ae4506c41ff547/local/FirstLesson.cs">Pinned local lesson fixture</a> and <a href="https://github.com/Loptr-Lab/veiled-dominion-engine/blob/d68e3ae2e08194cbf5a54981e6ae4506c41ff547/local/table.test.cjs">replay assertions</a>. You can review this comparison without running .NET.</p>
+</details>
+</section>
+
 <section aria-labelledby="story">
 <h2 id="story">The story was asking this already</h2>
 <p>In the <a href="https://github.com/Loptr-Lab/veiled-dominion-engine/blob/7f6960788a8567f22eed359bde1818ff0efdffea/VEILED_DOMINION_DESIGN_EVOLUTION.md">original Blueprint</a>, Rebirth asks Death why others flee when she approaches. She only wants to lead. Her power can narrow how allies move; Death’s Sanctuary can shield qualifying allies; a Boon from a voluntary allied sacrifice can briefly quiet the aura. The cost matters. If the protection were free, she wouldn’t have to reckon with what her presence does.</p>
@@ -52,7 +86,7 @@
 
 <section aria-labelledby="next">
 <h2 id="next">What we’re testing next</h2>
-<p>Use one position to compare an ordinary move, positioning around Sanctuary, and spending a Boon already earned. Expose the affected allies and the cost in plain text before the choice and in the result afterward. The longer milestone is an ATmosphere launch, one completed round, a save to the player’s own Personal Data Server, and a verified resume.</p>
+<p>The local lesson compares the same three choices in the engine. The next tests are whether a player understands the choice and whether a saved turn resumes with the same result. The longer milestone is an ATmosphere launch, one completed round, a save to the player’s own Personal Data Server, and a verified resume.</p>
 <p><strong>Not yet demonstrated by this note:</strong> a public playtest, a player-owned save, or native iPad VoiceOver acceptance. The planned human accessibility session is paid; it is not a substitute for fixing problems we can already reproduce.</p>
 </section>
 
