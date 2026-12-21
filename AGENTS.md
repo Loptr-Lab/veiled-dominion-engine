@@ -62,6 +62,7 @@ PACS0001:
     - "field-notes/whittier-community-asset-reuse.html"
     - "field-notes/designing-the-invisible.html"
     - "field-notes/the-wild-fate-credit-choice.html"
+    - "field-notes/when-helping-takes-away-a-turn.html"
     - "mayhem/index.html"
     - "training/training.css"
     - "scripts/check-field-notes-breadcrumbs.cjs"
