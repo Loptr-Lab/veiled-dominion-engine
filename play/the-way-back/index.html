@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Way Back | Veiled Dominion Playtest</title>
+<meta name="description" content="Play a short, two-seat Veiled Dominion encounter. Read a mark twice and decide what to carry through the gate.">
+<link rel="canonical" href="https://loptrlab.com/play/the-way-back/">
+<link rel="stylesheet" href="../../training/training.css?v=20261221-way-back">
+<script src="../../training/training-display.js?v=20261105-brand" defer></script>
+</head>
+<body class="way-back">
+<a class="skip-link" href="#main">Skip to the playtest</a>
+<header class="masthead">
+<p class="eyebrow">Veiled Dominion · Public playtest 0.1</p>
+<h1>The Way Back</h1>
+<p class="lead">A two-seat card encounter about what you leave open for the person behind you.</p>
+<nav class="actions" aria-label="Studio navigation"><a class="button" href="../../">Studio home</a> <a class="button" href="../../field-notes/when-helping-takes-away-a-turn.html#the-way-back">Back to the Field Note</a></nav>
+</header>
+<main id="main">
+<p><strong>Playtest, not canon.</strong> The mark’s wording is provisional. Play together on one device or take both seats yourself. No login, sound, timers, or saved player data.</p>
+<noscript><p>This playtest needs JavaScript. <a href="../../field-notes/when-helping-takes-away-a-turn.html#the-way-back">Read the text-first overview instead.</a></p></noscript>
+<details><summary>How to play</summary><p>Pass the device after each action. Each seat starts with a small fixed deck. Playing a card does not discard it; you can repeat it if you can pay its cost. The next seat gains 1 Charge, up to 3. Both seats share the goal of bringing pressure to zero before either seat drops to zero Stability or the gate closes after 12 actions.</p><ol><li><strong>Phase 1: approach.</strong> No retaliation. Pressure 6 or less brings phase 2 on the next action.</li><li><strong>Phase 2: pullback.</strong> The gate normally takes 1 Stability from the acting seat after the action. At pressure 3 or below, pause instead to choose what you carry. That seat starts the next action without an extra Charge.</li><li><strong>Phase 3: return.</strong> Both seats return with at least 2 Stability. The gate now normally takes 2 after each action. There is no retaliation on a winning action.</li></ol></details>
+<section class="panel" aria-labelledby="beat"><h2 id="beat" tabindex="-1">At the threshold</h2><p id="story"></p><dl id="state" class="meta" hidden></dl><div id="choices" class="cards"></div><div id="log"></div></section>
+<p id="status" role="status" class="sr"></p><button id="restart" type="button" class="secondary" hidden>Restart this test</button>
+</main>
+<footer>
+<h2>After you play</h2>
+<p><strong>What made you change your mind about the mark, if anything?</strong> <a href="../../field-notes/when-helping-takes-away-a-turn.html#the-way-back">See the Field Note and feedback link.</a></p>
+<p>Original design direction: Dominique Devereaux / Loptr Lab. Draft implementation and Ink scene assisted by OpenAI. No Epic assets are included. <a href="INKJS-LICENSE.txt">InkJS 2.4.0 license</a>.</p>
+</footer>
+<script src="ink-2.4.0.min.js"></script>
+<script type="application/json" id="ink-story">{"inkVersion":21,"root":[["end",["done",{"#n":"g-0"}],null],"done",{"opening":[["^You and your partner reach a passage under the Rim. A mark beside the gate could be a warning or a promise. You can change your mind.","\n","ev","str","^I think it means “Keep out.”","/str","/ev",{"*":".^.c-0","flg":4},"ev","str","^I think it means “Leave a way back.”","/str","/ev",{"*":".^.c-1","flg":4},{"c-0":["\n","ev",1,"/ev",{"VAR=":"first","re":true},{"->":"begin_match"},null],"c-1":["\n","ev",2,"/ev",{"VAR=":"first","re":true},{"->":"begin_match"},null]}],null],"begin_match":["^The gate begins to close. The Surveyor and the Heat Steward will have to keep it open together.","\n","end",null],"evidence":["^There’s another copy of the mark on the warm side of a shelter. Below it, someone has drawn a hand holding a door open for the person behind them.","\n","ev",{"VAR?":"first"},1,"==","/ev",[{"->":".^.b","c":true},{"b":["\n","^What looked like a warning to stay away might be instructions for how to return.","\n",{"->":".^.^.^.9"},null]}],[{"->":".^.b"},{"b":["\n","^You guessed there was a way back. The second mark tells you for whom: the person who hasn’t made it through yet.","\n",{"->":".^.^.^.9"},null]}],"nop","\n","^The first crossing ends here. On the other side, you can carry a memory or keep a promise.","\n","end",null],"ending":["ev",{"VAR?":"won"},"/ev",[{"->":".^.b","c":true},{"b":["\n","ev",{"VAR?":"carry"},1,"==","/ev",[{"->":".^.b","c":true},{"b":["\n","^You remember which way the mark faced. Next time someone crosses, they won’t have to guess from scratch.","\n",{"->":".^.^.^.8"},null]}],[{"->":".^.b"},{"b":["\n","^The last person reaches the threshold. You wait until they let go of your hand before you close it.","\n",{"->":".^.^.^.8"},null]}],"nop","\n",{"->":"ending.5"},null]}],[{"->":".^.b"},{"b":["\n","^The gate closes. The lesson stops here, but the route is still there to try again.","\n",{"->":"ending.5"},null]}],"nop","\n","end",null],"global decl":["ev",0,{"VAR=":"first"},0,{"VAR=":"carry"},false,{"VAR=":"won"},"/ev","end",null]}],"listDefs":{}}</script>
+<script src="match.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

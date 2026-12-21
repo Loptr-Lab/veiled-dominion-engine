@@ -303,3 +303,12 @@ select{max-width:100%}
 .mayhem #departments .mayhem-departments .panel>[data-department]{padding-block-start:.75rem;overflow-wrap:anywhere}
 @media(max-width:44rem){.mayhem .actions>a{flex-basis:100%}}
 :root[data-text-size=largest] .mayhem .actions>a{flex-basis:100%}
+
+/* The Way Back: encounter controls use the same palette and reading settings. */
+.way-back .meta, .way-back .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr)); gap:.75rem; }
+.way-back .meta > div { border-block-start:1px solid var(--line); padding-block:.5rem; }
+.way-back dd { margin-inline-start:0; }
+.way-back .card { display:flex; flex-direction:column; min-width:0; padding:1rem; border:1px solid var(--line); border-radius:.5rem; }
+.way-back .card button { margin-top:auto; text-align:start; }
+.way-back summary { min-height:3rem; padding-block:.5rem; cursor:pointer; color:var(--the-light); }
+.way-back .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
