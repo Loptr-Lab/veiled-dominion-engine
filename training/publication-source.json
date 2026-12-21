@@ -3,5 +3,11 @@
   "commit": "0ac92f5ad36caa8cf80a3504d5517eeb132487ea",
   "source_directory": "docs",
   "canonical_base": "https://loptrlab.com/training/",
-  "generated_by": "scripts/sync-training-site.py"
+  "generated_by": "scripts/sync-training-site.py",
+  "page_overrides": {
+    "ai-engineering/resources/ai-filmmaking.html": {
+      "commit": "e64dbc16c5e4a645ffcf7038001a710239acd572",
+      "generated_by": "scripts/sync-training-site.py"
+    }
+  }
 }
