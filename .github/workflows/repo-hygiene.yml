@@ -29,6 +29,9 @@ jobs:
       - name: Verify contribution publication source
         run: node scripts/check-change-publication.cjs
 
+      - name: Verify Mayhem navigation source
+        run: node scripts/check-mayhem-navigation.cjs
+
       - name: Typecheck
         run: npm run typecheck
 

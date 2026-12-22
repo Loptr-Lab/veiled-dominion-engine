@@ -153,11 +153,31 @@ select{max-width:100%}
 :root[data-brand=mayhem]{--void:#101319;--surface:#181e24;--text-primary:#f1eee5;--text-muted:#bbc5c0;--the-light:#d5ad62;--line:#68766e;--mayhem-emerald:#147d64;--mayhem-lime:#c2e45a;--mayhem-violet:#8f6cc9;--mayhem-ink:#101319;--gutter:clamp(1rem,4vw,4rem)}
 :root[data-brand=mayhem][data-theme=light]{--void:#f1eee5;--surface:#e7e8df;--text-primary:#101319;--text-muted:#45534b;--the-light:#685018;--line:#68766e;--mayhem-lime:#c2e45a}
 .mayhem .masthead,.mayhem main,.mayhem footer{width:min(calc(100% - 2 * var(--gutter)),84rem)}
-.mayhem .masthead{padding-block:1rem}.mayhem-header-row{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap}
+.mayhem .mayhem-header{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.4rem 1rem;padding-block:.75rem;position:relative}
+.mayhem .mayhem-header-row{display:contents}
+.mayhem .mayhem-header .mayhem-brand{grid-column:1;grid-row:1;min-width:0;width:fit-content}
+.mayhem .mayhem-header .display-settings{grid-column:2;grid-row:1;width:auto;max-width:100%;margin:0;justify-self:end;align-self:start}
+.mayhem .mayhem-header .display-settings summary{width:fit-content;margin-inline-start:auto}
+.mayhem .mayhem-header .display-settings[open]{width:min(100%,23rem)}
+.mayhem .mayhem-header .display-settings .display-controls{margin:0;gap:.5rem}
+.mayhem .mayhem-header .display-settings select{min-width:0;width:100%}
+.mayhem .mayhem-header .mayhem-nav{grid-column:1/-1;grid-row:2;display:flex;align-items:center;justify-content:space-between;gap:.25rem clamp(.5rem,1.3vw,1.25rem);flex-wrap:wrap;min-width:0}
+.mayhem .mayhem-header .mayhem-nav a{min-height:48px;display:inline-flex;align-items:center;font-size:.9em;line-height:1.4;text-decoration:none;min-width:0;max-width:100%;overflow-wrap:anywhere}
+.mayhem .mayhem-header .mayhem-nav a:hover{text-decoration:underline}
+.mayhem .mayhem-header .mayhem-nav .button{width:auto;justify-content:center;gap:.4rem;padding-inline:.7rem}
+.mayhem-nav-more{min-width:0}
+.mayhem-nav-more>summary{min-height:48px;align-content:center;color:var(--the-light);font-size:.9em;line-height:1.4;cursor:pointer;padding:.5rem .7rem;border:1px solid var(--line);border-radius:.2rem;overflow-wrap:anywhere}
+.mayhem-nav-more[open]>summary{border-color:var(--the-light)}
+.mayhem-nav-more:not([open])>.mayhem-nav-resources{display:none}
+.mayhem-nav-resources{position:absolute;z-index:35;inset-inline-end:0;top:100%;width:min(100%,30rem);padding:.75rem;background:var(--surface);border:1px solid var(--line);border-radius:.25rem;box-shadow:0 .6rem 1.4rem #0006}
+.mayhem-nav-more[open]>.mayhem-nav-resources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.3rem .75rem}
+.mayhem-nav-resources a{padding-inline:.5rem}
+@media(min-width:80rem){:root:not([data-text-size=large]):not([data-text-size=largest]) .mayhem .mayhem-header:not(:has(.display-settings[open])){grid-template-columns:auto minmax(0,1fr) auto;gap:.4rem 1.25rem}:root:not([data-text-size=large]):not([data-text-size=largest]) .mayhem .mayhem-header:not(:has(.display-settings[open])) .mayhem-nav{grid-column:2;grid-row:1;justify-content:flex-end}:root:not([data-text-size=large]):not([data-text-size=largest]) .mayhem .mayhem-header:not(:has(.display-settings[open])) .display-settings{grid-column:3;align-self:center}}
+@media(max-width:40rem){.mayhem .mayhem-header{grid-template-columns:minmax(0,1fr);gap:.25rem}.mayhem .mayhem-header .display-settings{grid-column:1;grid-row:1;justify-self:end}.mayhem .mayhem-header .mayhem-brand{grid-column:1;grid-row:2}.mayhem .mayhem-header .mayhem-nav{grid-column:1;grid-row:3;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.25rem .65rem}.mayhem .mayhem-header .mayhem-nav>.button{width:100%}.mayhem-nav-more{grid-column:1/-1}.mayhem-nav-resources{position:static;width:100%;margin-top:.5rem;box-shadow:none}}
+:root[data-text-size=largest] .mayhem .mayhem-nav{justify-content:flex-start}
 .mayhem-brand{display:flex;align-items:center;gap:.9rem;text-decoration:none;color:var(--text-primary);font-size:.9em;font-weight:750;letter-spacing:.06em}
 .mayhem-brand img{width:3rem;height:3rem;border-radius:.25rem;flex:none}.mayhem-of{font:italic 1em Georgia,serif;color:var(--the-light)}
-.mayhem-header nav{display:flex;align-items:center;gap:1rem 1.5rem;flex-wrap:wrap}.mayhem-header nav>a{min-height:3rem;display:inline-flex;align-items:center;font-size:.88em;text-decoration:none}
-.mayhem-header nav>a:hover{text-decoration:underline}.mayhem .button{gap:1rem;border-radius:.2rem;font-weight:600}.mayhem .button:hover{background:var(--surface)}
+.mayhem .button{gap:1rem;border-radius:.2rem;font-weight:600}.mayhem .button:hover{background:var(--surface)}
 .mayhem .mayhem-primary{background:var(--mayhem-lime);color:var(--mayhem-ink);border:1px solid var(--mayhem-lime);border-radius:.2rem}
 .mayhem .mayhem-primary:hover{background:#d3f175;color:#101319}.mayhem .eyebrow{font-size:.72em;font-weight:650;letter-spacing:.08em;text-transform:uppercase}
 .mayhem main{padding-top:0}.mayhem main>section{padding-block:clamp(2.5rem,6vw,5rem);margin:0}.mayhem main>section+section{border-top:1px solid var(--line)}
@@ -183,7 +203,7 @@ select{max-width:100%}
 .mayhem [aria-invalid=true]{border-color:var(--the-light);outline:2px solid var(--the-light)}.mayhem #application-errors:not(:empty){border-left:3px solid var(--the-light);padding:1rem;margin-block:1rem}.mayhem #draft-review{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1.5rem}
 .mayhem-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2rem}.mayhem-wordmark{font-family:Georgia,serif;font-size:1.5em;color:var(--the-light)}.mayhem-footer nav{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:start}.mayhem-footer nav a{min-height:3rem;display:inline-flex;align-items:center}.mayhem-footer>.notice{flex-basis:100%}
 @media(max-width:60rem){.mayhem .mayhem-hero{grid-template-columns:1fr;gap:2rem}.mayhem-hero-art{transform:none;max-width:40rem}.mayhem-hero-art>img{aspect-ratio:16/9}.mayhem h1{font-size:clamp(2.3em,8vw,4em);max-width:19ch}.mayhem-two-column,.mayhem-apply{grid-template-columns:1fr;gap:2rem}.mayhem-rewards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:36rem){.mayhem h1{font-size:2.1em}.mayhem-departments,.mayhem-rewards{grid-template-columns:1fr}.mayhem-header nav{gap:.3rem 1rem}.mayhem-header nav .button{flex-basis:100%}.mayhem-hero-art figcaption{flex-direction:column}.mayhem-hero-art figcaption>span:first-child{max-width:none}.mayhem-arena-notes{padding-left:1rem}}
+@media(max-width:36rem){.mayhem h1{font-size:2.1em}.mayhem-departments,.mayhem-rewards{grid-template-columns:1fr}.mayhem-hero-art figcaption{flex-direction:column}.mayhem-hero-art figcaption>span:first-child{max-width:none}.mayhem-arena-notes{padding-left:1rem}}
 
 /* Mayhem breathing sigil: same shared stylesheet, no dependency or script.
    Static in reduced-motion; no flashing or essential information conveyed by motion. */
@@ -215,11 +235,6 @@ select{max-width:100%}
 .mayhem #community-funding .table-wrap{margin-bottom:clamp(2rem,4vw,3.5rem)}
 .mayhem #community-funding .table-wrap + .mayhem-two-column{margin-top:clamp(2rem,4vw,3.5rem)}
 
-/* The shared Training masthead grid is not the Mayhem header contract.
-   Restore the page's own flex row and keep its CTA intrinsic-width. */
-.mayhem .masthead{display:block;grid-template-columns:none;gap:normal;align-items:initial}
-.mayhem .masthead .mayhem-header-row{display:flex}
-.mayhem .masthead .button{display:inline-flex;width:auto;justify-content:center}
 
 /* PIXIE guide: compact fixed disclosure that remains in normal document flow. */
 .mayhem-pixie{position:fixed;z-index:50;right:clamp(1rem,3vw,2rem);bottom:clamp(1rem,3vw,2rem);width:min(22rem,calc(100vw - 2rem));margin:0}
@@ -294,10 +309,8 @@ select{max-width:100%}
 :root[data-text-size=largest] .mayhem #departments .mayhem-departments{grid-template-columns:minmax(0,1fr)}
 
 /* Mayhem only: keep link groups and card actions legible as labels wrap. */
-.mayhem .actions,
-.mayhem .mayhem-header nav{row-gap:.75rem;column-gap:1.25rem}
-.mayhem .actions>a,
-.mayhem .mayhem-header nav>a{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.mayhem .actions{row-gap:.75rem;column-gap:1.25rem}
+.mayhem .actions>a{min-width:0;max-width:100%;overflow-wrap:anywhere}
 .mayhem .actions>a:not(.button){min-height:2.75rem;display:inline-flex;align-items:center}
 .mayhem .mayhem-link-group{margin-block:1rem}
 .mayhem #departments .mayhem-departments .panel>[data-department]{padding-block-start:.75rem;overflow-wrap:anywhere}
