@@ -78,3 +78,20 @@ Use field-notes-breadcrumbs for Field Notes JSON-LD and mayhem-breadcrumbs for M
 Keep local/Table.cs on src/Match/ReviewMatch.cs validation and snapshot semantics.
 Verify with tests/canonical and local/table.test.cjs as described in local/README.md.
 Preserve the separate candidate exercise baseline and PACS0001.
+
+
+## Mayhem navigation contract
+
+Mayhem owns its header layout in `training/training.css`, the shared
+stylesheet; Training masthead grid rules must not reposition its logo or
+reading controls. Keep Start playing, For partners, 15 minutes for change and
+Join the Mayhem visible, and the other four established routes in the native
+Explore Mayhem disclosure. Do not remove destinations, add a page-local
+stylesheet, or accumulate conflicting header overrides. Use the shared
+design palette and native reading settings with 48px controls, and preserve
+the no-JavaScript navigation path. Verify the closed and open menu, all target
+anchors, keyboard controls, and dark/light at standard and largest reading
+sizes on desktop, tablet, and 320px width. The source invariant is checked in
+`scripts/check-mayhem-navigation.cjs`; the existing
+`scripts/test-mayhem-browser.cjs` tests the rendered page. State actual
+device/preview limitations and retain the release gate.
