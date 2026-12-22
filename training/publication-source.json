@@ -8,6 +8,26 @@
     "ai-engineering/resources/ai-filmmaking.html": {
       "commit": "e64dbc16c5e4a645ffcf7038001a710239acd572",
       "generated_by": "scripts/sync-training-site.py"
+    },
+    "ai-engineering/applied-projects/play-it-forward/02-creative-economics-goodbye-bandcamp-friday.html": {
+      "commit": "921cb291ba178df8b93143e656c10650a77c6509",
+      "generated_by": "scripts/sync-training-site.py"
+    },
+    "ai-engineering/applied-projects/play-it-forward/02-creative-infrastructure-pilot.html": {
+      "commit": "921cb291ba178df8b93143e656c10650a77c6509",
+      "generated_by": "scripts/sync-training-site.py"
+    },
+    "ai-engineering/applied-projects/play-it-forward/02-creative-infrastructure-pilot.md": {
+      "commit": "921cb291ba178df8b93143e656c10650a77c6509",
+      "generated_by": "scripts/sync-training-site.py"
+    },
+    "tracks/audio.html": {
+      "commit": "921cb291ba178df8b93143e656c10650a77c6509",
+      "generated_by": "scripts/sync-training-site.py"
+    },
+    "tracks/audio.md": {
+      "commit": "921cb291ba178df8b93143e656c10650a77c6509",
+      "generated_by": "scripts/sync-training-site.py"
     }
   }
 }
