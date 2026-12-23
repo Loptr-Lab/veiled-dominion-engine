@@ -40,3 +40,14 @@ assert.match(css,/\.mayhem \.mayhem-championship-art::after\{[^}]*pointer-events
 assert.match(css,/\.mayhem \.mayhem-championship-art:has\(#mayhem-pause-frame-glow:checked\)::after\{animation:none/);
 assert.match(css,/@media\(prefers-reduced-motion:reduce\),\(forced-colors:active\)\{\.mayhem \.mayhem-championship-art::after\{animation:none/);
 console.log('Hero frame-only seven-second breathing and pause/reduced-motion guards verified.');
+const ad=html.match(/<section id="commercial-break"[\s\S]*?<\/section>/)[0];
+assert(ad);
+assert.match(ad,/<video controls playsinline preload="none"/);
+assert.doesNotMatch(ad,/<video[^>]*(?:autoplay|loop)\b/);
+assert.match(ad,/kind="captions"[^>]*default/);
+assert.match(ad,/<details id="commercial-break-transcript">/);
+assert.match(ad,/fictional, AI-assisted teaser/);
+assert.match(ad,/https:\/\/duet\.loptrlab\.com\/break\/duet\/play\//);
+assert.doesNotMatch(ad,/<(?:iframe|script|form)\b/i);
+for(const path of ['earth-placement-commercial.mp4','earth-placement-commercial.webp','earth-placement-commercial.vtt'])assert(fs.existsSync('mayhem/assets/'+path),path);
+console.log('Commercial Break: first-party video, captions, transcript, guest play and no autoplay/advertising code verified.');
