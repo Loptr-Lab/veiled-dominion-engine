@@ -110,6 +110,12 @@ Inkle's *Heaven's Vault* is a relevant process reference: Inkle describes Ink tr
 
 References: [Inkle's *Heaven's Vault* press kit](https://www.inklestudios.com/press/heavensvault/), [Game Developer interview with Inkle's co-founders](https://www.gamedeveloper.com/design/knockin-on-i-heaven-s-vault-i-how-inkle-designed-its-first-3d-game), and the existing [Ink continuity exercise](../../training/NARRATIVE_CONTINUITY_INK.md).
 
+#### The Way Back: two-seat browser playtest
+
+Dominique Devereaux’s original Gods of Mayhem design notes supply three starting constraints: fixed starter cards, a shared failure condition, and three escalating phases. The prototype asks whether new evidence can change the meaning of the same mark. Ink tracks the opening answer and the choice at rebirth; isolated browser rules determine legal actions, pressure, stability and the outcome. The existing four-seat engine and canon are unchanged.
+
+The mark’s wording and the encounter’s balance are provisional. The first playtest question is: “What made you change your mind about the mark, if anything?” Use the [Field Note and playtest entry](https://loptrlab.com/field-notes/when-helping-takes-away-a-turn.html#the-way-back). This test does not use Epic material, record player answers, establish native VoiceOver acceptance, or verify a PDS save.
+
 ### Reading lenses for design decisions
 
 The project's [Threshold reading path](../training/threshold.html) already connects selected books to design questions. Use them to help a table discuss choices; they do not set mechanics or ratify canon.

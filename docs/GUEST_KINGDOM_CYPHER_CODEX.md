@@ -1,6 +1,10 @@
 # Guest Kingdom Cypher Codex
 
-**Status:** Proposed Urban Alien Adventures adaptation material. Not approved lore, a new faction roster, or four-player game rules. Start with [Canon and Continuity](CANON_AND_CONTINUITY.md) and [Creative Lineage](CREATIVE_LINEAGE.md).
+**Status:** Illustrative, noncanonical Urban Alien Adventures adaptation proposal for discussion and preliminary budgeting only. Not approved lore, a new faction roster, a production or casting commitment, or four-player game rules. No third-party rights clearance, endorsement, paid commission, commercial launch, or revenue is implied. References are for craft analysis, not supplied assets. All named roles in the fictional scenes are original fictional roles; real artists and venues are cited only as separate public craft references. Start with [Canon and Continuity](CANON_AND_CONTINUITY.md) and [Creative Lineage](CREATIVE_LINEAGE.md).
+
+## Decision sought and pilot scope
+
+Ask a decision-maker to review a single accessible, text-first table read of *The Turnback* as a potential adaptation-training exercise, not to fund a series on the strength of this outline. Existing original story development and the separate free DUET prototype are useful portfolio evidence; neither is an implementation of these proposed scenes. The test uses two original statements or verses, optional captions, a pass option, and a short reflection. Record whether an unfamiliar reader can identify the decision and who retains agency. No third-party recording, likeness, venue access, or paid tool is needed for the text-only test. Staff time, accessible reviewer time, production costs and any future rights fees are **not yet quoted or approved**; obtain a scoped budget and written rights/consent terms before commissioning work. No revenue forecast or guaranteed participant outcome.
 
 ## Writer’s room hypothesis: same ending, different lesson
 
@@ -53,7 +57,7 @@ At an Earth placement hearing, the agency calls one name. The House’s delegate
 ## Screen references
 
 - [“Look Like My Mama” official video](https://www.youtube.com/watch?v=87gO7HMUHeo) and [AZ Chike’s account of the video’s inspiration](https://www.youtube.com/watch?v=r3J8xyoB85w): the filmmakers draw on *Napoleon Dynamite*, *Dead Presidents*, *Paid in Full*, *Sinners*, and *Men in Black*. Study how the same performers stay recognizable as the setting and genre change. The film references are not the plot of our scene.
-- **Dominique’s separate story note:** the choice to turn back for the homies is the emotional reference. The exact source moment is unpinned; don’t present it as a verified action in a named video or film. Use the choice, not someone else’s staging.
+- **Original dramatic principle:** the choice to turn back for others is the emotional reference. Use that choice without claiming a source moment, borrowed staging or named-person involvement.
 - [Men in Black](https://www.sonypictures.com/movies/meninblack): use the craft principle of an ordinary-looking office that handles extraordinary arrivals. Don’t bring over costumes, characters, agencies, dialogue, or branding.
 - [8 Mile](https://www.universalpicturesathome.com/movies/8-mile): study the dramatic pressure of a room listening to one voice at a time. A guest cypher is not a recreation of an elimination battle. The original scene changes the stakes from winning the room to giving someone a real choice.
 
@@ -81,11 +85,11 @@ Everyone is watching the crisis in the sky. The Queen is trying to go home. Her 
 
 ## Violet’s portal: the Other Side is not the Flipside
 
-**Minneapolis anchor:** First Avenue records [Polyphia in the Mainroom on October 17, 2023](https://first-avenue.com/event/2023-10-polyphia/), on the *Remember That You Will Die* tour, with DOMi & JD Beck. Dominique places her first event approach around that time. The date anchors the story; it is not evidence of a booking, response, or partnership. Polyphia’s [“Playing God”](https://www.youtube.com/watch?v=Z5NoQg8LdDk) is the existing creative reference for how intricate playing can sit over a steady pulse, not a recording to use.
+**Minneapolis anchor:** First Avenue records [Polyphia in the Mainroom on October 17, 2023](https://first-avenue.com/event/2023-10-polyphia/), on the *Remember That You Will Die* tour, with DOMi & JD Beck. The public event date supplies a fictional era and setting reference; it is not evidence of a meeting, booking, response, or partnership. Polyphia’s [“Playing God”](https://www.youtube.com/watch?v=Z5NoQg8LdDk) is the existing creative reference for how intricate playing can sit over a steady pulse, not a recording to use.
 
 **Flipside is a change in how the world is shown.** In [the contemporary *Kidd Video* coverage](https://www.worldradiohistory.com/Archive-All-Music/Cash-Box/80s/1984/CB-1984-12-15.pdf#page=12), the performers cross from live action into animation. Borrow that change of visual language, not the show’s name for the destination, characters, guitar trigger, or music.
 
-**The Other Side is what Violet discovers by crossing.** Dominique’s Audio.com study “Pain A Human Has 2 Go Through - 95bpm” credits Prince’s “Space (Universal Love Remix)” and G-Eazy’s “Over Now” (marked unreleased by the uploader). Keep G-Eazy’s “The Otherside” as Dominique’s separate comparative reference: in Violet’s reading, it is his work’s counterpart to the *Kidd Video* Flipside. This is an artistic interpretation, not a claim of influence, adaptation, intent, or common authorship. The two audio references are distinct; no official upload of “The Otherside” was verified. “The Other Side” remains Violet’s proposed destination. The mix is a listening reference only, not cleared music. The look of a scene can change without anyone crossing; the portal only happens when Violet elects to step through.
+**The Other Side is what Violet discovers by crossing.** Keep visual transformation and the character's choice to cross separate. “The Other Side” remains Violet’s proposed fictional destination. No external mix, unpublished recording or unverified cue is included or licensed by this proposal. The look of a scene can change without anyone crossing; the portal only happens when Violet elects to step through.
 
 **Same wall, opposite directions:** The Queen comes to the Midwest Office looking for the way home and turns back for her people. Violet comes to the same wall looking for a way into a world she hasn’t seen. A house-light cue falls across the unlettered space between two names. The perspective changes first, then Violet decides whether to cross. Hold the cue long enough to read it; offer a spoken or captioned equivalent and no flashes. Keep this as a proposed story entrance, not a new mechanic or a merger of Violet’s arc with the Queen’s.
 
@@ -129,7 +133,7 @@ Violet’s house-light portal and the Queen’s return still read separately. Th
 
 ## Purgatory Pub: she wakes the Kraken; he stays
 
-**Proposed split after the bargain breaks.** The Webby-side character stays in Purgatory Pub and chooses to keep building his world. Dominique’s real-world reference is Chris Webby’s **Webby’s World** community on Grouped, announced as a place for direct fan connection and a release archive. Do not imply that the artist plays the character, that the fictional pub exists inside the real app, or that Grouped is integrated with this production.
+**Proposed split after the bargain breaks.** An entirely fictional musician stays in Purgatory Pub and chooses to keep building his own community. This is an original fictional choice, not a portrayal of any artist, and no community app is connected to this production.
 
 The Grad Student has already woken the Kraken. Whether she intended to wake it stays open. Its arrival makes the world outside the pub feel suddenly larger and full of motion. Use [Rockstar’s *Grand Theft Auto VI*](https://www.rockstargames.com/VI) for that sense of a place carrying on beyond any single character and for the effect of music giving a city its own voice. No imported characters, map, radio, game mechanics, or playable sequence. **She does not play his game.** She can be happy for him and leave him there without punishing him for staying or claiming the world she helped disturb.
 
@@ -147,8 +151,8 @@ Her destination has its own sound and pages: [NOT A TOY](https://fearlessrecords
 
 For each new official YouTube upload worth keeping: verified upload date, track and artist/feature credit, official URL, one observable craft detail, what we would adapt in our own language, and rights status. An official upload is a reference, not permission. No samples, lyrics, visual assets, soundalikes, real-person casting, outreach, or promises. Keep the album release date distinct from the video upload date. A commission or any use of an existing track is a separate agreement.
 
-## Codex handoff
+## Next review gate
 
-Prepare a docs-only table-read packet for the first matchup. Read repository instructions, the continuity policy and the Earth Placement proposal before drafting. Keep the roles fictional, the music original or absent, and the pass option visible. Verify local links and summarize what an unfamiliar reader should be able to explain. Do not change the engine, canon authority, live Mayhem page, or other project branches. Stop after producing the review packet; no generation, outreach, publishing, or integration.
+The optional table-read packet should preserve the continuity policy and the Earth Placement proposal. Keep roles fictional, the music original or absent, and the pass option visible. The reader should be able to explain the decision without recognizing any reference. This document is a proposal only; implementation, asset use, outreach, paid work, and canon promotion require separately scoped approval.
 
 Prepared with Dix (OpenAI) assistance for Dominique’s review.

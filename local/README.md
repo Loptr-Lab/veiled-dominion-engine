@@ -32,6 +32,41 @@ North starts at the top. Columns A–N run left to right and rows 1–14 run dow
 
 Save the replay before restarting if you want to keep this position. Now choose **Restart match** and move D2 to D3 first. Five nearby allies become Veiled and the Mortals win immediately through The Fall. This contrast shows why restraint matters and why the opening needs playtesting.
 
+## Presence Is a Burden
+
+Run the local C# server from this revision, then follow **Try the first lesson**
+on the table, or open `http://127.0.0.1:5184/lesson.html`. This text-first
+exercise has the same turn rules, but does not start from the standard board.
+It replays one four-seat rotation, including the D2 sacrifice that earns
+a Boon, to reach one shared position.
+
+- **E4 to F5**: G4 stays protected by Death’s Sanctuary; G6 is Veiled.
+- **E4 to F4**: G4 stays protected; G6 is outside the aura.
+- **Spend the Boon and move E4 to F5**: neither ally is Veiled; the token is spent.
+
+Use Tab to the choices, arrow keys to compare, and Enter on **Play this
+choice**. The preview and the actual outcome are distinct text announcements.
+The replay link opens the same version-local choice in a fresh browser session;
+it is neither a saved match nor a player-owned PDS save. No gameplay data is
+written to disk or sent to a remote service. The endpoint deterministically
+reconstructs the exercise from its setup and one allowed choice. To compare,
+select a different radio option and commit it from the same initial position.
+
+The [lore handoff](../docs/design/FIRST_LESSON_RESTRAINT.md) explains what this
+lesson tests without changing the rulebook. The Node suite checks legal paths,
+the earned Boon, Sanctuary, Veiling, and snapshot equivalence.
+
+**Not an ATmosphere or GameXcel acceptance pass.** The local table is loopback
+only. The [rpg.actor integration plan](../docs/PLAYER_IDENTITY_AND_RANKED_INTEGRATION.md)
+covers profile identity and cosmetic metadata, not an authenticated game-save
+write. Next prove, with a studio-controlled test identity, launch → one legal
+round → save an intentionally share-safe versioned replay on the player’s PDS →
+sign out → open a fresh session → resume and compare authoritative local state.
+No secrets, hidden competitive state, or participant details belong in a
+publicly readable repository record. The launcher route, owner consent for an
+appropriate save location, and physical iPad/Safari/VoiceOver acceptance
+remain separate review items.
+
 ## Current limits
 
 The standard setup makes the opening exceptionally restrictive. Review the every-resolution aura trigger

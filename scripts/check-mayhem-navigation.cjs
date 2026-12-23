@@ -1,0 +1,21 @@
+// Source-level guard only; layout is verified separately in test-mayhem-browser.cjs.
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const html=fs.readFileSync('mayhem/index.html','utf8');
+const css=fs.readFileSync('training/training.css','utf8');
+const nav=html.match(/<nav class="mayhem-nav" aria-label="Main navigation">([\s\S]*?)<\/nav>/)[1];
+const expected=['#play','#partners','#15-minutes-for-change','#participate','#ecosystem','#readiness-review','#departments','#expectations'];
+assert.deepEqual([...nav.matchAll(/href="([^"]+)"/g)].map(m=>m[1]),expected);
+for(const id of expected) assert.equal([...html.matchAll(new RegExp('id="'+id.slice(1)+'"','g'))].length,1,id);
+const [primary,secondary]=nav.split('<details class="mayhem-nav-more"><summary>Explore Mayhem</summary>');
+assert.equal([...primary.matchAll(/<a\b/g)].length,4);
+assert.equal([...secondary.matchAll(/<a\b/g)].length,4);
+assert.match(secondary,/<\/details>$/);
+assert.equal((html.match(/rel="stylesheet"/g)||[]).length,1);
+assert.match(html,/training\/training\.css\?v=[^"]+-20261222-header/);
+assert.match(css,/\.mayhem-nav-more:not\(\[open\]\)>\.mayhem-nav-resources\{display:none\}/);
+assert.match(css,/\.mayhem-nav-more>summary\{min-height:48px/);
+assert.match(css,/\.mayhem-header \.mayhem-nav a\{min-height:48px/);
+assert.doesNotMatch(css,/\.mayhem \.masthead \.mayhem-header-row\{display:flex\}/);
+assert.match(fs.readFileSync('AGENTS.md','utf8'),/## Mayhem navigation contract/);
+console.log('Mayhem native navigation, all eight destinations, shared CSS and local guidance verified.');
