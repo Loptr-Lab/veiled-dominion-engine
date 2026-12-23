@@ -412,3 +412,10 @@ select{max-width:100%}
 .mayhem .mayhem-phuck-file-body em{color:#f1eee5}
 @media(max-width:45rem){.mayhem .mayhem-phuck-file-body dl{grid-template-columns:minmax(0,1fr)}.mayhem .mayhem-phuck-file-body dd{margin-bottom:.6rem}}
 .mayhem .mayhem-hero .lead{font-size:max(1.25rem,var(--reading-size))}
+
+/* Signature Mayhem breathing: only the decorative hero frame, not the content. */
+.mayhem .mayhem-championship-art::after{content:"";position:absolute;inset:0;border:1px solid #d5ad62;box-shadow:inset 0 0 .55rem #d5ad6226,0 0 .55rem #d5ad621f;pointer-events:none;animation:mayhem-breathe 7s ease-in-out infinite}
+.mayhem .mayhem-championship-art:has(#mayhem-pause-frame-glow:checked)::after{animation:none;opacity:.5}
+.mayhem .mayhem-frame-glow-control{display:flex!important;align-items:center;gap:.6rem;margin:0 1.5rem 1rem;min-height:3rem;color:#f1eee5;font-size:max(1rem,var(--reading-size));line-height:1.5;font-weight:400;cursor:pointer}
+.mayhem .mayhem-frame-glow-control input{flex:none;width:1.25rem;height:1.25rem;accent-color:#d5ad62}
+@media(prefers-reduced-motion:reduce),(forced-colors:active){.mayhem .mayhem-championship-art::after{animation:none;opacity:.5;box-shadow:none}.mayhem .mayhem-frame-glow-control{display:none!important}}
