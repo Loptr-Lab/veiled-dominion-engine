@@ -6,7 +6,7 @@ const base = process.env.MAYHEM_TEST_URL || "http://127.0.0.1:8770";
 const report = process.env.MAYHEM_AXE_REPORT || "/tmp/mayhem-axe.json";
 (async () => {
   const browser = await chromium.launch({
-    executablePath: "/usr/bin/chromium",
+    executablePath: process.env.MAYHEM_CHROMIUM_PATH || "/usr/bin/chromium",
     headless: true,
     args: ["--no-sandbox"],
   });
@@ -43,6 +43,20 @@ const report = process.env.MAYHEM_AXE_REPORT || "/tmp/mayhem-axe.json";
   await p.keyboard.press('Enter');
   ok(await p.locator('a[href="https://github.com/Loptr-Lab/veiled-dominion-engine/issues"]').count()>0,'existing public contribution route');
   ok(await p.locator('#mayhem-breadcrumbs').count() === 1, 'Mayhem breadcrumb JSON-LD');
+  const menu=p.locator('.mayhem-nav-more');
+  const summary=menu.locator('summary');
+  const primary=p.locator('.mayhem-nav > a');
+  const resources=menu.locator('.mayhem-nav-resources a');
+  const destinations=['#play','#partners','#15-minutes-for-change','#participate','#ecosystem','#readiness-review','#departments','#expectations'];
+  ok(JSON.stringify(await p.locator('.mayhem-nav a').evaluateAll(links=>links.map(a=>a.getAttribute('href'))))===JSON.stringify(destinations),'all eight navigation destinations');
+  for(const target of destinations) ok(await p.locator('[id="'+target.slice(1)+'"]').count()===1,'navigation target '+target);
+  ok(await primary.count()===4,'four main routes');
+  ok(await resources.count()===4,'four additional routes');
+  await summary.focus(); await p.keyboard.press('Enter');
+  ok(await menu.locator('.mayhem-nav-resources').isVisible(),'keyboard opens navigation');
+  await p.keyboard.press('Enter');
+  ok(!(await menu.locator('.mayhem-nav-resources').isVisible()),'keyboard closes navigation');
+
   ok(await p.locator('#readiness-review').isVisible(), 'public assignment board');
   ok(await p.locator('.mayhem-hero a[href="#15-minutes-for-change"]').count() === 1, 'hero microcontribution CTA');
   ok(await p.locator('[id="15-minutes-for-change"]').isVisible(), 'low-barrier contribution section');
@@ -88,6 +102,10 @@ const report = process.env.MAYHEM_AXE_REPORT || "/tmp/mayhem-axe.json";
         ),
         "no overflow " + theme + width,
       );
+      await summary.focus(); await p.keyboard.press('Enter');
+      ok(await p.locator('.mayhem-nav a, .mayhem-nav summary').evaluateAll(controls=>controls.every(e=>{const r=e.getBoundingClientRect();return r.height>=48&&r.left>=0&&r.right<=window.innerWidth})), 'all navigation controls in viewport '+theme+width);
+      await p.keyboard.press('Enter');
+      ok(!(await menu.locator('.mayhem-nav-resources').isVisible()),'disclosure closes '+theme+width);
       await p.addScriptTag({ content: axe });
       const r = await p.evaluate(
         async () =>
@@ -124,6 +142,10 @@ const report = process.env.MAYHEM_AXE_REPORT || "/tmp/mayhem-axe.json";
   const n = await nojs.newPage();
   await n.goto(base + "/mayhem/");
   ok(await n.locator('a[href="https://github.com/Loptr-Lab/veiled-dominion-engine/issues"]').count()>0, "no-JS public contribution route");
+  await n.locator('.mayhem-nav-more summary').click();
+  ok(await n.locator('.mayhem-nav-resources').isVisible(), "no-JS native navigation disclosure");
+  await n.locator('.mayhem-nav-resources a[href="#departments"]').click();
+  ok(new URL(n.url()).hash === '#departments', "no-JS navigation destination");
   await n.goto(base + "/");
   ok(
     (await n.locator('a[href="mayhem/"]').count()) > 0,
