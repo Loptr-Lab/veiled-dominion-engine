@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Presence Is a Burden · Veiled Dominion review lesson</title>
+  <link rel="stylesheet" href="table.css">
+</head>
+<body>
+  <main>
+    <p><a href="./">Back to the four-player local table</a></p>
+    <h1>Presence Is a Burden</h1>
+    <p>Local review lesson · One position · No sign-in</p>
+    <p>Rebirth wants to get close enough to help. But an ally touched by her Radius of Ruin loses their usual movement. Death holds open a Sanctuary; he cannot choose for her.</p>
+    <p>Rebirth is on E4. Death is on H3. A North pawn is at G4 within Sanctuary; a North knight is at G6 outside it. The setup has already played one round, including a North sacrifice at D2 to earn one Boon. Nothing has been spent yet.</p>
+    <div id="lesson-controls" hidden>
+      <fieldset>
+        <legend>Choose Rebirth’s move</legend>
+        <div id="lesson-choices"></div>
+        <button type="button" id="lesson-play" disabled>Play this choice</button>
+      </fieldset>
+      <h2>Before the move</h2>
+      <p id="lesson-preview" role="status" aria-atomic="true">Choose a move to see what it would do.</p>
+      <h2>After the move</h2>
+      <p id="lesson-result" role="status" aria-atomic="true">No move played.</p>
+      <p><a id="lesson-replay" hidden>Replay this move in a fresh session</a></p>
+    </div>
+    <p id="lesson-error" role="alert"></p>
+    <noscript>Enable JavaScript and run the local C# table to try this lesson.</noscript>
+    <p>For review: Who chose? Who can still act? What did the choice cost?</p>
+  </main>
+  <script src="lesson.js"></script>
+</body>
+</html>

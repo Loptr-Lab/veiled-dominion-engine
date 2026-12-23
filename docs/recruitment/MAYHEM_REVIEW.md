@@ -110,3 +110,37 @@ Owner correction to merged PR #93: make low-barrier, virtual-first contributions
 
 ## Publication verification and social cover — 10 December 2026
 The GitHub Pages dynamic workflow [48529820979](https://github.com/Loptr-Lab/veiled-dominion-engine/actions/runs/48529820979) packaged both HTML paths and reported successful deployment of merge 729541b to https://loptrlab.com/. A separate web retrieval showed the prior revision; that does not establish a DNS misconfiguration. Retain the canonical Pages configuration and Vercel preview/production mirror. Add the generated minimalist cover as a resized 600×314 JPEG (verified Git blob 06c65dde06aa8f59492b6130a15228ef11261c9d), absolute Open Graph and Twitter image metadata, source assertions, and bounded post-push canonical HTTPS verification in existing Repo Hygiene CI. The live check validates content markers and the deployed image bytes rather than relying on a hosting success flag. Physical device and actual LinkedIn crawler acceptance remain separate.
+
+## Shared navigation correction — 22 December 2026
+
+Live HTML and shared CSS bytes matched main revision `d582f8e`. Local Chromium
+rendering of that source showed reading settings, brand, then eight links
+wrapping in separate rows: 213px header at 1363/1440 CSS px and 517px at 320px.
+No duplicate stylesheet was loaded; the cause was the unbounded flat link row
+plus the inherited reading-control placement in the Mayhem exception.
+
+The existing shared stylesheet now defines one Mayhem-specific header contract
+and removes obsolete overrides. Start playing, For partners, 15 minutes for
+change and Join the Mayhem stay visible; Explore Mayhem is a native disclosure
+containing Long-term vision, Open assignments, Departments and The fine print.
+All eight original anchors remain. Reading settings return to the upper right.
+Wide standard-type layout is one compact aligned row; tablet/enlarged text
+reflows in rows, and narrow screens use two link columns plus a full-width
+native disclosure. No new styling asset, artwork, script, account, intake form
+or governance change. Existing theme, typography, reduced motion, reading
+controls, anchor targets and PACS0001 breadcrumb metadata remain.
+
+Local Chromium rendering at 320, 768, 1024, 1363 and 1440 CSS px measured a
+301px header at 320px and 73px at 1363/1440px with no page horizontal overflow.
+The existing browser test is extended to check all destinations, keyboard
+open/close, minimum 48px targets and viewport containment in the largest
+reading preference in both themes. The source guard runs within Repo Hygiene.
+The browser runner accepts `MAYHEM_CHROMIUM_PATH` for an available test binary.
+Local and committed-source checks are not production verification; native
+iPad and VoiceOver remain tester work. No deployment, release approval or
+change to existing game behavior is implied.
+
+Local browser runner passed 82 assertions and ten axe WCAG A/AA scans (dark
+and light, largest reading preference at 320/375/768/1024/1440px); no page
+errors, external applicant requests or horizontal overflow. Native disclosure
+and Departments anchor navigation also passed with JavaScript disabled.
