@@ -31,6 +31,14 @@ main{padding-block:1.5rem 3rem}main>section+section{margin-top:2rem}
 .journey{display:grid;gap:.5rem}.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.5rem 1.5rem}
 .table-wrap{overflow-x:auto;max-width:100%;margin-block:1.25rem}table{width:100%;border-collapse:collapse}th,td{padding:.8rem;border:1px solid var(--line);text-align:left;vertical-align:top}th{font-weight:650}
 .guide{max-width:72rem;line-height:1.65}.guide h2{margin-top:2rem}.guide>h2:first-child{margin-top:0}.guide table{background:var(--surface)}
+/* Keeper uses the shared article scale and native reading settings. */
+.keeper .masthead h1{font-size:clamp(calc(var(--reading-size)*1.7778),calc(var(--reading-size)*1.3 + 1.5vw),calc(var(--reading-size)*2.6667));line-height:1.2}
+.keeper .guide :is(p,li,dt,dd,blockquote):not(:where(form *,.actions *,:has(>.button))){font-size:max(1.25rem,var(--reading-size));line-height:1.7}
+.keeper .guide input[type=search],.keeper .guide input[type=file],.keeper .guide audio{max-width:100%}
+.keeper .guide input[type=search]{width:100%;min-height:3rem;padding:.5rem .75rem;border:1px solid var(--line);border-radius:.5rem;background:var(--surface);color:var(--text-primary)}
+.keeper .guide input[type=file]{min-height:3rem}
+.keeper .guide summary{min-height:3rem;cursor:pointer;color:var(--the-light);padding-block:.5rem}
+.keeper .guide select{width:100%}
 /* Consistent reading rhythm, including tables followed by prose and task headings. */
 .guide>section+section{margin-block-start:2rem}
 .guide h3:not(:first-child){margin-block-start:1.5rem}

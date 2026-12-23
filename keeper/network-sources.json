@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "title": "Keeper network research source manifest",
+  "reviewedAt": "2026-12-20",
+  "status": "Protocol source index; not a frozen dataset. No source datasets were imported.",
+  "fieldsRequiredBeforeAnalysis": [
+    "sourceVersion",
+    "observedFrom",
+    "observedTo",
+    "publishedOrRevised",
+    "retrievedAt",
+    "unit",
+    "denominator",
+    "geography",
+    "coverage",
+    "missingness",
+    "license",
+    "transformation"
+  ],
+  "sources": [
+    {
+      "id": "web-history",
+      "source": "CERN",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
+      "status": "historical reference",
+      "grain": "event",
+      "limit": "Web release/chronology; not Internet uptake"
+    },
+    {
+      "id": "ibm-system360",
+      "source": "IBM history",
+      "url": "https://www.ibm.com/history/system-360",
+      "status": "lifecycle reference",
+      "grain": "platform family",
+      "limit": "1964 compatibility benchmark; not a counterfactual control"
+    },
+    {
+      "id": "ibm-lifecycle",
+      "source": "IBM Support lifecycle history",
+      "url": "https://www.ibm.com/support/pages/ibm-mainframe-life-cycle-history",
+      "status": "lifecycle reference",
+      "grain": "model and milestone date",
+      "limit": "Separate hardware, OS and workload generations; verify individual compatibility"
+    },
+    {
+      "id": "itu-use-2026",
+      "source": "ITU Facts and Figures",
+      "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-11-03-Facts-and-Figures.aspx",
+      "status": "published 2026 estimation vintage",
+      "grain": "person estimates aggregated globally",
+      "limit": "6.3 billion online, 76%; 2025 revised in same release; no access-quality claim"
+    },
+    {
+      "id": "itu-2021",
+      "source": "ITU Facts and Figures",
+      "url": "https://www.itu.int/en/mediacentre/Pages/PR-2021-11-29-FactsFigures.aspx",
+      "status": "published 2021 estimation vintage",
+      "grain": "person estimates aggregated globally",
+      "limit": "4.9 billion estimate in this vintage; do not mix vintages for trend"
+    },
+    {
+      "id": "oxcgrt",
+      "source": "Oxford COVID-19 Government Response Tracker",
+      "url": "https://www.bsg.ox.ac.uk/research/covid-19-government-response-tracker",
+      "status": "candidate, coverage and terms not frozen",
+      "grain": "jurisdiction and day",
+      "limit": "Policy timing, not compliance or exogenous intervention"
+    },
+    {
+      "id": "mobility",
+      "source": "Google mobility methodology",
+      "url": "https://support.google.com/covid19-mobility/answer/9825414",
+      "status": "candidate, coverage and terms not frozen",
+      "grain": "eligible geography and day",
+      "limit": "Opt-in device coverage and suppression limit inference"
+    },
+    {
+      "id": "traffic-imc",
+      "source": "Feldmann et al., IMC 2020",
+      "url": "https://doi.org/10.1145/3419394.3423658",
+      "status": "published finding; raw data not acquired",
+      "grain": "selected vantage points",
+      "limit": "Traffic shifts in sampled networks only"
+    },
+    {
+      "id": "ioda",
+      "source": "CAIDA IODA",
+      "url": "https://www.caida.org/projects/ioda/",
+      "status": "candidate, coverage and terms not frozen",
+      "grain": "aggregated network and time",
+      "limit": "Reachability or outage signals where coverage is documented; not household task success"
+    },
+    {
+      "id": "at-stack",
+      "source": "AT Protocol project",
+      "url": "https://atproto.com/guides/the-at-stack",
+      "status": "technical reference",
+      "grain": "software components",
+      "limit": "Prospective portability test; not causal evidence for 2020"
+    },
+    {
+      "id": "holdings-board",
+      "source": "Loptr Lab Holdings",
+      "url": "https://github.com/ibloud/pixie-holdings/blob/main/public/market.html",
+      "status": "source definitions only; no quote imported",
+      "grain": "provider-specific daily or intraday series",
+      "limit": "U.S. and digital-asset context, not direct costs or participation"
+    }
+  ]
+}
