@@ -419,3 +419,12 @@ select{max-width:100%}
 .mayhem .mayhem-frame-glow-control{display:flex!important;align-items:center;gap:.6rem;margin:0 1.5rem 1rem;min-height:3rem;color:#f1eee5;font-size:max(1rem,var(--reading-size));line-height:1.5;font-weight:400;cursor:pointer}
 .mayhem .mayhem-frame-glow-control input{flex:none;width:1.25rem;height:1.25rem;accent-color:#d5ad62}
 @media(prefers-reduced-motion:reduce),(forced-colors:active){.mayhem .mayhem-championship-art::after{animation:none;opacity:.5;box-shadow:none}.mayhem .mayhem-frame-glow-control{display:none!important}}
+
+/* First-party, contextual house ad: native user-controlled playback and transcript. */
+.mayhem .mayhem-commercial-layout{align-items:start;gap:clamp(1rem,3vw,2rem)}
+.mayhem .mayhem-commercial-layout>*{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.mayhem .mayhem-commercial-media{min-width:0;padding:clamp(.75rem,2vw,1.25rem)}
+.mayhem .mayhem-commercial-media video{width:100%;max-width:100%;height:auto;display:block;background:#101319;border:1px solid var(--line);border-radius:.5rem}
+.mayhem .mayhem-commercial-media details{margin-top:.75rem}
+.mayhem .mayhem-commercial-media summary{cursor:pointer;min-height:3rem;align-content:center;font-size:max(1.125rem,var(--reading-size));line-height:1.5;color:var(--the-light)}
+.mayhem .mayhem-commercial-media summary:focus-visible,.mayhem .mayhem-commercial-media video:focus-visible{outline:3px solid var(--the-light);outline-offset:4px}
