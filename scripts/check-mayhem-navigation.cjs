@@ -49,5 +49,6 @@ assert.match(ad,/<details id="commercial-break-transcript">/);
 assert.match(ad,/fictional, AI-assisted teaser/);
 assert.match(ad,/https:\/\/duet\.loptrlab\.com\/break\/duet\/play\//);
 assert.doesNotMatch(ad,/<(?:iframe|script|form)\b/i);
-for(const path of ['earth-placement-commercial.mp4','earth-placement-commercial.webp','earth-placement-commercial.vtt'])assert(fs.existsSync('mayhem/assets/'+path),path);
+for(const path of ['earth-placement-commercial.mp4','earth-placement-commercial.webp','earth-placement-commercial-thumb.webp','earth-placement-commercial.vtt'])assert(fs.existsSync('mayhem/assets/'+path),path);
 console.log('Commercial Break: first-party video, captions, transcript, guest play and no autoplay/advertising code verified.');
+assert.match(ad,/poster="assets\/earth-placement-commercial-thumb\.webp"/);
