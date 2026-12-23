@@ -110,6 +110,12 @@ Inkle's *Heaven's Vault* is a relevant process reference: Inkle describes Ink tr
 
 References: [Inkle's *Heaven's Vault* press kit](https://www.inklestudios.com/press/heavensvault/), [Game Developer interview with Inkle's co-founders](https://www.gamedeveloper.com/design/knockin-on-i-heaven-s-vault-i-how-inkle-designed-its-first-3d-game), and the existing [Ink continuity exercise](../../training/NARRATIVE_CONTINUITY_INK.md).
 
+#### The Way Back: two-seat browser playtest
+
+Dominique Devereaux’s original Gods of Mayhem design notes supply three starting constraints: fixed starter cards, a shared failure condition, and three escalating phases. The prototype asks whether new evidence can change the meaning of the same mark. Ink tracks the opening answer and the choice at rebirth; isolated browser rules determine legal actions, pressure, stability and the outcome. The existing four-seat engine and canon are unchanged.
+
+The mark’s wording and the encounter’s balance are provisional. The first playtest question is: “What made you change your mind about the mark, if anything?” Use the [Field Note and playtest entry](https://loptrlab.com/field-notes/when-helping-takes-away-a-turn.html#the-way-back). This test does not use Epic material, record player answers, establish native VoiceOver acceptance, or verify a PDS save.
+
 ### Reading lenses for design decisions
 
 The project's [Threshold reading path](../training/threshold.html) already connects selected books to design questions. Use them to help a table discuss choices; they do not set mechanics or ratify canon.
@@ -147,6 +153,18 @@ Universal basic income is a long-term social vision already stated in the studio
 Paragon is a reference for creative permission, a mix of team perspectives, learning through player response, and a game designed to grow—not a source of mechanics, characters, assets, or business guarantees. In a 2015 GameSpot interview, executive producer John Wasilczyk described the rare freedom to “make anything,” the team’s mix of action-game and MOBA experience, and the intention to observe how players interacted with the game and adapt it. The useful connection is the development posture: combine different expertise, make the experience understandable, learn from real play, and evolve deliberately. It does not mean Paragon's design or commercial outcome can be transferred to Veiled Dominion.
 
 Reference: [GameSpot interview with John Wasilczyk](https://www.gamespot.com/articles/epic-talks-moving-from-gears-of-war-to-mobas-with-/1100-6432936/).
+
+### Scarlet Nexus as a comparative reference
+
+[Designing the Invisible: What Scarlet Nexus Teaches Us About Building Original IP](https://loptrlab.com/field-notes/designing-the-invisible.html) examines relationship-dependent abilities, differing character perspectives, the studio's evaluation-build process and musical identity. These inform research questions about existing narrative presentation, diplomacy and accessible multimodal cues; they do not authorize new mechanics, hidden-information disclosures, asset reuse or canon changes. See [Bandai Namco Studios' development retrospective](https://www.bandainamcostudios.com/en/behind-the-game/472).
+
+### Cultural authenticity and healthier engagement — comparative review lens (2026-12-15)
+
+Extend the existing Scarlet Nexus comparison, not its mechanics. Preserve culturally specific identities and character agency; treat urban and international settings as lived communities, not racial shorthand or a uniform cyberpunk aesthetic. Ancestral intuition is a narrative/design lens for cultural knowledge and lived experience, not a racial trait, stat or canonical power. PIXIE and Rebirth remain distinct. Ask whether cooperation preserves refusal and autonomy, whether existing mercy/diplomacy paths are understandable, and whether presentation, stopping points, help and sensitive-content options respect player choice and accessibility without revealing hidden state. Review motion, photosensitivity, difficulty and sensitive content against [Xbox Accessibility Guidelines](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines). These are research questions, not new rules, approved features, health outcomes or a release gate. See the expanded [Field Note](../../field-notes/designing-the-invisible.html) for evidence and limitations.
+
+### Spatial simulation and portable identity — comparative reference (December 15, 2026)
+
+DUET's existing elevation/Fog Mode is a bounded spatial-mechanics experiment, not a distributed simulation or MMO. Its visibility, terrain and diplomacy questions can inform the future map-based team mode without promoting DUET's experimental rules into the four-player design. The historical SpatialOS architecture and [Improbable's current MSquared/MML technology](https://www.improbable.io/building) are optional comparative research; not a selected engine or runtime dependency. AT Protocol identity and public discovery records remain separate from authoritative game state, private saves and hidden information. Preserve accessible non-3D play, guest access, culturally specific settings, character autonomy and provider exit. For costs, privacy, rights, portability and acceptance gates see the [existing infrastructure-plan review](https://github.com/ibloud/pixie-device-stewardship/pull/90). No new mechanics, service, dependency or implementation task is authorized.
 
 ## 8. Documentation Rules
 

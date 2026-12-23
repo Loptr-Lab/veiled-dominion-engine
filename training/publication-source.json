@@ -1,7 +1,57 @@
 {
   "repository": "Loptr-Lab/training",
-  "commit": "b1817d3d6b64e761de7510428a3f4964bbbdae0b",
+  "commit": "0ac92f5ad36caa8cf80a3504d5517eeb132487ea",
   "source_directory": "docs",
   "canonical_base": "https://loptrlab.com/training/",
-  "generated_by": "scripts/sync-training-site.py"
+  "generated_by": "scripts/sync-training-site.py",
+  "page_overrides": {
+    "ai-engineering/resources/ai-filmmaking.html": {
+      "commit": "e64dbc16c5e4a645ffcf7038001a710239acd572",
+      "generated_by": "scripts/sync-training-site.py"
+    },
+    "ai-engineering/applied-projects/play-it-forward/02-creative-economics-goodbye-bandcamp-friday.html": {
+      "commit": "921cb291ba178df8b93143e656c10650a77c6509",
+      "generated_by": "scripts/sync-training-site.py"
+    },
+    "ai-engineering/applied-projects/play-it-forward/02-creative-infrastructure-pilot.html": {
+      "commit": "921cb291ba178df8b93143e656c10650a77c6509",
+      "generated_by": "scripts/sync-training-site.py"
+    },
+    "ai-engineering/applied-projects/play-it-forward/02-creative-infrastructure-pilot.md": {
+      "commit": "921cb291ba178df8b93143e656c10650a77c6509",
+      "generated_by": "scripts/sync-training-site.py"
+    },
+    "tracks/audio.html": {
+      "commit": "f4c6e47f7f179a413f0546001b3f12cffea7509c",
+      "generated_by": "scripts/sync-training-site.py"
+    },
+    "tracks/audio.md": {
+      "commit": "f4c6e47f7f179a413f0546001b3f12cffea7509c",
+      "generated_by": "scripts/sync-training-site.py"
+    },
+    "tracks/composition-sketchbook.html": {
+      "commit": "f4c6e47f7f179a413f0546001b3f12cffea7509c",
+      "generated_by": "scripts/sync-training-site.py"
+    },
+    "tracks/composition-sketchbook.md": {
+      "commit": "f4c6e47f7f179a413f0546001b3f12cffea7509c",
+      "generated_by": "scripts/sync-training-site.py"
+    },
+    "before-you-pay-for-ai-training.html": {
+      "commit": "f4c6e47f7f179a413f0546001b3f12cffea7509c",
+      "generated_by": "scripts/sync-training-site.py"
+    },
+    "before-you-pay-for-ai-training.md": {
+      "commit": "f4c6e47f7f179a413f0546001b3f12cffea7509c",
+      "generated_by": "scripts/sync-training-site.py"
+    },
+    "learning-access-model.html": {
+      "commit": "f4c6e47f7f179a413f0546001b3f12cffea7509c",
+      "generated_by": "scripts/sync-training-site.py"
+    },
+    "learning-access-model.md": {
+      "commit": "f4c6e47f7f179a413f0546001b3f12cffea7509c",
+      "generated_by": "scripts/sync-training-site.py"
+    }
+  }
 }
