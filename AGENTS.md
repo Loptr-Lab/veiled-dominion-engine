@@ -95,3 +95,17 @@ sizes on desktop, tablet, and 320px width. The source invariant is checked in
 `scripts/check-mayhem-navigation.cjs`; the existing
 `scripts/test-mayhem-browser.cjs` tests the rendered page. State actual
 device/preview limitations and retain the release gate.
+
+## Mayhem display and print contract
+
+Keep the original commissioned 2017 banner archived alongside later reviewed
+Phuck Godfellow concept art. Use [Material 3 type roles](https://m3.material.io/styles/typography/applying-type)
+and the existing palette to distinguish expressive display headlines, editorial
+headlines, readable body copy and labels; preserve 20px ordinary reading size,
+relative enlargement and comfortable leading. The Mayhem landing page and
+printable starter kit share `training/training.css`; scope kit print styling to
+the kit and preserve its 160 playable cells, 64 tokens, and baseline rules.
+Do not make free play or learning contingent on Patreon, email capture,
+subscription or application. Verify both pages at narrow, tablet and wide
+viewports, light/dark, standard and enlarged text; inspect actual print output
+and preserve original assets and the eight existing navigation destinations.
