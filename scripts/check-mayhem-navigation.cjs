@@ -35,3 +35,8 @@ assert.equal(kit.match(/training\/training\.css\?v=([^"]+)/)[1],html.match(/trai
 assert.match(kit,/training\/training-display\.js/);
 assert.match(css,/body\.mayhem-kit-page\{/);
 console.log('Mayhem imagery, original archive, optional recruitment and shared printable kit stylesheet verified.');
+assert.match(html,/id="mayhem-pause-frame-glow"/);
+assert.match(css,/\.mayhem \.mayhem-championship-art::after\{[^}]*pointer-events:none;animation:mayhem-breathe 7s ease-in-out infinite/);
+assert.match(css,/\.mayhem \.mayhem-championship-art:has\(#mayhem-pause-frame-glow:checked\)::after\{animation:none/);
+assert.match(css,/@media\(prefers-reduced-motion:reduce\),\(forced-colors:active\)\{\.mayhem \.mayhem-championship-art::after\{animation:none/);
+console.log('Hero frame-only seven-second breathing and pause/reduced-motion guards verified.');
