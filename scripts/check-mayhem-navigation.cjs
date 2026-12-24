@@ -52,3 +52,15 @@ assert.doesNotMatch(ad,/<(?:iframe|script|form)\b/i);
 for(const path of ['earth-placement-commercial.mp4','earth-placement-commercial.webp','earth-placement-commercial-thumb.webp','earth-placement-commercial.vtt'])assert(fs.existsSync('mayhem/assets/'+path),path);
 console.log('Commercial Break: first-party video, captions, transcript, guest play and no autoplay/advertising code verified.');
 assert.match(ad,/poster="assets\/earth-placement-commercial-thumb\.webp"/);
+
+// Keep the in-universe episode announcement paired with the recruitment poster.
+const episode=placement.match(/<article id="episode-preview"[\s\S]*?<\/article>/)?.[0];
+assert(episode, 'episode preview within Earth Placement');
+assert.match(episode,/Mayhem On Air/);
+assert.match(episode,/Phuck Godfellow/);
+assert.match(episode,/Wolf’s Tavern/);
+assert.match(episode,/href="#commercial-break"/);
+assert.match(episode,/Episode in development/);
+assert.doesNotMatch(episode,/<(?:iframe|script|form|video)\b/i);
+assert.doesNotMatch(episode,/chatgpt\.site|https?:\/\//);
+console.log('Mayhem episode announcement: fictional dispatch, same poster section, existing house teaser and no private links verified.');
