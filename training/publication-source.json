@@ -64,6 +64,14 @@
     "tracks/ai-assisted-cinematic-production.md": {
       "commit": "d78071c446339489f4a1be7e831df1e708cd6061",
       "generated_by": "scripts/sync-training-site.py"
+    },
+    "tracks/hybrid-creative-technology.html": {
+      "commit": "23797e704fc39c84da04ec818857c9a88244fc54",
+      "generated_by": "scripts/sync-training-site.py"
+    },
+    "tracks/hybrid-creative-technology.md": {
+      "commit": "23797e704fc39c84da04ec818857c9a88244fc54",
+      "generated_by": "scripts/sync-training-site.py"
     }
   }
 }
