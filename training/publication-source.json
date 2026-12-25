@@ -54,7 +54,7 @@
       "generated_by": "scripts/sync-training-site.py"
     },
     "index.html": {
-      "commit": "d78071c446339489f4a1be7e831df1e708cd6061",
+      "commit": "aca9dc22b873d0f00d5d9a3c5f0449b53504efa1",
       "generated_by": "scripts/sync-training-site.py"
     },
     "tracks/index.md": {
@@ -72,6 +72,23 @@
     "tracks/hybrid-creative-technology.md": {
       "commit": "23797e704fc39c84da04ec818857c9a88244fc54",
       "generated_by": "scripts/sync-training-site.py"
+    },
+    "tracks/index.html": {
+      "commit": "aca9dc22b873d0f00d5d9a3c5f0449b53504efa1",
+      "generated_by": "scripts/sync-training-site.py"
+    },
+    "tracks/accessible-playtesting-qa.html": {
+      "commit": "aca9dc22b873d0f00d5d9a3c5f0449b53504efa1",
+      "generated_by": "scripts/sync-training-site.py"
+    },
+    "ai-engineering/applied-projects/play-it-forward/index.html": {
+      "commit": "aca9dc22b873d0f00d5d9a3c5f0449b53504efa1",
+      "generated_by": "scripts/sync-training-site.py"
     }
+  },
+  "learning_layout": {
+    "commit": "aca9dc22b873d0f00d5d9a3c5f0449b53504efa1",
+    "source_helper": "scripts/training-learning-layout.cjs",
+    "scope": "Static navigation and one stylesheet cache key on non-print Training HTML; scoped learner CSS block appended to production training.css, preserving shared CSS and display JS. Content provenance above retained except four explicitly refreshed pages."
   }
 }
