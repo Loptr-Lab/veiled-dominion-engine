@@ -1,6 +1,6 @@
 {
   "repository": "Loptr-Lab/training",
-  "commit": "8b602d68f762393acfeb27e88b933de43921058c",
+  "commit": "d91f35e9d29273916b696ccd877ceefc908c65e1",
   "source_directory": "docs",
   "canonical_base": "https://loptrlab.com/training/",
   "generated_by": "scripts/sync-training-site.py"
