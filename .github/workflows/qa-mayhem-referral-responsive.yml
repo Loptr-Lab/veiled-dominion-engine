@@ -1,0 +1,35 @@
+name: Mayhem press responsive review
+on:
+  push:
+    branches: [qa/mayhem-referral-responsive-20261227]
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ea8b3600b8932aec0d25144002f79290bb549dff
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: |
+          python -m http.server 8765 >/tmp/mayhem-http.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+            b=p.chromium.launch()
+            for width in (320,390,768,1366):
+              for scale in (1,2):
+                page=b.new_page(viewport={'width':width,'height':900})
+                assert page.goto('http://localhost:8765/mayhem/press.html').status==200
+                page.evaluate("(s) => document.documentElement.style.fontSize = (parseFloat(getComputedStyle(document.documentElement).fontSize)*s)+'px'",scale)
+                page.wait_for_timeout(300)
+                data=page.evaluate("""() => ({view:innerWidth,doc:document.documentElement.scrollWidth,style:document.querySelectorAll('link[rel=stylesheet]').length,images:[...document.querySelectorAll('main img')].map(i=>[i.complete&&i.naturalWidth>0,i.getBoundingClientRect().right<=innerWidth+1]),video:document.querySelector('video').controls,auto:document.querySelector('video').autoplay,track:!!document.querySelector('track[kind=captions]'),transcript:!!document.querySelector('details summary'),receipts:!!document.querySelector('#receipts')})""")
+                print(width,scale,data,flush=True)
+                assert data['doc']<=width+1 and data['style']==1 and all(all(i) for i in data['images']) and data['video'] and not data['auto'] and data['track'] and data['transcript'] and data['receipts']
+                page.get_by_text('Read the full transcript',exact=True).click()
+                assert page.get_by_text('Phuck here from the fictional Department of Useful Results.',exact=False).is_visible()
+                page.close()
+            b.close()
+          PY
