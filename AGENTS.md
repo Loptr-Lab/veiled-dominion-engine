@@ -64,6 +64,7 @@ PACS0001:
     - "field-notes/the-wild-fate-credit-choice.html"
     - "field-notes/when-helping-takes-away-a-turn.html"
     - "mayhem/index.html"
+    - "mayhem/press.html"
     - "training/training.css"
     - "scripts/check-field-notes-breadcrumbs.cjs"
   fails_silently: "A page renders visible breadcrumb navigation although the HTML and build remain valid."

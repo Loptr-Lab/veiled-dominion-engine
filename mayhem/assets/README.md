@@ -30,3 +30,11 @@ The original `gom-banner.jpg` is preserved byte-identically and remains linked f
 The new `earth-awaits-poster.webp` is original AI-assisted in-universe recruitment artwork for the proposed Urban Alien Adventures Earth Placement story, reviewed by the owner. No third-party franchise characters, marks or artwork are incorporated. The recruitment card links to the existing Loptr Lab Patreon free-membership route and the existing free guest game; no local form or data collection.
 - `phuck-championship-2027.webp`: SHA-256 `e67a318cdec3c246853cbb167be2b5273afa9ae14423ea0452763de44dc6c98b`
 - `earth-awaits-poster.webp`: SHA-256 `bd5c2c9111215d3c8971886bb160a0999329deccecb2d3a725e56c29b1fe4a77`
+
+## From Referral to Results — Mayhem On Air, 27 December 2026
+
+Original 66-second fictional civic editorial featuring owner-reviewed Phuck concept art, unchanged in a broadcast frame. Human-directed and AI-assisted script, local synthetic prototype speech, original typography and graphics; no actual public figure voice, likeness or third-party music. The video source is a draft for editorial review. Captions are text-derived and timing is approximate; full transcript is included in press.html. No private records, raw email screenshots or beneficiary identifiers are depicted. Rights remain reserved; no merchandising or redistribution license implied.
+
+- `from-referral-to-results.mp4`: SHA-256 `e521157659bbf1b86f7d0d5231d2b7604ca566e6b8ac5a7f40b02fa6f674ff04`
+- `from-referral-to-results.vtt`: SHA-256 `f3f32d18acaf68a975b1400111d150f259d3559fe9665f398ab88f14e1df83a7`
+- `from-referral-to-results-thumb.webp`: SHA-256 `e23829ce02c8236346bd5c6d299c5d8d892fa048529e9cff803dd28a163630dc`
