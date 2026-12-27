@@ -30,7 +30,7 @@ for(const file of files){
  assert.equal(inserted,0,file);
  assert.equal(settings,1,file);
 }
-for (const file of ['training/index.html','training/research/index.html','mayhem/index.html']) {
+for (const file of ['training/index.html','training/research/index.html','mayhem/index.html','mayhem/press.html']) {
  const html=read(file);
  const match=html.match(/<script\b[^>]*id="(?:site|mayhem)-breadcrumbs"[^>]*>([\s\S]*?)<\/script>/);
  assert.ok(match,file);
