@@ -38,3 +38,9 @@ Original 66-second fictional civic editorial featuring owner-reviewed Phuck conc
 - `from-referral-to-results.mp4`: SHA-256 `e521157659bbf1b86f7d0d5231d2b7604ca566e6b8ac5a7f40b02fa6f674ff04`
 - `from-referral-to-results.vtt`: SHA-256 `f3f32d18acaf68a975b1400111d150f259d3559fe9665f398ab88f14e1df83a7`
 - `from-referral-to-results-thumb.webp`: SHA-256 `e23829ce02c8236346bd5c6d299c5d8d892fa048529e9cff803dd28a163630dc`
+
+## Home Office dispatch — 29 December 2026
+
+`phuck-home-office-20261229.webp` is original AI-assisted editorial art directed by Dominique for the Home Office evidence report. The existing Phuck design in `phuck-championship-2027.webp` was used as the character reference; the vintage executive setting and sarcastic dashboard are new. The monitor words are fictional commentary, not a purported government document, quotation, real image of an official, or a depiction of an actor. The prior video, artwork and original banner are unchanged. Rights remain reserved; review gates apply.
+
+- Dimensions: 1672 × 941, WebP; SHA-256 `51dd7290dfb889b99d4f64f1d88c4e54a84285a0691d778e31175c2cef198a92`.

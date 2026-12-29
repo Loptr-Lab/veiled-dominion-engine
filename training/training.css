@@ -504,3 +504,8 @@ body[data-training-learning] .route-branch-list a{display:inline-block;padding-b
 body[data-training-learning] .route-directory-link{margin-block:1rem 0}
 :root[data-text-size=largest] body[data-training-learning] .training-route-map{grid-template-columns:minmax(0,1fr)}
 @media(forced-colors:active){body[data-training-learning] .training-route-map .route-line::before,body[data-training-learning] .training-route-map .route-line li::before{border-color:CanvasText}}
+
+/* Home Office editorial art: full composition, not a cropped hero or new stylesheet. */
+.mayhem .home-office-art{min-width:0;margin:1.25rem 0 1.75rem}
+.mayhem .home-office-art img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:.25rem}
+.mayhem .home-office-art figcaption{font-size:max(1.25rem,var(--reading-size));line-height:1.7;margin-top:.75rem;color:var(--text-muted)}
