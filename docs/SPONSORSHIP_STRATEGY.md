@@ -76,6 +76,14 @@ Keep **one evidence log and two cases for funding**. For a future [Epic MegaGran
 
 **Attribution:** Dominique Devereaux set the creative direction, designed the pilot sequence and directed and reviewed the iPad handoff. OpenAI’s Dix assisted with the Blender rig workflow and organizing and drafting this milestone record. This disclosure is not independent validation.
 
+## 2027 proposed public benefit structure and cost transparency
+
+Review direction dated December 29, 2026, not approved formation or a change to current support terms. The proposed public benefit corporation model separates board mission stewardship from operating management, creator IP rights and paid work. See [Minnesota Chapter 304A](https://www.revisor.mn.gov/statutes/cite/304A/full), [B Lab's distinction between certification and legal form](https://www.bcorporation.net/en-us/faq/whats-difference-between-certified-b-corp-and-benefit-corporation/), [Bluesky's sustainable open-network plan](https://bsky.social/about/blog/7-05-2023-business-plan) and [Cost Plus Drugs PBC](https://www.markcubancostplusdrugcompany.com/). No PBC, B Corp certification, grant, partner, payroll exception or benefits treatment is established. An unpaid or nominally paid director's real duties, hours, ownership and distributions still require tax, classification and benefit review.
+
+The [Master Plan's existing illustrative community model](https://loptrlab.com/mayhem/#community-sustainability) assumes $2,750/month gross voluntary support over 175 people, $2,500 infrastructure cost and 10% hypothetical deductions. Net $2,475 leaves a $25 monthly shortfall; $2,777.78 gross is the break-even requirement; at the unrounded mean of $2,750/175, 177 supporters meet it. With a proposed $250 monthly buffer, gross requirement $3,055.56 implies 195 supporters. No supporter count or payment level is established by these calculations.
+
+For a separately contracted production, a $1,000 illustrative direct cost including fair labor, access and licensed assets marked up 15% yields $1,150 sales, $150 gross increment (13.04% of sales). A hypothetical 3% processing expense ($34.50) leaves $115.50 contribution before overhead, taxes and refunds. $125 overhead produces a $9.50 shortfall. This is a sensitivity case, not an offered pricing formula. Show actual labor and fees in the quote; separate voluntary support, paid commercial revenue, grant restrictions and capital. Do not invoice or spend until payee, rights, budgets and professional review are verified.
+
 ## Status vocabulary
 
 - **Current support route:** an owner-designated payment destination; not proof of payout, revenue, recipient identity or tax treatment.
