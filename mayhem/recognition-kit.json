@@ -82,5 +82,32 @@
     "publish": false,
     "private_data_to_public_repo": false
   },
-  "disclosure": "Fictional neutral example; no verified member, payment, endorsement, affiliation or role."
+  "disclosure": "Fictional neutral example; no verified member, payment, endorsement, affiliation or role.",
+  "lighthouse": {
+    "status": "proposed_lore_not_canon",
+    "principle": "support shared access within your capacity; signal hazards without steering another person",
+    "roles": {
+      "lighthouse": "illuminate trustworthy resources",
+      "watchtower": "notice process hazards; no surveillance",
+      "pixie": "organize user-approved choices",
+      "phuck": "ask evidence-led accountability questions"
+    },
+    "harbor_check": [
+      "one shared barrier",
+      "one verified resource",
+      "one useful action within your capacity",
+      "one stop or exit boundary"
+    ],
+    "guardrails": [
+      "No diagnosis, medication advice, inference of current medical event or direct request from public posts",
+      "No repeated outreach or surveillance",
+      "Personal safety, qualified care and consent first",
+      "No claimed partnership or adopted gift"
+    ],
+    "public_refs": [
+      "https://www.rollingstone.co.uk/music/meet-ren-the-viral-songwriter-who-finds-beauty-in-the-bleakest-of-situations-30073/",
+      "https://open.video/%40fox-5-ny/v/inside-rens-battle-with-chronic-lyme-disease-full-interview",
+      "https://playitforward.loptrlab.com/field-notes/hip-hop-lives-beyond-the-feed/#sample-download"
+    ]
+  }
 }
