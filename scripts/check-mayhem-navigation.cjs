@@ -64,3 +64,25 @@ assert.match(episode,/Episode in development/);
 assert.doesNotMatch(episode,/<(?:iframe|script|form|video)\b/i);
 assert.doesNotMatch(episode,/chatgpt\.site|https?:\/\//);
 console.log('Mayhem episode announcement: fictional dispatch, same poster section, existing house teaser and no private links verified.');
+
+
+// Gratitude must remain discoverable and consent-led without adding membership or payment routes.
+const gratitude=html.match(/<section id="gratitude-board"[^>]*>[\s\S]*?<\/section>/)?.[0];
+assert(gratitude,'Mayhem gratitude board');
+assert.match(gratitude,/aria-labelledby="gratitude-title"/);
+assert.match(gratitude,/<h3 id="gratitude-title">/);
+assert.equal([...html.matchAll(/id="gratitude-board"/g)].length,1);
+for(const id of ['15-minutes-for-change','participate']){
+  const entry=html.match(new RegExp('<section id="'+id+'"[\\s\\S]*?<\\/section>'))?.[0];
+  assert.match(entry,/href="#gratitude-board"/);
+}
+assert.match(gratitude,/Honorary Gods of Mayhem/);
+assert.match(gratitude,/choose to accept the acknowledgment/);
+assert.match(gratitude,/corrected or removed/);
+assert.match(gratitude,/Gratitude is not a contract/);
+assert.match(gratitude,/no rank, authority, obligation or cost/);
+assert.match(gratitude,/does not replace payment/);
+assert.doesNotMatch(gratitude,/<(?:form|input|iframe|script)\b/i);
+assert.match(gratitude,/\.\.\/field-notes\/putting-ourselves-to-work\.html#ai-access-impact/);
+assert.match(gratitude,/\.\.\/field-notes\/bridge-between-worlds\.html/);
+console.log('Mayhem gratitude board: source-backed public credits, voluntary honorary recognition, and existing participation routes verified.');
