@@ -1,0 +1,86 @@
+{
+  "schema_version": "0.1-proposal",
+  "project": "Gods of Mayhem / 15 for 5",
+  "recipient": {
+    "display_name": "The Archivist",
+    "fictional_example": true,
+    "real_person": false,
+    "membership_verified": false,
+    "honor_accepted": false
+  },
+  "gift": {
+    "cash_cost_to_recipient": 0,
+    "requires_reply": false,
+    "requires_membership": false,
+    "requires_reciprocity": false
+  },
+  "evidence": {
+    "handle": "ibloud.xyz",
+    "uri": "at://did:plc:b5uem672ci23lqrcz6j6bs2c/app.bsky.feed.post/3krjfsyw4hk2f",
+    "cid": "bafyreicr6m5632lx5oluwg3wi4hpne37dim2h57sf26fq7trecbmooi7ry",
+    "record_created_at": "2024-05-02T16:17:52.523Z",
+    "retrieval_date": "2026-12-29",
+    "source_url": "https://bsky.app/profile/ibloud.xyz/post/3krjfsyw4hk2f",
+    "claim": "public creative premise; not clearance, relationship or certification",
+    "story_finder": "https://made-sick.org/story-finder.html",
+    "search": {
+      "source": "pds",
+      "from": "2024-05-02",
+      "through": "2024-05-02",
+      "query": "Mr Eazy"
+    }
+  },
+  "character": {
+    "role": "fictional educator",
+    "art": "original or explicitly approved only",
+    "likeness_permission": null,
+    "brand_permission": null,
+    "public_credit_permission": null
+  },
+  "legacy_map": {
+    "local_only": true,
+    "optional": true,
+    "prompts": [
+      "What did I choose to make, learn or contribute?",
+      "What record supports it?",
+      "What remains unknown?",
+      "What can I offer and what do I want to learn?",
+      "What would help a social experience feel safe?",
+      "What stays private?"
+    ]
+  },
+  "house_spot": {
+    "headline": "Keep the receipts. Know the rights.",
+    "destination": "https://made-sick.org/story-finder.html",
+    "format": [
+      "accessible_text",
+      "468x60",
+      "1200x628"
+    ],
+    "draft_only": true,
+    "tracking": false,
+    "approved_for_publication": false
+  },
+  "consent": {
+    "scope": null,
+    "channel": null,
+    "term": null,
+    "version": null,
+    "recipient_approval": null,
+    "professional_engagement": null,
+    "decline_allowed": true
+  },
+  "mcp": {
+    "integration_verified": false,
+    "proposed_tool_flow": [
+      "load_approved_context",
+      "retrieve_public_record",
+      "draft_original_asset_and_copy",
+      "request_recipient_review",
+      "export_local_draft"
+    ],
+    "publish": false,
+    "private_data_to_public_repo": false
+  },
+  "disclosure": "Fictional neutral example; no verified member, payment, endorsement, affiliation or role."
+}
