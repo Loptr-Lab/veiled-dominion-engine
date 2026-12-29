@@ -108,6 +108,18 @@
       "https://www.rollingstone.co.uk/music/meet-ren-the-viral-songwriter-who-finds-beauty-in-the-bleakest-of-situations-30073/",
       "https://open.video/%40fox-5-ny/v/inside-rens-battle-with-chronic-lyme-disease-full-interview",
       "https://playitforward.loptrlab.com/field-notes/hip-hop-lives-beyond-the-feed/#sample-download"
-    ]
+    ],
+    "art": {
+      "status": "candidate_review_only",
+      "path": "assets/mayhem-watchtower.webp",
+      "sha256": "8664001ed2a8cd727bc2eba36fbc04d34b651e5fc7cda42a89cda2cbc0b3bcde",
+      "alt": "Anonymous woman in retro-future archive looks out toward a warm lighthouse beacon and ships navigating a teal harbor.",
+      "rights": "Original AI-assisted concept, no depicted real person or franchise material; no approval implied",
+      "inspiration": [
+        "https://www.dc.com/blog/2018/04/12/an-empire-in-kansas-the-legacy-of-t-vs-smallville",
+        "https://www.dc.com/tv/arrow-2012-2020",
+        "https://www.syfy.com/warehouse-13/photos/warehouse-13-artifact-guide"
+      ]
+    }
   }
 }
