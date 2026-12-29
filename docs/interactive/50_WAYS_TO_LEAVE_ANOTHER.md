@@ -80,6 +80,22 @@ The opening encounter presents a burning sky castle, Violet already at the contr
 
 These are proposed paper-playtest and simulation requirements only, not implementation claims or physics/engineering specifications. Start with an untimed, small turn-based exercise, labeled controls, text independent of color or sound, keyboard and screen-reader announcements, explicit consent, an optional PIXIE reader, and meaningful action alternatives. Test the actual opening, choices, state changes, focus, restart and recovery at narrow/tablet/desktop widths and enlarged text. Compensated testers using physical iPad/Safari/VoiceOver and their normal assistive inputs must evaluate the resulting experience; automated browser checks alone are not device acceptance.
 
+### External 3D environment experiment — The Meridian (29 December 2026)
+
+Dominique supplied the playable [The Meridian](https://the-meridian-hamstersummitmeridian524.play.tryaura.dev/) Aura Slice. It is an original-purpose, AI-assisted study of a generic fictional passenger airship and spatial access. It does not rename the Nebuchadnezzar, add a new canon ship or scene, implement Fate, establish actual aviation engineering, transfer assets or state, or integrate 3D into the existing narrative wrapper. The original artwork, Ink/JavaScript choices and optional PIXIE reader remain unchanged. The link opens the third-party hosted experiment only when selected; no embed, external runtime loader or account integration is added here.
+
+**Evidence, date and limits**
+
+| Check | Observed result |
+| --- | --- |
+| Shared URL and rendering | Independently opened the public Aura wrapper in desktop Chrome and observed the interactive 3D deck, Bridge, Connecting deck, Observation gallery, Passenger log, route controls and Guide. |
+| Desktop pointer pass | Inspected helm: 1/3. Selected Port, moved to connecting deck via the visible deck floor, inspected signal repeater: 2/3. Reached Observation gallery via intermediate floor waypoints. The Inspect control remained disabled beside the lookout dial from attempted approach angles; a complete independent round trip is not verified. |
+| Display and recovery | Guide opened and closed; selecting 150% visibly enlarged text; reduced-motion preference was checked when inspected. Reset returned to Bridge, 0/3 systems, with route selection cleared. |
+| Owner's supplied development evidence | Screenshots and reported automated phone/desktop tour, reset and display checks; treat as reported automated coverage, not physical-device acceptance or independent replication. |
+| Remaining | Independently repeat both complete route traversals and return, keyboard and touch flows; physical controller, native VoiceOver/assistive input and iPad/Safari usability remain tester checks. No confirmed source/export artifact, performance budget, production asset rights or engine integration follows from this study. |
+
+**Next test — preserve the existing map and look; repair and verify interaction first.** Provide a semantic list of current/available destinations and systems so a visitor can navigate and inspect without precise map clicks or color/sound. Make the lookout dial's interaction zone reachable from a clearly marked accessible floor position using touch, keyboard and pointer; supply clear focus/announcements, a nonvisual equivalent, and meaningful progress/status. Repeat Port-out/Starboard-return and the reverse; inspect each unique system exactly once, record 3/3, return to Bridge and verify completion. Reset should clear the log, route and progress while preserving accessibility preferences. Check interactivity and guide at larger text, narrow phone/desktop sizes and reduced motion; report exact input method, checks passed/failed and measured limits. Do not add character likeness, lore, weapons, flight-physics engineering, paid generation or new media.
+
 ### Licensing and attribution
 
 Use only clearly identified open Fate Condensed SRD material under the [CC BY 3.0 Unported license](https://creativecommons.org/licenses/by/3.0/) and follow [Evil Hat's official Fate licensing guidance](https://fate-srd.com/official-licensing-fate/cc) for required notices and attribution. Fate Condensed is a product of Evil Hat Productions, LLC; its credited developers, authors and editors are PK Sullivan, Lara Turner, Fred Hicks, Richard Bellingham, Robert Hanz and Sophie Lagacé. If SRD content is incorporated, retain the official attribution and original copyright notice, cite the license, identify changes and do not imply endorsement. No rules text or assets are incorporated by this documentation decision. This open SRD pathway does not cover the separate Accessibility Toolkit, other books, their artwork, logos, licensed settings, performers or music. Keep all such materials under their applicable licenses/permissions and existing repository rights gates.
@@ -99,7 +115,8 @@ For the masterclass, the useful questions are architectural rather than technica
 - **Implemented:** first Ink narrative slice and its design blueprint.
 - **Implemented:** persistent `trust`, `freedom`, and `control` state in the prototype.
 - **Implemented:** convergent branching and three forms of leaving; the existing [browser review wrapper](https://loptrlab.com/50-ways.html) now includes an original AI-assisted opening-scene illustration and optional PIXIE reader. All nine two-choice combinations and restart were exercised on the published page in December 2026.
-- **Not yet implemented:** a Fate-based tabletop adaptation, airship simulator, production graphical client, complete Ink test harness and runtime parity, final art/audio, performer integration, or commercial release pipeline.
+- **External separate prototype:** The Meridian Aura Slice is linked for 3D environmental exploration; partial independent pointer pass and reset/display checks above. It remains outside the authored narrative runtime.
+- **Not yet implemented:** a Fate-based tabletop adaptation, integrated airship simulator, production graphical client, complete Ink test harness and runtime parity, final art/audio, performer integration, or commercial release pipeline.
 - **Not yet cleared:** production rights for every possible future adaptation or interactive use.
 
 The prototype should therefore be reviewed as a **working narrative experiment**, not represented as a finished or production-validated game.
