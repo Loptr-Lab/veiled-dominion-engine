@@ -179,6 +179,14 @@ This integration direction is described in more detail in `docs/PLAYER_IDENTITY_
 
 ---
 
+## Player-owned equipment companion study — 30 December 2026
+
+**Status: proposed experimental interface, no change to working rules or canon.** Gods of Mayhem retains its human community and contributor role. The personal programmable device study can support an original game experience without making personal hardware ownership a condition of play. The maker lesson maps the Socialite to the Grad Student (standard T-Embed dial) and the Curator to PIXIE (Cardputer ADV keyboard); these are proposed interface roles, not new board pieces, turn phases, stats or accepted character powers. See the [shared equipment reference](https://github.com/ibloud/pixie-device-stewardship/blob/main/docs/HARDWARE-PATHWAYS.md) and [Training design lesson PR #124](https://github.com/Loptr-Lab/training/pull/124).
+
+[The Way Back](play/the-way-back/index.html) is an existing non-canonical two-seat card encounter played on one shared browser device (or solo). It provides a bounded later candidate for two-device testing, with its existing seat-specific card actions, shared pressure and stability. Keep encounter seats and character design roles distinct; do not promote those mechanics into the four-player board. A companion can submit a fictional intent, but only the encounter's authoritative rules determine accepted actions and outcome. No device earns a ranked advantage by price or locking an accessible alternative behind a purchase.
+
+Before game integration, demonstrate one synthetic consented clue/receipt exchange between the handheld mock interfaces and [Creator OS's larger review surface](https://github.com/ibloud/pixie-creator-os/blob/main/docs/architecture.md): explicit selection, accept/decline, local pending state, replay-safe identifier and exactly one receipt on a reconnect/retry. Reject stale/invalid/duplicate actions, preserve local recovery and equivalent accessible controls. Keep private files, identity and live game state separate; do not assume a PDS becomes the match authority. Any persistent player-owned gear/progression, competitive server or real hardware permissions require separate review and tests; current rules and existing starter tests remain unchanged. [GerryLand equipment](https://mreazy.loptrlab.com/GERRYLAND-EQUIPMENT.html) is a venue-operated temporary rental proposal, not the personal hardware track.
+
 ## Veiled State Lifecycle
 
 The `Veiled` state must be modeled as an explicit engine lifecycle, not as an ad hoc visual flag.
