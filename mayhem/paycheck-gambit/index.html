@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Paycheck Gambit | Gods of Mayhem</title>
+<meta name="description" content="Five years of financial choices in a 15-minute original interactive fiction playtest. No real money, login or pressure.">
+<link rel="canonical" href="https://loptrlab.com/mayhem/paycheck-gambit/">
+<link rel="stylesheet" href="../../training/training.css?v=20261231-paycheck-gambit">
+<script src="../../training/training-display.js?v=20261105-brand" defer></script>
+</head>
+<body class="way-back">
+<a class="skip-link" href="#main">Skip to the adventure</a>
+<header class="masthead"><p class="eyebrow">Gods of Mayhem · Mayhem On Air / Educational playtest</p><h1>The Paycheck Gambit</h1>
+<p class="lead">Five years. Five decisions. Fifteen minutes with the inside man.</p>
+<nav class="actions" aria-label="Studio navigation"><a class="button" href="../#paycheck-gambit">Back to Mayhem</a></nav></header>
+<main id="main">
+<section class="panel" aria-labelledby="intro"><h2 id="intro">Phuck knows who gets paid.</h2>
+<p>Meet an original fictional character at the threshold of a small creative business. Try a plan, see where the cash flows, and choose again. This is not a race and there is no winning balance. The pantry, housing, healthcare, dependents and existing obligations come first.</p>
+<p class="notice">Illustrative US-dollar figures only, not a personal forecast, financial advice or a benefits determination. The simulation never asks for private information, takes payment or stores your play. Use made-up numbers. Public-assistance and tax rules differ; confirm them with a qualified adviser or administering agency before changing real work or income.</p>
+<noscript><p>The interactive version needs JavaScript. Paper version: pick an illustrative monthly income and essential expenses, subtract them each month for five years; account for any planned costs, confirmed income, interest and debt repayment annually. Try keeping cash vs spending on a prototype, and consider whether you could afford a $600 repair in year three. Review any benefits rules before acting.</p></noscript>
+<div id="setup" hidden>
+<h3>Choose the fictional household</h3><p>Monthly essentials should include adequate food, housing, transport, healthcare and regular obligations other than the modeled debt. Enter income available after deductions. You can use the defaults rather than your own figures.</p>
+<form id="assumptions">
+<p><label for="income">Monthly available income ($)</label><br><input id="income" name="income" type="number" min="0" max="10000" step="1" value="1800" required></p>
+<p><label for="essentials">Monthly essentials ($)</label><br><input id="essentials" name="essentials" type="number" min="0" max="10000" step="1" value="1650" required></p>
+<p><label for="cash">Starting accessible cash ($)</label><br><input id="cash" name="cash" type="number" min="0" max="100000" step="1" value="500" required></p>
+<p><label for="debt">Starting debt ($)</label><br><input id="debt" name="debt" type="number" min="0" max="100000" step="1" value="3000" required></p>
+<p><label for="apr">Illustrative annual interest (%)</label><br><input id="apr" name="apr" type="number" min="0" max="40" step=".1" value="20" required></p>
+<button type="submit">Start the five-year story</button></form>
+</div>
+<p id="status" role="status"></p></section>
+<section id="play" class="panel" aria-labelledby="beat" hidden>
+<h2 id="beat" tabindex="-1"></h2><p id="story"></p><p id="consequence"></p>
+<dl id="state" class="meta"></dl><p id="warning" class="notice"></p>
+<div id="choices" class="cards"></div>
+<div id="log"></div>
+<button id="restart" type="button" class="secondary">Return to assumptions</button>
+</section>
+<section class="panel" aria-labelledby="method"><h2 id="method">Read the ledger</h2><p>Each year begins with the previous year's cash and debt. The model adds twelve months of income minus essentials, then the selected net project cash flow, plus a $600 repair in year three. Interest is charged once per year on opening debt. Optional repayments are capped by available cash and debt. A funding shortfall is recorded as additional modeled debt; this is an accounting marker, not advice to borrow. Real interest, minimum payments, fees, taxes and eligibility vary; this simplified model does not model them or predict future benefits.</p>
+<h3>Make it your own</h3><ol><li>What expense protected your quality of life?</li><li>Which decision gave you proof before a purchase?</li><li>Where would you seek professional or peer support before proceeding?</li></ol><p>Write your reflections privately on paper. If you choose to share feedback, use fictional numbers and avoid personal records.</p></section>
+</main>
+<footer><p>Original design direction: Dominique Devereaux / Loptr Lab. Draft narrative and implementation assisted by OpenAI. Fictional prototype, not canon or an endorsed financial service. <a href="../../play/the-way-back/INKJS-LICENSE.txt">InkJS license</a> · <a href="paycheck.ink">Ink source</a>.</p></footer>
+<script src="../../play/the-way-back/ink-2.4.0.min.js" defer></script>
+<script src="scenes.js" defer></script><script src="model.js" defer></script><script src="ui.js" defer></script>
+</body></html>

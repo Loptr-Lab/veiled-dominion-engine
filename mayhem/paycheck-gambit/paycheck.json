@@ -1,0 +1,304 @@
+{
+  "inkVersion": 21,
+  "root": [
+    [
+      "end",
+      [
+        "done",
+        {
+          "#n": "g-0"
+        }
+      ],
+      null
+    ],
+    "done",
+    {
+      "year1": [
+        [
+          "^Phuck slides a studio invoice across the desk. “A good idea doesn’t pay rent. Before you buy another tool, tell me what keeps the lights on.”",
+          "\n",
+          "ev",
+          "str",
+          "^Protect the pantry",
+          "/str",
+          "/ev",
+          {
+            "*": ".^.c-0",
+            "flg": 4
+          },
+          "ev",
+          "str",
+          "^Buy the prototype",
+          "/str",
+          "/ev",
+          {
+            "*": ".^.c-1",
+            "flg": 4
+          },
+          "ev",
+          "str",
+          "^Pay down the card",
+          "/str",
+          "/ev",
+          {
+            "*": ".^.c-2",
+            "flg": 4
+          },
+          {
+            "c-0": [
+              "\n",
+              "^You leave with a smaller production plan and a full pantry.",
+              "\n",
+              "end",
+              null
+            ],
+            "c-1": [
+              "\n",
+              "^The prototype looks impressive, but the invoice is real and the audience is untested.",
+              "\n",
+              "end",
+              null
+            ],
+            "c-2": [
+              "\n",
+              "^You skip the flashy launch and reduce what the lender can charge next year.",
+              "\n",
+              "end",
+              null
+            ]
+          }
+        ],
+        null
+      ],
+      "year2": [
+        [
+          "^A producer offers a shiny package. Across the hall, a library offers a room for a free trial. “Ask what proof you’ll have when the doors close.”",
+          "\n",
+          "ev",
+          "str",
+          "^Run a small test",
+          "/str",
+          "/ev",
+          {
+            "*": ".^.c-0",
+            "flg": 4
+          },
+          "ev",
+          "str",
+          "^Book the big package",
+          "/str",
+          "/ev",
+          {
+            "*": ".^.c-1",
+            "flg": 4
+          },
+          "ev",
+          "str",
+          "^Take paid contract work",
+          "/str",
+          "/ev",
+          {
+            "*": ".^.c-2",
+            "flg": 4
+          },
+          {
+            "c-0": [
+              "\n",
+              "^You learn what participants understand before expanding.",
+              "\n",
+              "end",
+              null
+            ],
+            "c-1": [
+              "\n",
+              "^You have beautiful materials, but no signed orders.",
+              "\n",
+              "end",
+              null
+            ],
+            "c-2": [
+              "\n",
+              "^You take a defined job only after checking the applicable rules; the prototype waits.",
+              "\n",
+              "end",
+              null
+            ]
+          }
+        ],
+        null
+      ],
+      "year3": [
+        [
+          "^The envelope arrives: an illustrative $600 essential repair, already added to this year. “Where does the money come from when life happens?”",
+          "\n",
+          "ev",
+          "str",
+          "^Keep a reserve",
+          "/str",
+          "/ev",
+          {
+            "*": ".^.c-0",
+            "flg": 4
+          },
+          "ev",
+          "str",
+          "^Spend on expansion",
+          "/str",
+          "/ev",
+          {
+            "*": ".^.c-1",
+            "flg": 4
+          },
+          "ev",
+          "str",
+          "^Reduce the balance",
+          "/str",
+          "/ev",
+          {
+            "*": ".^.c-2",
+            "flg": 4
+          },
+          {
+            "c-0": [
+              "\n",
+              "^You have room to absorb another problem, if the year leaves cash.",
+              "\n",
+              "end",
+              null
+            ],
+            "c-1": [
+              "\n",
+              "^The expansion competes with your buffer.",
+              "\n",
+              "end",
+              null
+            ],
+            "c-2": [
+              "\n",
+              "^Your cash buffer may be thinner, but future interest is lower.",
+              "\n",
+              "end",
+              null
+            ]
+          }
+        ],
+        null
+      ],
+      "year4": [
+        [
+          "^A venue asks for a pilot. There is no signed deal yet. “No guarantees. What are you willing to spend before somebody pays?”",
+          "\n",
+          "ev",
+          "str",
+          "^Request a signed pilot",
+          "/str",
+          "/ev",
+          {
+            "*": ".^.c-0",
+            "flg": 4
+          },
+          "ev",
+          "str",
+          "^Build before the contract",
+          "/str",
+          "/ev",
+          {
+            "*": ".^.c-1",
+            "flg": 4
+          },
+          "ev",
+          "str",
+          "^Decline for now",
+          "/str",
+          "/ev",
+          {
+            "*": ".^.c-2",
+            "flg": 4
+          },
+          {
+            "c-0": [
+              "\n",
+              "^You negotiate a bounded paid assignment; the example assumes it closes.",
+              "\n",
+              "end",
+              null
+            ],
+            "c-1": [
+              "\n",
+              "^The venue is interested, not committed. You carry the cost.",
+              "\n",
+              "end",
+              null
+            ],
+            "c-2": [
+              "\n",
+              "^You keep the door open without accepting an unfunded obligation.",
+              "\n",
+              "end",
+              null
+            ]
+          }
+        ],
+        null
+      ],
+      "year5": [
+        [
+          "^Phuck turns toward the exit. “What can you leave the next person that you actually own?”",
+          "\n",
+          "ev",
+          "str",
+          "^Prepare the workbook",
+          "/str",
+          "/ev",
+          {
+            "*": ".^.c-0",
+            "flg": 4
+          },
+          "ev",
+          "str",
+          "^Clear more debt",
+          "/str",
+          "/ev",
+          {
+            "*": ".^.c-1",
+            "flg": 4
+          },
+          "ev",
+          "str",
+          "^Keep cash and pause",
+          "/str",
+          "/ev",
+          {
+            "*": ".^.c-2",
+            "flg": 4
+          },
+          {
+            "c-0": [
+              "\n",
+              "^You have a reviewable product and documented costs, not a promised income stream.",
+              "\n",
+              "end",
+              null
+            ],
+            "c-1": [
+              "\n",
+              "^The interest obligation shrinks; your next project starts with fewer claims on its cash.",
+              "\n",
+              "end",
+              null
+            ],
+            "c-2": [
+              "\n",
+              "^You choose the next step when your real circumstances allow it.",
+              "\n",
+              "end",
+              null
+            ]
+          }
+        ],
+        null
+      ]
+    }
+  ],
+  "listDefs": {}
+}
