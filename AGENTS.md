@@ -97,6 +97,22 @@ sizes on desktop, tablet, and 320px width. The source invariant is checked in
 `scripts/test-mayhem-browser.cjs` tests the rendered page. State actual
 device/preview limitations and retain the release gate.
 
+## Phuck Godfellow character and editorial presentation
+
+Before proposing, generating or placing a Phuck asset, read the illustrated
+[character and wardrobe sheet](mayhem/assets/PHUCK-CHARACTER-SHEET.md) and
+[asset provenance register](mayhem/assets/README.md). Preserve the original
+2017 mascot silhouette and approved 2027 broadcast identity across costumes.
+Use the published championship, Home Office executive satire, noir evidence
+broker and rebellious optional house-intermission roles for their documented
+editorial purposes, not as independent characters or third-party franchises.
+Great Knight is a presentational challenge host for DUET only; PIXIE retains
+the coaching role. Do not alter rules, game states or canon under a branding
+assignment. The 468×60 vintage-web house-ad motif is a responsive design
+reference, not permission for tiny text, fake browser chrome, advertisement
+tracking, compulsory interruptions or autoplay. Preserve the one stylesheet,
+actual approved assets, attribution and all editorial/rights/release boundaries.
+
 ## Mayhem display and print contract
 
 Keep the original commissioned 2017 banner archived alongside later reviewed

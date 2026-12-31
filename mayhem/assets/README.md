@@ -44,3 +44,15 @@ Original 66-second fictional civic editorial featuring owner-reviewed Phuck conc
 `phuck-home-office-20261229.webp` is original AI-assisted editorial art directed by Dominique for the Home Office evidence report. The existing Phuck design in `phuck-championship-2027.webp` was used as the character reference; the vintage executive setting and sarcastic dashboard are new. The monitor words are fictional commentary, not a purported government document, quotation, real image of an official, or a depiction of an actor. The prior video, artwork and original banner are unchanged. Rights remain reserved; review gates apply.
 
 - Dimensions: 1672 × 941, WebP; SHA-256 `51dd7290dfb889b99d4f64f1d88c4e54a84285a0691d778e31175c2cef198a92`.
+
+
+## Phuck presentation variants — 29 December 2026
+
+For the complete visual continuity, costume references, role-specific acting and accessible house-ad guidance, see the [Phuck Godfellow character and wardrobe sheet](PHUCK-CHARACTER-SHEET.md). The original 2017 commissioned banner and 2027 event broadcaster remain the canonical identity references. The two additional published AI-assisted images are approved editorial presentations of the same character, not separate identities or a change to gameplay.
+
+| Local file | Role and production provenance | Dimensions | Verified Git blob SHA-1 |
+| --- | --- | --- | --- |
+| [phuck-public-benefit-dossier.png](phuck-public-benefit-dossier.png) | Original noir-inspired Phuck illustration, directed and approved by the owner; published in the [Home Office dossier](https://loptrlab.com/mayhem/press.html#public-benefit-dossier). | 1672 × 941 | `a2362a3deaaf884d93f0efe72c657cda7a7af5da` |
+| [phuck-anti-corporate.png](phuck-anti-corporate.png) | Original anti-consumerist costume study, directed and approved by the owner; published in the optional [Waldo Effect house intermission](https://loptrlab.com/mayhem/press.html#the-waldo-effect). | 1672 × 941 | `9b657c4a81db32bba3d515cfa6424772ec3947e8` |
+
+Blob identities are verified at merged source `9f693f16d6cc8105fb0fbb2302fb58232a53e047`. They are Git object identifiers, not SHA-256 byte hashes. Both files depict our mascot, not the referenced screen characters or actors. No franchise branding, source stills, dialogue, audio or endorsement is included. This record establishes direction and observed use, not professional clearance for merchandising, sublicensing or reusing third-party material. Great Knight is an approved invitation/presentation role in DUET, not a new illustration, new chess piece, rule or cross-project canon promotion.
